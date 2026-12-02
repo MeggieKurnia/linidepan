@@ -22,7 +22,9 @@
     <link rel="canonical" href="{{ $canonical }}">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
+    <link rel="icon"
+      href="{{ asset('favicon.svg') }}?v=2"
+      type="image/svg+xml">
     <link rel="apple-touch-icon" href="{{ asset('images/og-linidepan.png') }}">
     <link rel="mask-icon" href="{{ asset('favicon.svg') }}" color="#15332D">
 
