@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="biru-bg" x1="90" y1="30" x2="1110" y2="870" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4ECEA"/>
+      <stop offset="1" stop-color="#CADDDA"/>
+    </linearGradient>
+    <radialGradient id="biru-ring" cx="0" cy="0" r="1" gradientTransform="translate(846 470) rotate(90) scale(260)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9C2AE" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#A9C2AE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="biru-shadow" x="-40%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#335E58" flood-opacity=".24"/>
+    </filter>
+    <filter id="biru-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="biru-grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".74" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".1"/></feComponentTransfer>
+    </filter>
+    <clipPath id="biru-phone"><rect x="644" y="142" width="316" height="634" rx="42"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#biru-bg)"/>
+  <circle cx="846" cy="460" r="360" fill="url(#biru-ring)"/>
+  <circle cx="846" cy="460" r="286" stroke="#759B91" stroke-opacity=".25"/>
+  <circle cx="846" cy="460" r="218" stroke="#759B91" stroke-opacity=".18"/>
+  <circle cx="846" cy="460" r="152" stroke="#759B91" stroke-opacity=".12"/>
+  <path d="M-70 655C156 570 282 717 490 664c209-53 297-201 474-180 132 15 216 82 300 183v290H-70V655z" fill="#A9C2AE" opacity=".36"/>
+  <path d="M-70 760C182 674 314 803 534 748c220-55 300-173 489-141 98 17 179 72 244 143v217H-70V760z" fill="#759B91" opacity=".2"/>
+  <path d="M80 124h154M80 146h91M80 168h123" stroke="#315E58" stroke-opacity=".26" stroke-width="1.5"/>
+  <g filter="url(#biru-shadow)">
+    <rect x="644" y="142" width="316" height="634" rx="42" fill="#21433E"/>
+    <rect x="658" y="156" width="288" height="606" rx="32" fill="#F6F2E8"/>
+    <g clip-path="url(#biru-phone)">
+      <rect x="658" y="156" width="288" height="606" fill="#F6F2E8"/>
+      <rect x="686" y="186" width="92" height="9" rx="4.5" fill="#21433E" opacity=".3"/>
+      <rect x="686" y="205" width="142" height="22" rx="5" fill="#21433E"/>
+      <circle cx="908" cy="210" r="20" fill="#DCE7E4"/>
+      <circle cx="908" cy="210" r="6" fill="#D98262"/>
+      <circle cx="806" cy="355" r="103" fill="#DCE7E4"/>
+      <circle cx="806" cy="355" r="76" fill="#A9C2AE"/>
+      <circle cx="806" cy="355" r="47" fill="#F6F2E8"/>
+      <path d="M806 355c0-30 12-55 33-72" stroke="#D98262" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="806" cy="355" r="7" fill="#21433E"/>
+      <rect x="686" y="484" width="232" height="97" rx="20" fill="#21433E"/>
+      <rect x="708" y="508" width="86" height="9" rx="4.5" fill="#F6F2E8" opacity=".55"/>
+      <rect x="708" y="530" width="138" height="8" rx="4" fill="#F6F2E8" opacity=".88"/>
+      <rect x="708" y="548" width="99" height="6" rx="3" fill="#F6F2E8" opacity=".25"/>
+      <circle cx="888" cy="530" r="18" fill="#D98262"/>
+      <path d="M881 530h14M888 523v14" stroke="#F6F2E8" stroke-width="2" stroke-linecap="round"/>
+      <rect x="686" y="603" width="232" height="70" rx="18" fill="#FBF8F1"/>
+      <circle cx="718" cy="638" r="17" fill="#A9C2AE"/>
+      <rect x="747" y="627" width="91" height="9" rx="4.5" fill="#21433E" opacity=".5"/>
+      <rect x="747" y="645" width="57" height="6" rx="3" fill="#21433E" opacity=".2"/>
+      <circle cx="883" cy="638" r="13" fill="#DCE7E4"/>
+      <path d="M878 638h10M883 633v10" stroke="#21433E" stroke-width="1.5" stroke-linecap="round"/>
+      <rect x="686" y="689" width="232" height="4" rx="2" fill="#21433E" opacity=".08"/>
+      <rect x="686" y="718" width="232" height="24" rx="12" fill="#DCE7E4"/>
+    </g>
+  </g>
+  <g filter="url(#biru-shadow)" transform="rotate(-5 340 310)">
+    <rect x="124" y="182" width="334" height="226" rx="24" fill="#FBF8F1"/>
+    <circle cx="171" cy="228" r="23" fill="#A9C2AE"/>
+    <path d="M163 228h16M171 220v16" stroke="#21433E" stroke-width="2" stroke-linecap="round"/>
+    <rect x="210" y="214" width="112" height="10" rx="5" fill="#21433E" opacity=".52"/>
+    <rect x="210" y="234" width="69" height="7" rx="3.5" fill="#21433E" opacity=".2"/>
+    <path d="M156 277h268" stroke="#21433E" stroke-opacity=".1"/>
+    <rect x="156" y="300" width="52" height="8" rx="4" fill="#21433E" opacity=".23"/>
+    <rect x="156" y="322" width="153" height="18" rx="4" fill="#21433E"/>
+    <rect x="156" y="358" width="85" height="8" rx="4" fill="#D98262" opacity=".8"/>
+    <circle cx="410" cy="352" r="20" fill="#DCE7E4"/>
+    <path d="M402 352l6 6 11-12" stroke="#21433E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#biru-shadow)">
+    <rect x="180" y="487" width="296" height="188" rx="24" fill="#21433E"/>
+    <rect x="210" y="517" width="72" height="9" rx="4.5" fill="#F6F2E8" opacity=".45"/>
+    <rect x="210" y="540" width="177" height="22" rx="5" fill="#F6F2E8"/>
+    <path d="M210 605c31-9 50 15 83 7 32-8 42-36 74-30 29 5 43 29 69 23 16-4 25-12 33-20" stroke="#A9C2AE" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="416" cy="600" r="15" fill="#D98262"/>
+    <path d="M409 600h14M416 593v14" stroke="#F6F2E8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <circle cx="522" cy="728" r="64" fill="#D98262"/>
+  <path d="M522 687v82M481 728h82" stroke="#F6F2E8" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <rect width="1200" height="900" filter="url(#biru-grain)" opacity=".16"/>
+</svg>

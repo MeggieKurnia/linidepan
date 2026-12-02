@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="luma-bg" x1="120" y1="80" x2="1080" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173A32"/>
+      <stop offset="1" stop-color="#0C2621"/>
+    </linearGradient>
+    <linearGradient id="luma-area" x1="0" y1="460" x2="0" y2="710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D98262" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#D98262" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="luma-shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="34" stdDeviation="30" flood-color="#00100D" flood-opacity=".34"/>
+    </filter>
+    <filter id="luma-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <filter id="luma-grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer>
+    </filter>
+    <clipPath id="luma-clip">
+      <rect x="92" y="118" width="744" height="656" rx="30"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#luma-bg)"/>
+  <ellipse cx="1040" cy="220" rx="260" ry="260" fill="#315A4D" opacity=".55" filter="url(#luma-soft)"/>
+  <circle cx="1040" cy="700" r="310" stroke="#AFCBBB" stroke-opacity=".16"/>
+  <circle cx="1040" cy="700" r="220" stroke="#AFCBBB" stroke-opacity=".12"/>
+  <path d="M-80 800C180 700 320 860 590 770s380-220 720-100" stroke="#AFCBBB" stroke-opacity=".12" stroke-width="1.5"/>
+  <g filter="url(#luma-shadow)" transform="rotate(-2.5 460 450)">
+    <rect x="92" y="118" width="744" height="656" rx="30" fill="#F3EEE3"/>
+    <g clip-path="url(#luma-clip)">
+      <rect x="92" y="118" width="744" height="82" fill="#EDE7DA"/>
+      <circle cx="126" cy="159" r="6" fill="#15332D" opacity=".28"/>
+      <circle cx="148" cy="159" r="6" fill="#15332D" opacity=".16"/>
+      <circle cx="170" cy="159" r="6" fill="#15332D" opacity=".1"/>
+      <rect x="590" y="148" width="108" height="22" rx="11" fill="#15332D" opacity=".07"/>
+      <rect x="714" y="148" width="82" height="22" rx="11" fill="#D98262" opacity=".7"/>
+      <rect x="92" y="200" width="118" height="574" fill="#15332D"/>
+      <path d="M133 247c12 0 20 8 20 19 0 10-7 16-17 16h-5c-10 0-17 5-17 13 0 9 8 15 19 15 11 0 19-5 23-12" stroke="#F3EEE3" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="121" cy="343" r="10" fill="#F3EEE3" opacity=".9"/>
+      <rect x="143" y="337" width="34" height="10" rx="5" fill="#F3EEE3" opacity=".64"/>
+      <circle cx="121" cy="393" r="10" fill="#F3EEE3" opacity=".2"/>
+      <rect x="143" y="387" width="40" height="10" rx="5" fill="#F3EEE3" opacity=".2"/>
+      <circle cx="121" cy="443" r="10" fill="#F3EEE3" opacity=".2"/>
+      <rect x="143" y="437" width="29" height="10" rx="5" fill="#F3EEE3" opacity=".2"/>
+      <circle cx="121" cy="720" r="22" fill="#D98262"/>
+      <path d="M121 708v24M109 720h24" stroke="#F3EEE3" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="244" y="242" width="142" height="13" rx="6.5" fill="#15332D" opacity=".22"/>
+      <rect x="244" y="270" width="318" height="39" rx="9" fill="#15332D"/>
+      <rect x="710" y="246" width="86" height="36" rx="18" fill="#F3EEE3" stroke="#15332D" stroke-opacity=".15"/>
+      <circle cx="746" cy="264" r="10" fill="#D98262"/>
+      <rect x="244" y="348" width="257" height="153" rx="18" fill="#15332D"/>
+      <rect x="272" y="377" width="72" height="10" rx="5" fill="#F3EEE3" opacity=".45"/>
+      <rect x="272" y="401" width="154" height="30" rx="6" fill="#F3EEE3"/>
+      <path d="M272 477c26-5 41-27 65-25 23 2 33 21 54 14 22-8 24-28 48-30 17-1 28 6 38 15" stroke="#D98262" stroke-width="4" stroke-linecap="round"/>
+      <rect x="521" y="348" width="275" height="153" rx="18" fill="#DCDFD0"/>
+      <circle cx="562" cy="391" r="20" fill="#AFCBBB"/>
+      <rect x="598" y="376" width="83" height="10" rx="5" fill="#15332D" opacity=".47"/>
+      <rect x="598" y="395" width="55" height="8" rx="4" fill="#15332D" opacity=".2"/>
+      <path d="M545 454c31-17 61-17 91 0 30 17 62 17 94 0" stroke="#15332D" stroke-width="2" opacity=".18"/>
+      <rect x="244" y="529" width="552" height="229" rx="20" fill="#FAF7EF"/>
+      <rect x="272" y="559" width="99" height="11" rx="5.5" fill="#15332D" opacity=".38"/>
+      <rect x="272" y="582" width="63" height="8" rx="4" fill="#15332D" opacity=".18"/>
+      <path d="M273 689c32-49 58-18 91-53 33-36 55-85 95-63 38 21 67 77 105 47 36-29 45-80 92-64 40 14 59 55 100 26 32-22 44-47 74-42" stroke="#D98262" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M273 689c32-49 58-18 91-53 33-36 55-85 95-63 38 21 67 77 105 47 36-29 45-80 92-64 40 14 59 55 100 26 32-22 44-47 74-42v102H273z" fill="url(#luma-area)"/>
+      <circle cx="559" cy="636" r="6" fill="#D98262" stroke="#FAF7EF" stroke-width="3"/>
+    </g>
+  </g>
+  <g filter="url(#luma-shadow)">
+    <rect x="842" y="196" width="276" height="218" rx="24" fill="#F3EEE3"/>
+    <circle cx="882" cy="238" r="18" fill="#D98262"/>
+    <rect x="914" y="229" width="71" height="9" rx="4.5" fill="#15332D" opacity=".37"/>
+    <rect x="914" y="245" width="43" height="7" rx="3.5" fill="#15332D" opacity=".16"/>
+    <rect x="878" y="282" width="121" height="28" rx="6" fill="#15332D"/>
+    <rect x="878" y="326" width="62" height="7" rx="3.5" fill="#15332D" opacity=".2"/>
+    <rect x="878" y="344" width="91" height="7" rx="3.5" fill="#15332D" opacity=".12"/>
+    <path d="M878 382h208" stroke="#15332D" stroke-opacity=".12"/>
+    <path d="M878 382c27-28 41-14 64-26 24-13 31-39 60-29 28 10 36 43 61 30 11-6 16-13 23-19" stroke="#15332D" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+  </g>
+  <g filter="url(#luma-shadow)">
+    <rect x="870" y="456" width="260" height="176" rx="24" fill="#AFCBBB"/>
+    <circle cx="914" cy="500" r="21" fill="#15332D"/>
+    <path d="M907 500h14M914 493v14" stroke="#F3EEE3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="950" y="490" width="90" height="9" rx="4.5" fill="#15332D" opacity=".55"/>
+    <rect x="950" y="507" width="56" height="7" rx="3.5" fill="#15332D" opacity=".27"/>
+    <rect x="898" y="552" width="203" height="48" rx="14" fill="#F3EEE3" opacity=".8"/>
+    <rect x="914" y="568" width="75" height="8" rx="4" fill="#15332D" opacity=".36"/>
+    <rect x="914" y="583" width="43" height="6" rx="3" fill="#15332D" opacity=".15"/>
+    <circle cx="1073" cy="576" r="13" fill="#D98262"/>
+  </g>
+  <g transform="rotate(8 1053 742)">
+    <rect x="1002" y="694" width="146" height="48" rx="24" fill="#D98262"/>
+    <rect x="1024" y="712" width="74" height="10" rx="5" fill="#F3EEE3" opacity=".9"/>
+    <circle cx="1120" cy="718" r="12" fill="#15332D" opacity=".8"/>
+  </g>
+  <rect width="1200" height="900" filter="url(#luma-grain)" opacity=".22"/>
+</svg>

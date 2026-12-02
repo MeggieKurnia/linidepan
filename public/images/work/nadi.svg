@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="nadi-bg" x1="80" y1="40" x2="1120" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C06B50"/>
+      <stop offset="1" stop-color="#9E4B35"/>
+    </linearGradient>
+    <filter id="nadi-shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#4E1A0F" flood-opacity=".3"/>
+    </filter>
+    <filter id="nadi-grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer>
+    </filter>
+    <clipPath id="nadi-tablet"><rect x="186" y="136" width="636" height="634" rx="28"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#nadi-bg)"/>
+  <circle cx="1040" cy="180" r="224" fill="#E7C9B8" opacity=".23"/>
+  <circle cx="1040" cy="180" r="170" stroke="#F6ECDD" stroke-opacity=".2"/>
+  <path d="M51 745c194-42 287-128 450-105 162 23 230 99 362 79 117-18 197-79 330-51" stroke="#F6ECDD" stroke-opacity=".13" stroke-width="1.5"/>
+  <path d="M-60 822c230-44 335-149 526-126 164 19 248 88 381 68 132-20 220-90 373-56v262H-60V822z" fill="#7C3524" opacity=".28"/>
+  <g filter="url(#nadi-shadow)" transform="rotate(-2 500 450)">
+    <rect x="186" y="136" width="636" height="634" rx="28" fill="#F5EFE3"/>
+    <g clip-path="url(#nadi-tablet)">
+      <rect x="186" y="136" width="636" height="74" fill="#EBE2D3"/>
+      <circle cx="220" cy="173" r="6" fill="#173A32" opacity=".26"/>
+      <circle cx="242" cy="173" r="6" fill="#173A32" opacity=".14"/>
+      <circle cx="264" cy="173" r="6" fill="#173A32" opacity=".09"/>
+      <rect x="650" y="162" width="140" height="22" rx="11" fill="#173A32" opacity=".08"/>
+      <rect x="218" y="246" width="235" height="18" rx="5" fill="#173A32"/>
+      <rect x="218" y="277" width="128" height="8" rx="4" fill="#173A32" opacity=".2"/>
+      <rect x="218" y="318" width="176" height="100" rx="16" fill="#173A32"/>
+      <rect x="244" y="340" width="56" height="8" rx="4" fill="#F5EFE3" opacity=".5"/>
+      <rect x="244" y="360" width="101" height="20" rx="4" fill="#F5EFE3"/>
+      <path d="M244 398h102" stroke="#A9C2AE" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+      <rect x="416" y="318" width="176" height="100" rx="16" fill="#A9C2AE"/>
+      <rect x="442" y="340" width="56" height="8" rx="4" fill="#173A32" opacity=".4"/>
+      <rect x="442" y="360" width="81" height="20" rx="4" fill="#173A32"/>
+      <circle cx="556" cy="393" r="14" fill="#F5EFE3" opacity=".7"/>
+      <rect x="614" y="318" width="176" height="100" rx="16" fill="#E8D5C3"/>
+      <circle cx="700" cy="364" r="30" fill="none" stroke="#173A32" stroke-width="10" stroke-opacity=".8"/>
+      <path d="M700 334a30 30 0 0129 24" stroke="#D98262" stroke-width="10" stroke-linecap="round"/>
+      <rect x="662" y="398" width="80" height="6" rx="3" fill="#173A32" opacity=".24"/>
+      <rect x="218" y="448" width="572" height="1" fill="#173A32" opacity=".12"/>
+      <rect x="218" y="480" width="112" height="10" rx="5" fill="#173A32" opacity=".45"/>
+      <rect x="218" y="515" width="172" height="161" rx="18" fill="#FBF8F1"/>
+      <rect x="242" y="539" width="124" height="79" rx="12" fill="#A9C2AE"/>
+      <path d="M273 588c0-22 12-39 34-48 3 21-8 39-34 48z" fill="#173A32"/>
+      <rect x="242" y="634" width="84" height="9" rx="4.5" fill="#173A32" opacity=".5"/>
+      <rect x="242" y="651" width="55" height="5" rx="2.5" fill="#173A32" opacity=".2"/>
+      <rect x="418" y="515" width="172" height="161" rx="18" fill="#FBF8F1"/>
+      <rect x="442" y="539" width="124" height="79" rx="12" fill="#D98262"/>
+      <circle cx="504" cy="579" r="28" fill="#F5EFE3" opacity=".3"/>
+      <rect x="442" y="634" width="84" height="9" rx="4.5" fill="#173A32" opacity=".5"/>
+      <rect x="442" y="651" width="55" height="5" rx="2.5" fill="#173A32" opacity=".2"/>
+      <rect x="618" y="515" width="172" height="161" rx="18" fill="#FBF8F1"/>
+      <rect x="642" y="539" width="124" height="79" rx="12" fill="#E8D5C3"/>
+      <path d="M674 598c13-28 29-40 48-38 13 2 22 12 24 26" stroke="#173A32" stroke-width="3" stroke-linecap="round"/>
+      <rect x="642" y="634" width="84" height="9" rx="4.5" fill="#173A32" opacity=".5"/>
+      <rect x="642" y="651" width="55" height="5" rx="2.5" fill="#173A32" opacity=".2"/>
+      <rect x="218" y="706" width="176" height="40" rx="20" fill="#173A32"/>
+      <rect x="246" y="722" width="74" height="8" rx="4" fill="#F5EFE3" opacity=".7"/>
+      <circle cx="366" cy="726" r="10" fill="#D98262"/>
+    </g>
+  </g>
+  <g filter="url(#nadi-shadow)" transform="rotate(5 947 320)">
+    <rect x="842" y="190" width="278" height="262" rx="22" fill="#F5EFE3"/>
+    <rect x="868" y="218" width="108" height="9" rx="4.5" fill="#173A32" opacity=".35"/>
+    <rect x="868" y="242" width="176" height="26" rx="5" fill="#173A32"/>
+    <path d="M868 296h224" stroke="#173A32" stroke-opacity=".1"/>
+    <circle cx="892" cy="332" r="20" fill="#A9C2AE"/>
+    <rect x="922" y="319" width="92" height="9" rx="4.5" fill="#173A32" opacity=".45"/>
+    <rect x="922" y="338" width="56" height="6" rx="3" fill="#173A32" opacity=".18"/>
+    <rect x="1044" y="318" width="48" height="28" rx="14" fill="#D98262"/>
+    <circle cx="892" cy="390" r="20" fill="#E8D5C3"/>
+    <rect x="922" y="377" width="77" height="9" rx="4.5" fill="#173A32" opacity=".45"/>
+    <rect x="922" y="396" width="47" height="6" rx="3" fill="#173A32" opacity=".18"/>
+    <rect x="1044" y="376" width="48" height="28" rx="14" fill="#173A32" opacity=".08"/>
+  </g>
+  <g filter="url(#nadi-shadow)" transform="rotate(-7 971 650)">
+    <rect x="850" y="538" width="248" height="250" rx="22" fill="#173A32"/>
+    <path d="M884 574h180" stroke="#F5EFE3" stroke-opacity=".2"/>
+    <rect x="884" y="603" width="52" height="8" rx="4" fill="#F5EFE3" opacity=".5"/>
+    <rect x="884" y="633" width="180" height="26" rx="4" fill="#F5EFE3"/>
+    <rect x="884" y="678" width="103" height="15" rx="3" fill="#F5EFE3" opacity=".35"/>
+    <rect x="884" y="708" width="144" height="15" rx="3" fill="#F5EFE3" opacity=".2"/>
+    <path d="M884 748h180" stroke="#F5EFE3" stroke-opacity=".15"/>
+    <rect x="884" y="759" width="77" height="8" rx="4" fill="#D98262"/>
+  </g>
+  <rect width="1200" height="900" filter="url(#nadi-grain)" opacity=".2"/>
+</svg>

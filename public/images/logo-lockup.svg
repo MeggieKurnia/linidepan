@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 80" fill="none">
+  <g transform="translate(4 8)">
+    <path d="M8 8 26 23 8 38" stroke="#15332D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M26 8 44 23 26 38" stroke="#15332D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <circle cx="47" cy="3" r="5" fill="#CF7656"/>
+  </g>
+  <text x="74" y="53" fill="#15332D" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-1.6">LiniDepan</text>
+  <text x="300" y="30" fill="#15332D" font-family="'DM Mono', monospace" font-size="9" opacity="0.6">®</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="arka-bg" x1="130" y1="20" x2="1080" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EDCD7A"/>
+      <stop offset="1" stop-color="#DDB65C"/>
+    </linearGradient>
+    <filter id="arka-shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#6A4A12" flood-opacity=".26"/>
+    </filter>
+    <filter id="arka-grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".76" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".15"/></feComponentTransfer>
+    </filter>
+    <clipPath id="arka-window"><rect x="108" y="122" width="744" height="656" rx="26"/></clipPath>
+    <clipPath id="arka-card-one"><rect x="300" y="300" width="202" height="230" rx="18"/></clipPath>
+    <clipPath id="arka-card-two"><rect x="528" y="300" width="202" height="230" rx="18"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="url(#arka-bg)"/>
+  <circle cx="986" cy="754" r="270" fill="#B65E44" opacity=".95"/>
+  <circle cx="986" cy="754" r="320" stroke="#173A32" stroke-opacity=".15"/>
+  <path d="M947 512c0-86 52-138 128-138s128 52 128 138v200H947V512z" fill="#F4EFE4" opacity=".28"/>
+  <path d="M80 790C284 724 445 775 618 740c173-35 306-122 520-78v238H80V790z" fill="#173A32" opacity=".08"/>
+  <g filter="url(#arka-shadow)" transform="rotate(-2 480 450)">
+    <rect x="108" y="122" width="744" height="656" rx="26" fill="#F7F2E8"/>
+    <g clip-path="url(#arka-window)">
+      <rect x="108" y="122" width="744" height="74" fill="#EDE6D8"/>
+      <circle cx="142" cy="159" r="6" fill="#173A32" opacity=".28"/>
+      <circle cx="164" cy="159" r="6" fill="#173A32" opacity=".16"/>
+      <circle cx="186" cy="159" r="6" fill="#173A32" opacity=".1"/>
+      <rect x="640" y="148" width="164" height="22" rx="11" fill="#173A32" opacity=".08"/>
+      <rect x="288" y="224" width="386" height="25" rx="6" fill="#173A32" opacity=".5"/>
+      <rect x="356" y="261" width="250" height="10" rx="5" fill="#173A32" opacity=".18"/>
+      <rect x="220" y="300" width="504" height="230" rx="22" fill="#173A32"/>
+      <rect x="300" y="300" width="202" height="230" fill="#A9C2AE"/>
+      <g clip-path="url(#arka-card-one)">
+        <circle cx="358" cy="366" r="66" fill="#F7F2E8" opacity=".32"/>
+        <path d="M300 482c39-26 63-4 92-29 29-25 64-83 110-55v132H300V482z" fill="#173A32" opacity=".18"/>
+        <rect x="326" y="492" width="98" height="9" rx="4.5" fill="#173A32" opacity=".65"/>
+        <rect x="326" y="510" width="58" height="5" rx="2.5" fill="#173A32" opacity=".28"/>
+      </g>
+      <g clip-path="url(#arka-card-two)">
+        <rect x="528" y="300" width="202" height="230" fill="#D98262"/>
+        <circle cx="629" cy="385" r="57" fill="#F7F2E8" opacity=".26"/>
+        <path d="M583 389h92M583 411h62M583 433h78" stroke="#F7F2E8" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+        <rect x="554" y="492" width="87" height="9" rx="4.5" fill="#F7F2E8" opacity=".9"/>
+        <rect x="554" y="510" width="51" height="5" rx="2.5" fill="#F7F2E8" opacity=".45"/>
+      </g>
+      <rect x="220" y="574" width="132" height="10" rx="5" fill="#173A32" opacity=".38"/>
+      <rect x="220" y="594" width="81" height="7" rx="3.5" fill="#173A32" opacity=".16"/>
+      <rect x="598" y="574" width="126" height="38" rx="19" fill="#173A32"/>
+      <rect x="624" y="589" width="62" height="8" rx="4" fill="#F7F2E8" opacity=".7"/>
+      <rect x="220" y="642" width="132" height="99" rx="15" fill="#EDE6D8"/>
+      <rect x="373" y="642" width="132" height="99" rx="15" fill="#EDE6D8"/>
+      <rect x="526" y="642" width="132" height="99" rx="15" fill="#EDE6D8"/>
+      <path d="M250 690h53M250 710h35M403 690h53M403 710h35M556 690h53M556 710h35" stroke="#173A32" stroke-opacity=".22" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g filter="url(#arka-shadow)" transform="rotate(5 964 290)">
+    <rect x="836" y="166" width="264" height="230" rx="22" fill="#173A32"/>
+    <circle cx="884" cy="218" r="20" fill="#D98262"/>
+    <rect x="918" y="207" width="84" height="9" rx="4.5" fill="#F7F2E8" opacity=".7"/>
+    <rect x="918" y="225" width="51" height="6" rx="3" fill="#F7F2E8" opacity=".24"/>
+    <path d="M864 271h208" stroke="#F7F2E8" stroke-opacity=".12"/>
+    <path d="M864 322V292M914 322V272M964 322V300M1014 322V256M1064 322V280" stroke="#A9C2AE" stroke-width="12" stroke-linecap="round"/>
+    <rect x="864" y="349" width="208" height="22" rx="11" fill="#F7F2E8" opacity=".1"/>
+  </g>
+  <g filter="url(#arka-shadow)">
+    <rect x="158" y="606" width="218" height="139" rx="22" fill="#F7F2E8" transform="rotate(-7 267 675)"/>
+    <circle cx="199" cy="651" r="17" fill="#A9C2AE"/>
+    <path d="M193 651l4 4 8-9" stroke="#173A32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="228" y="639" width="98" height="9" rx="4.5" fill="#173A32" opacity=".45"/>
+    <rect x="228" y="658" width="66" height="6" rx="3" fill="#173A32" opacity=".18"/>
+    <path d="M194 690h135" stroke="#173A32" stroke-opacity=".1"/>
+    <rect x="194" y="704" width="74" height="7" rx="3.5" fill="#D98262" opacity=".8"/>
+  </g>
+  <circle cx="1110" cy="130" r="38" fill="none" stroke="#173A32" stroke-width="1.5" opacity=".3"/>
+  <path d="M1110 101v58M1081 130h58" stroke="#173A32" stroke-width="1.5" opacity=".3"/>
+  <rect width="1200" height="900" filter="url(#arka-grain)" opacity=".2"/>
+</svg>
