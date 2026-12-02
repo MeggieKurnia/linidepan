@@ -20,5 +20,20 @@ $app = Application::configure(basePath: dirname(__DIR__))
         );
     })->create();
 $app->useStoragePath('/tmp/laravel-storage');
+$directories = [
+    '/tmp/laravel-storage/app',
+    '/tmp/laravel-storage/app/public',
+    '/tmp/laravel-storage/framework',
+    '/tmp/laravel-storage/framework/cache',
+    '/tmp/laravel-storage/framework/cache/data',
+    '/tmp/laravel-storage/framework/sessions',
+    '/tmp/laravel-storage/framework/views',
+    '/tmp/laravel-storage/logs',
+];
 
+foreach ($directories as $directory) {
+    if (!is_dir($directory)) {
+        mkdir($directory, 0775, true);
+    }
+}
 return $app;
