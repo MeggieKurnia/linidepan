@@ -1,23 +1,34 @@
 
 <?php
 
-use Illuminate\Http\Request;
+echo "STEP 1: PHP masuk<br>";
+flush();
+
+require __DIR__ . '/../vendor/autoload.php';
+
+echo "STEP 2: Vendor OK<br>";
+flush();
+
+$app = require __DIR__ . '/../bootstrap/app.php';
+
+echo "STEP 3: Laravel bootstrap OK<br>";
+flush();
 
 try {
-    require __DIR__ . '/../vendor/autoload.php';
+    $request = Illuminate\Http\Request::capture();
 
-    $app = require_once __DIR__ . '/../bootstrap/app.php';
+    echo "STEP 4: Request captured<br>";
+    flush();
 
-    $app->handleRequest(Request::capture());
+    $response = $app->handleRequest($request);
+
+    echo "STEP 5: Response selesai<br>";
+    flush();
 
 } catch (\Throwable $e) {
-    http_response_code(500);
-    header('Content-Type: application/json');
-
-    echo json_encode([
-        'error' => $e->getMessage(),
-        'file' => $e->getFile(),
-        'line' => $e->getLine(),
-        'trace' => $e->getTraceAsString(),
-    ], JSON_PRETTY_PRINT);
+    echo "<pre>";
+    echo $e->getMessage() . "\n";
+    echo $e->getFile() . ':' . $e->getLine();
+    echo "\n" . $e->getTraceAsString();
+    echo "</pre>";
 }
