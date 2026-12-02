@@ -5,18 +5,10 @@
       "runtime": "vercel-php@0.7.2"
     }
   },
-  "rewrites": [
+  "routes": [
     {
-      "source": "/build/(.*)",
-      "destination": "/public/build/$1"
-    },
-    {
-      "source": "/(css|js|images|storage|favicon.ico|robots.txt)/(.*)",
-      "destination": "/public/$1/$2"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/api/index.php"
+      "src": "/(.*)",
+      "dest": "/api/index.php"
     }
   ]
 }
