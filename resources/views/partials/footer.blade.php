@@ -4,7 +4,7 @@
         <div class="footer__top">
             <div class="footer__identity">
                 <a class="brand brand--light" href="{{ route('home') }}" aria-label="LiniDepan — kembali ke beranda">
-                    <img class="brand__mark" src="{{ asset('images/logo-light.svg') }}" alt="LiniDepan" width="40" height="40">
+                    <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="LiniDepan" width="40" height="40">
                 </a>
                 <p class="footer__statement">Tim forward deployed engineering yang masuk ke lantai operasional untuk membangun AI workflow, integrasi sistem, dan solusi yang siap produksi.</p>
                 <a class="footer__email" href="mailto:{{ config('site.email') }}">

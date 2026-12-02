@@ -1,7 +1,7 @@
 <header class="nav" data-nav>
     <div class="nav__bar">
         <a class="brand" href="{{ route('home') }}" aria-label="LiniDepan — kembali ke beranda">
-            <img class="brand__logo" src="{{ asset('logo.png') }}" alt="LiniDepan" width="2172" height="724">
+            <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="LiniDepan" width="40" height="40">
         </a>
 
         <nav class="nav__desktop" aria-label="Navigasi utama">

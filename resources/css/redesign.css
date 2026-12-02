@@ -36,7 +36,6 @@ body { background: var(--bg); color: var(--ink); }
 .nav.is-scrolled::before { border-color: rgba(24,43,39,.1); }
 .nav__bar { height: clamp(4.5rem, 6.5vw, 5.75rem); }
 .brand__mark { width: 2.55rem; height: 2.55rem; }
-.brand__logo { display: block; width: auto; height: clamp(1.95rem, 3vw, 2.45rem); border-radius: .4rem; }
 .brand__mark--on-dark { display: none; }
 .page-home .brand__mark--on-light { display: none; }
 .page-home .brand__mark--on-dark { display: inline-block; }
