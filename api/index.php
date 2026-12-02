@@ -1,20 +1,43 @@
 
 <?php
 
-header('Content-Type: text/plain');
+use Illuminate\Http\Request;
+use Illuminate\Contracts\Http\Kernel;
 
-echo "STEP 1: PHP OK\n";
+try {
+    require __DIR__ . '/../vendor/autoload.php';
 
-require __DIR__ . '/../vendor/autoload.php';
+    $app = require __DIR__ . '/../bootstrap/app.php';
 
-echo "STEP 2: Composer OK\n";
+    $kernel = $app->make(Kernel::class);
 
-$app = require __DIR__ . '/../bootstrap/app.php';
+    $request = Request::capture();
 
-echo "STEP 3: Laravel bootstrap OK\n";
+    $response = $kernel->handle($request);
 
-echo "STEP 4: Environment: " . $app->environment() . "\n";
+    $content = $response->getContent();
 
-echo "STEP 5: Storage: " . $app->storagePath() . "\n";
+    header('Content-Type: application/json');
 
-echo "STEP 6: DONE\n";
+    echo json_encode([
+        'status' => $response->getStatusCode(),
+        'environment' => $app->environment(),
+        'app_key_exists' => !empty(config('app.key')),
+        'content_length' => is_string($content) ? strlen($content) : null,
+        'content_preview' => is_string($content)
+            ? substr($content, 0, 1000)
+            : null,
+    ], JSON_PRETTY_PRINT);
+
+    $kernel->terminate($request, $response);
+
+} catch (\Throwable $e) {
+    http_response_code(500);
+    header('Content-Type: application/json');
+
+    echo json_encode([
+        'error' => $e->getMessage(),
+        'file' => $e->getFile(),
+        'line' => $e->getLine(),
+    ], JSON_PRETTY_PRINT);
+}
