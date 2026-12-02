@@ -1,2 +1,2 @@
 <?php
-echo "PHP RUNTIME WORKING";
+require __DIR__ . '/../public/index.php';
