@@ -1,4 +1,5 @@
 <?php
 
-// Meneruskan semua request ke public/index.php milik Laravel
-require __DIR__ . '/../public/index.php';
+header('Content-Type: text/plain');
+
+echo "PHP RUNTIME WORKING";
