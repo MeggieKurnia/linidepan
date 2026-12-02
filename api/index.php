@@ -8,7 +8,9 @@ require __DIR__ . '/../vendor/autoload.php';
 
 echo "STEP 2: Vendor OK<br>";
 flush();
-
+if (!is_dir('/tmp/laravel-storage/logs')) {
+    mkdir('/tmp/laravel-storage/logs', 0775, true);
+}
 $app = require __DIR__ . '/../bootstrap/app.php';
 
 echo "STEP 3: Laravel bootstrap OK<br>";
