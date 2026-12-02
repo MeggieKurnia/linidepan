@@ -1,7 +1,8 @@
 
 {
   "version": 2,
-  "outputDirectory": "public",
+  "outputDirectory": "vercel-output",
+  "buildCommand": "npm run build && rm -rf vercel-output && mkdir -p vercel-output && cp -R public/. vercel-output/ && rm -f vercel-output/index.php && rm -f vercel-output/.htaccess",
   "functions": {
     "api/*.php": {
       "runtime": "vercel-php@0.9.0"
