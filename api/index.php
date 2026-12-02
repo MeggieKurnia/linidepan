@@ -2,13 +2,24 @@
 
 header('Content-Type: application/json');
 
-$vendor = __DIR__ . '/../vendor';
+try {
+    require __DIR__ . '/../vendor/autoload.php';
 
-echo json_encode([
-    'vendor_exists' => is_dir($vendor),
-    'autoload_exists' => file_exists($vendor . '/autoload.php'),
-    'laravel_exists' => file_exists(
-        $vendor . '/laravel/framework/src/Illuminate/Foundation/Application.php'
-    ),
-    'vendor_path' => $vendor,
-]);
+    $app = require_once __DIR__ . '/../bootstrap/app.php';
+
+    echo json_encode([
+        'autoload' => 'OK',
+        'bootstrap' => 'OK',
+        'app_class' => get_class($app),
+    ], JSON_PRETTY_PRINT);
+
+} catch (\Throwable $e) {
+    http_response_code(500);
+
+    echo json_encode([
+        'error' => $e->getMessage(),
+        'file' => $e->getFile(),
+        'line' => $e->getLine(),
+        'trace' => $e->getTraceAsString(),
+    ], JSON_PRETTY_PRINT);
+}
