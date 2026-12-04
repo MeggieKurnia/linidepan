@@ -6,7 +6,7 @@
                 <a class="brand brand--light" href="{{ route('home') }}" aria-label="LiniDepan — kembali ke beranda">
                     <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="LiniDepan" width="40" height="40">
                 </a>
-                <p class="footer__statement">Tim forward deployed engineering yang masuk ke lantai operasional untuk membangun AI workflow, integrasi sistem, dan solusi yang siap produksi.</p>
+                <p class="footer__statement">Tim operational engineering yang membantu perusahaan membenahi proses bisnis melalui otomasi, integrasi sistem, dan software kustom yang siap produksi.</p>
                 <a class="footer__email" href="mailto:{{ config('site.email') }}">
                     <span>{{ config('site.email') }}</span>
                     <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -18,15 +18,16 @@
                     <p class="footer__heading">Jelajahi</p>
                     <a href="{{ route('work.index') }}">Karya</a>
                     <a href="{{ route('services.index') }}">Layanan</a>
-                    <a href="{{ route('about') }}">Studio</a>
+                    <a href="{{ route('about') }}">Tentang</a>
                     <a href="{{ route('process') }}">Proses</a>
                     <a href="{{ route('journal.index') }}">Journal</a>
                 </div>
                 <div class="footer__column">
-                    <p class="footer__heading">Layanan</p>
-                    <a href="{{ route('services.web') }}">Website</a>
-                    <a href="{{ route('services.mobile') }}">Aplikasi mobile</a>
-                    <a href="{{ route('services.system') }}">Sistem kustom</a>
+                    <p class="footer__heading">Solusi</p>
+                    <a href="{{ route('services.index') }}#operational-automation">Operational automation</a>
+                    <a href="{{ route('services.index') }}#enterprise-integration">Enterprise integration</a>
+                    <a href="{{ route('services.index') }}#custom-software">Custom software</a>
+                    <a href="{{ route('services.index') }}#data-intelligence">Data intelligence</a>
                     <a href="{{ route('contact') }}">Konsultasi awal</a>
                 </div>
                 <div class="footer__column">
@@ -41,7 +42,7 @@
 
         <div class="footer__address">
             <div>
-                <p class="footer__heading">Studio</p>
+                <p class="footer__heading">Perusahaan</p>
                 <p>{{ config('site.address.display') }}</p>
             </div>
             <div>

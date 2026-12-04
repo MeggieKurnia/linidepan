@@ -1,25 +1,25 @@
 @extends('layouts.app')
 
-@section('title', 'Layanan — Website, aplikasi mobile, dan sistem kustom | LiniDepan')
-@section('description', 'LiniDepan membantu merancang dan membangun website, aplikasi mobile, serta sistem kustom—dari riset dan desain sampai engineering dan perawatan.')
+@section('title', 'Solusi — Otomasi, Integrasi Sistem, Software Kustom | LiniDepan')
+@section('description', 'Solusi LiniDepan untuk operasional bisnis: operational automation, enterprise system integration, custom software engineering, dan data & operational intelligence.')
 @section('body_class', 'page-services')
 
 @section('content')
     <section class="page-hero page-hero--services">
         <div class="container">
             <div class="page-hero__top">
-                <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Layanan</p>
-                <span class="page-hero__meta" data-reveal>Strategy → Design → Build → Care</span>
+                <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Solusi</p>
+                <span class="page-hero__meta" data-reveal>Problem → Solution → Impact</span>
             </div>
             <div class="page-hero__title-wrap page-hero__title-wrap--wide">
-                <h1 class="page-hero__title" data-reveal>Dari kerangka<br>sampai <em>rilis.</em></h1>
-                <p class="page-hero__lede page-hero__lede--right" data-reveal>Kami bukan toko yang menjual halaman jadi. Kami masuk lebih dalam: memahami masalah, membentuk pengalaman, lalu membangun fondasi yang bisa dirawat.</p>
+                <h1 class="page-hero__title" data-reveal>Dari masalah operasional menjadi <em>solusi.</em></h1>
+                <p class="page-hero__lede page-hero__lede--right" data-reveal>Kami tidak menjual daftar teknologi. Kami membantu memilih pendekatan yang paling masuk akal untuk proses, sistem, dan data yang sudah Anda miliki.</p>
             </div>
             <div class="service-index-strip" data-reveal>
-                <a href="{{ route('services.web') }}">01 — Website & web app</a>
-                <a href="{{ route('services.mobile') }}">02 — Aplikasi mobile</a>
-                <a href="{{ route('services.system') }}">03 — Sistem kustom</a>
-                <span>04 — Product support</span>
+                <a href="#operational-automation">01 — Operational automation</a>
+                <a href="#enterprise-integration">02 — Enterprise integration</a>
+                <a href="#custom-software">03 — Custom software</a>
+                <a href="#data-intelligence">04 — Data intelligence</a>
             </div>
         </div>
     </section>
@@ -30,11 +30,11 @@
             <div class="service-intro-grid">
                 <div>
                     <p class="eyebrow">Bukan daftar fitur.</p>
-                    <h2 class="statement" data-reveal>Setiap layanan dimulai dari pertanyaan yang <em>sama:</em> apa yang harus berubah?</h2>
+                    <h2 class="statement" data-reveal>Setiap solusi dimulai dari pertanyaan yang <em>sama:</em> proses apa yang harus diperbaiki?</h2>
                 </div>
                 <div class="service-intro-grid__aside" data-reveal>
-                    <p>Website, aplikasi, atau sistem hanyalah bentuk. Yang penting adalah perubahan yang ingin Anda ciptakan: pelanggan lebih percaya, tim lebih cepat, atau ide lebih mudah dipahami.</p>
-                    <p>Karena itu kami selalu memulai dengan percakapan dan pemetaan—bukan proposal yang langsung berisi daftar halaman.</p>
+                    <p>Otomasi, integrasi, atau aplikasi kustom hanyalah cara. Yang menentukan adalah perubahan yang ingin dicapai: pekerjaan lebih ringan, data lebih akurat, atau keputusan lebih cepat.</p>
+                    <p>Karena itu kami memetakan proses dan sistem terlebih dahulu, lalu memilih solusi yang paling sesuai—bukan sebaliknya.</p>
                 </div>
             </div>
         </div>
@@ -42,62 +42,81 @@
 
     <section class="section service-deep-dives">
         <div class="container">
-            <x-section-label index="02" label="Tiga disiplin" />
+            <x-section-label index="02" label="Empat kategori solusi" />
 
-            <article class="service-dive" data-reveal>
+            <article class="service-dive" id="operational-automation" data-reveal>
                 <div class="service-dive__index">01</div>
                 <div class="service-dive__content">
-                    <p class="eyebrow">Website & web app</p>
-                    <h2>Kehadiran digital yang <em>bekerja.</em></h2>
-                    <p>Website company profile yang meyakinkan, toko online yang tidak melelahkan, atau web app yang menopang operasi. Semuanya dirancang sebagai satu sistem—bukan kumpulan halaman.</p>
+                    <p class="eyebrow">Operational Automation</p>
+                    <h2>Pekerjaan berulang yang <em>berhenti menyita waktu.</em></h2>
+                    <p>Untuk proses yang masih dikerjakan manual: input data, validasi, persetujuan, dan pelaporan. Kami merancang otomasi yang mengurangi pekerjaan berulang, dengan jalur eskalasi untuk kasus yang tidak standar.</p>
                     <div class="service-dive__tags">
-                        <span>Company profile</span><span>Commerce</span><span>Web application</span><span>CMS</span>
+                        <span>Workflow automation</span><span>AI agent</span><span>Approval automation</span><span>Reporting automation</span>
                     </div>
-                    <a class="btn btn--outline" href="{{ route('services.web') }}" data-magnetic>
-                        <span>Lihat layanan website</span>
+                    <a class="btn btn--outline" href="{{ route('contact') }}" data-magnetic>
+                        <span>Diskusikan proses ini</span>
                         <span class="btn__icon" aria-hidden="true">↗</span>
                     </a>
                 </div>
                 <div class="service-dive__media">
-                    <img src="{{ asset('images/work/luma.svg') }}" alt="Contoh antarmuka web app Luma" loading="lazy">
+                    <img src="{{ asset('images/work/luma.svg') }}" alt="Ilustrasi solusi operational automation" loading="lazy">
                 </div>
             </article>
 
-            <article class="service-dive service-dive--reverse" data-reveal>
+            <article class="service-dive service-dive--reverse" id="enterprise-integration" data-reveal>
                 <div class="service-dive__index">02</div>
                 <div class="service-dive__content">
-                    <p class="eyebrow">Aplikasi mobile</p>
-                    <h2>Produk yang tinggal di <em>saku.</em></h2>
-                    <p>Aplikasi yang memahami konteks pengguna: tangan yang sibuk, sinyal yang hilang, dan waktu yang singkat. Kami merancang alur mobile yang cepat, jelas, dan tetap terasa personal.</p>
+                    <p class="eyebrow">Enterprise System Integration</p>
+                    <h2>Sistem yang akhirnya <em>saling bicara.</em></h2>
+                    <p>Untuk ERP, database, dan aplikasi yang berjalan sendiri-sendiri. Kami membangun lapisan integrasi agar data berpindah tanpa input ulang, termasuk dari sistem lama yang tidak punya dokumentasi lengkap.</p>
                     <div class="service-dive__tags">
-                        <span>iOS</span><span>Android</span><span>React Native</span><span>Offline-first</span>
+                        <span>ERP integration</span><span>API integration</span><span>Database sync</span><span>Legacy integration</span>
                     </div>
-                    <a class="btn btn--outline" href="{{ route('services.mobile') }}" data-magnetic>
-                        <span>Lihat layanan mobile</span>
+                    <a class="btn btn--outline" href="{{ route('contact') }}" data-magnetic>
+                        <span>Diskusikan integrasi</span>
                         <span class="btn__icon" aria-hidden="true">↗</span>
                     </a>
                 </div>
                 <div class="service-dive__media">
-                    <img src="{{ asset('images/work/tanam.svg') }}" alt="Contoh antarmuka aplikasi mobile Tanam" loading="lazy">
+                    <img src="{{ asset('images/work/rangkai.svg') }}" alt="Ilustrasi solusi enterprise system integration" loading="lazy">
                 </div>
             </article>
 
-            <article class="service-dive" data-reveal>
+            <article class="service-dive" id="custom-software" data-reveal>
                 <div class="service-dive__index">03</div>
                 <div class="service-dive__content">
-                    <p class="eyebrow">Sistem kustom</p>
-                    <h2>Operasi yang <em>saling terhubung.</em></h2>
-                    <p>Ketika spreadsheet mulai menghambat, saatnya membangun sistem yang mengikuti cara kerja tim—bukan memaksa tim mengikuti alat yang tidak cocok.</p>
+                    <p class="eyebrow">Custom Software Engineering</p>
+                    <h2>Aplikasi yang mengikuti <em>cara kerja tim.</em></h2>
+                    <p>Untuk proses yang tidak lagi cukup ditangani spreadsheet. Kami membangun aplikasi internal, manajemen inventori, distribusi, dan dashboard operasional yang sesuai dengan alur kerja nyata.</p>
                     <div class="service-dive__tags">
-                        <span>ERP</span><span>CRM</span><span>Internal tools</span><span>Integrations</span>
+                        <span>Internal applications</span><span>Inventory</span><span>Distribution</span><span>Operational dashboards</span>
                     </div>
-                    <a class="btn btn--outline" href="{{ route('services.system') }}" data-magnetic>
-                        <span>Lihat sistem kustom</span>
+                    <a class="btn btn--outline" href="{{ route('contact') }}" data-magnetic>
+                        <span>Diskusikan aplikasi</span>
                         <span class="btn__icon" aria-hidden="true">↗</span>
                     </a>
                 </div>
                 <div class="service-dive__media">
-                    <img src="{{ asset('images/work/rangkai.svg') }}" alt="Contoh antarmuka sistem logistik Rangkai" loading="lazy">
+                    <img src="{{ asset('images/work/nadi.svg') }}" alt="Ilustrasi solusi custom software engineering" loading="lazy">
+                </div>
+            </article>
+
+            <article class="service-dive service-dive--reverse" id="data-intelligence" data-reveal>
+                <div class="service-dive__index">04</div>
+                <div class="service-dive__content">
+                    <p class="eyebrow">Data &amp; Operational Intelligence</p>
+                    <h2>Keputusan dari data yang <em>tepat waktu.</em></h2>
+                    <p>Untuk laporan yang datang terlambat dan angka yang sulit dipercaya. Kami menyatukan data operasional, mengotomatiskan pelaporan, dan membangun pemantauan bisnis yang bisa dipakai sehari-hari.</p>
+                    <div class="service-dive__tags">
+                        <span>Real-time sync</span><span>Reporting automation</span><span>Business monitoring</span><span>Operational analytics</span>
+                    </div>
+                    <a class="btn btn--outline" href="{{ route('contact') }}" data-magnetic>
+                        <span>Diskusikan data Anda</span>
+                        <span class="btn__icon" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+                <div class="service-dive__media">
+                    <img src="{{ asset('images/work/biru.svg') }}" alt="Ilustrasi solusi data dan operational intelligence" loading="lazy">
                 </div>
             </article>
         </div>
@@ -107,31 +126,31 @@
         <div class="container">
             <x-section-label index="03" label="Cara bekerja sama" light />
             <div class="section-heading section-heading--split">
-                <h2 data-reveal>Tiga cara untuk<br><em>mulai.</em></h2>
-                <p data-reveal>Tidak semua proyek butuh tim penuh sejak hari pertama. Kami menyesuaikan bentuk kerja sama dengan tingkat kejelasan yang Anda miliki.</p>
+                <h2 data-reveal>Tiga model engagement yang <em>jelas.</em></h2>
+                <p data-reveal>Bentuk kerja sama disesuaikan dengan tingkat kejelasan dan kebutuhan perusahaan Anda.</p>
             </div>
 
             <div class="engagement-grid">
                 <article class="engagement-card" data-reveal>
                     <span class="engagement-card__num">01</span>
-                    <p class="eyebrow eyebrow--light">Untuk ide yang baru</p>
-                    <h3>Product sprint</h3>
-                    <p>Satu hingga tiga minggu untuk memetakan masalah, menguji arah, dan menghasilkan prototipe yang bisa dilihat bersama.</p>
-                    <ul><li>Discovery</li><li>Prototype</li><li>Roadmap awal</li></ul>
+                    <p class="eyebrow eyebrow--light">Sebelum membangun</p>
+                    <h3>Operational Assessment</h3>
+                    <p>Audit dan analisis proses operasional untuk menemukan bottleneck, ketergantungan data, dan prioritas perbaikan.</p>
+                    <ul><li>Pemetaan proses</li><li>Audit data dan sistem</li><li>Rekomendasi prioritas</li></ul>
                 </article>
                 <article class="engagement-card" data-reveal>
                     <span class="engagement-card__num">02</span>
-                    <p class="eyebrow eyebrow--light">Untuk produk yang dibangun</p>
-                    <h3>Build partnership</h3>
-                    <p>Tim lintas disiplin yang bekerja bersama tim Anda untuk merancang dan membangun produk dari awal sampai rilis.</p>
-                    <ul><li>Design + engineering</li><li>Iterasi dua mingguan</li><li>Peluncuran</li></ul>
+                    <p class="eyebrow eyebrow--light">Untuk ruang lingkup yang jelas</p>
+                    <h3>Project-Based Engineering</h3>
+                    <p>Pengembangan aplikasi, otomasi, dan integrasi berdasarkan ruang lingkup proyek yang disepakati.</p>
+                    <ul><li>Ruang lingkup terukur</li><li>Pengembangan &amp; integrasi</li><li>Serah terima</li></ul>
                 </article>
                 <article class="engagement-card" data-reveal>
                     <span class="engagement-card__num">03</span>
-                    <p class="eyebrow eyebrow--light">Untuk produk yang berjalan</p>
-                    <h3>Care & scale</h3>
-                    <p>Audit, perbaikan, dan pengembangan berkelanjutan untuk produk yang sudah hidup tetapi ingin tumbuh lebih rapi.</p>
-                    <ul><li>Audit pengalaman</li><li>Performance</li><li>Iterasi bulanan</li></ul>
+                    <p class="eyebrow eyebrow--light">Untuk sistem yang berjalan</p>
+                    <h3>Managed Engineering</h3>
+                    <p>Maintenance, monitoring, support, dan pengembangan berkelanjutan untuk sistem yang sudah dipakai.</p>
+                    <ul><li>Monitoring &amp; support</li><li>Perawatan sistem</li><li>Pengembangan bertahap</li></ul>
                 </article>
             </div>
         </div>
@@ -142,17 +161,17 @@
             <x-section-label index="04" label="Pertanyaan" />
             <div class="faq-grid">
                 <div class="faq-grid__head">
-                    <h2 data-reveal>Hal yang sering<br><em>ditanyakan.</em></h2>
+                    <h2 data-reveal>Hal yang sering <em>ditanyakan.</em></h2>
                     <p data-reveal>Belum menemukan jawabannya? Kirimkan pertanyaan Anda lewat email—kami senang berbincang.</p>
                     <a class="text-link" href="mailto:{{ config('site.email') }}">Tulis ke {{ config('site.email') }} <span aria-hidden="true">↗</span></a>
                 </div>
                 <div class="faq-grid__items" data-reveal>
                     <x-faq :items="[
-                        ['q' => 'Apakah bisa mulai dari desain saja?', 'a' => 'Bisa. Kami sering masuk pada tahap product design atau audit pengalaman, lalu tim internal Anda yang melanjutkan engineering. Kami juga bisa mendampingi proses handoff agar hasilnya tetap sesuai niat desain.'],
-                        ['q' => 'Berapa lama sebuah proyek berjalan?', 'a' => 'Tergantung ruang lingkup dan kejelasan arah. Website company profile biasanya 6–10 minggu, produk digital atau sistem kustom bisa 12–24 minggu. Kami akan memberi estimasi setelah sesi discovery singkat.'],
-                        ['q' => 'Apakah LiniDepan hanya memakai Laravel?', 'a' => 'Tidak. Laravel adalah salah satu fondasi favorit kami untuk web dan sistem, tetapi kami memilih stack sesuai kebutuhan—termasuk React, Vue, React Native, Node.js, atau integrasi dengan sistem yang sudah Anda miliki.'],
-                        ['q' => 'Bagaimana setelah produk diluncurkan?', 'a' => 'Kami menyediakan masa pendampingan dan opsi care lanjutan. Fokusnya bukan sekadar memperbaiki bug, tetapi merawat performa, aksesibilitas, dan pengembangan fitur berdasarkan penggunaan nyata.'],
-                        ['q' => 'Apakah tim kami bisa terlibat?', 'a' => 'Sangat bisa, bahkan kami mendorongnya. Keterlibatan tim Anda lewat sesi kerja bersama, review, dan dokumentasi membuat pengetahuan tetap tinggal di organisasi setelah proyek selesai.'],
+                        ['q' => 'Bagaimana menentukan solusi yang tepat?', 'a' => 'Kami memulai dengan memahami proses dan sistem yang ada. Dari situ kami menentukan apakah masalahnya lebih tepat diselesaikan dengan otomasi, integrasi, aplikasi kustom, atau perbaikan data.'],
+                        ['q' => 'Apakah bisa terhubung dengan ERP yang sudah berjalan?', 'a' => 'Bisa. Kami memetakan struktur data dan akses yang tersedia, lalu menentukan pendekatan integrasi yang sesuai dengan kondisi sistem.'],
+                        ['q' => 'Apakah harus mengganti sistem lama?', 'a' => 'Tidak selalu. Banyak kasus lebih efektif diselesaikan dengan lapisan integrasi yang membuat sistem lama dan baru bisa bekerja berdampingan.'],
+                        ['q' => 'Apakah LiniDepan membangun aplikasi dari nol?', 'a' => 'Jika dibutuhkan, ya. Namun kami juga mempertimbangkan komponen atau sistem yang sudah ada agar investasi Anda tidak terbuang.'],
+                        ['q' => 'Bagaimana dengan keamanan dan hak akses?', 'a' => 'Keamanan, peran pengguna, dan jejak audit dipertimbangkan sejak perancangan, terutama untuk sistem yang menyentuh data operasional dan keuangan.'],
                     ]" />
                 </div>
             </div>
@@ -160,9 +179,9 @@
     </section>
 
     <x-cta
-        eyebrow="Siap memulai?"
-        title="Pilih bentuk kerja sama yang paling masuk akal."
-        text="Tidak yakin harus mulai dari mana? Itu justru percakapan yang tepat untuk dibuka."
-        label="Ceritakan kebutuhan Anda"
+        eyebrow="Siap mendiskusikan solusi?"
+        title="Ceritakan proses yang paling menghambat bisnis Anda."
+        text="Kami akan membantu memetakan pendekatan yang paling masuk akal—tanpa memaksakan solusi yang belum tentu dibutuhkan."
+        label="Diskusikan Kebutuhan Anda"
     />
 @endsection

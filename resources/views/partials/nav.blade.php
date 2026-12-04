@@ -15,7 +15,7 @@
             </a>
             <a class="nav__link {{ request()->routeIs('about') ? 'is-active' : '' }}" href="{{ route('about') }}" @if(request()->routeIs('about')) aria-current="page" @endif>
                 <span class="nav__link-index">03</span>
-                <span class="nav__link-text">Studio</span>
+                <span class="nav__link-text">Tentang</span>
             </a>
             <a class="nav__link {{ request()->routeIs('process') ? 'is-active' : '' }}" href="{{ route('process') }}" @if(request()->routeIs('process')) aria-current="page" @endif>
                 <span class="nav__link-index">04</span>
@@ -28,7 +28,7 @@
         </nav>
 
         <a class="nav__cta" href="{{ route('home') }}#bedah-masalah" data-magnetic>
-            <span>Bedah masalah</span>
+            <span>Diskusikan masalah</span>
             <span class="nav__cta-arrow" aria-hidden="true">
                 <svg viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
@@ -50,7 +50,7 @@
         <nav class="mobile-menu__nav" aria-label="Navigasi mobile">
             <a href="{{ route('work.index') }}"><span>01</span>Karya</a>
             <a href="{{ route('services.index') }}"><span>02</span>Layanan</a>
-            <a href="{{ route('about') }}"><span>03</span>Studio</a>
+            <a href="{{ route('about') }}"><span>03</span>Tentang</a>
             <a href="{{ route('process') }}"><span>04</span>Proses</a>
             <a href="{{ route('journal.index') }}"><span>05</span>Journal</a>
             <a href="{{ route('contact') }}"><span>06</span>Kontak</a>

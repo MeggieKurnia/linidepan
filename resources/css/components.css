@@ -2126,6 +2126,10 @@ body.menu-open .mobile-menu__nav a:nth-child(6) {
     gap: 2rem;
 }
 
+.process-track--five {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 .process-track__line {
     position: absolute;
     top: 1.35rem;

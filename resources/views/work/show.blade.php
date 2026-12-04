@@ -6,7 +6,7 @@
     $nextProject = $projects[$projectKeys[($currentIndex + 1) % count($projectKeys)]];
 @endphp
 
-@section('title', $project['name'].' — '.$project['descriptor'].' | LiniDepan')
+@section('title', $project['name'].' — Illustrative Scenario | LiniDepan')
 @section('description', $project['summary'])
 @section('body_class', 'page-case-study')
 
@@ -14,8 +14,8 @@
     <header class="case-hero" style="--case-accent: {{ $project['accent'] }}">
         <div class="container">
             <div class="case-hero__top">
-                <a class="case-hero__back" href="{{ route('work.index') }}" data-reveal>← Semua karya</a>
-                <span class="case-hero__meta" data-reveal>{{ $project['category'] }} / {{ $project['year'] }}</span>
+                <a class="case-hero__back" href="{{ route('work.index') }}" data-reveal>← Semua skenario</a>
+                <span class="case-hero__meta" data-reveal>{{ $project['category'] }} / Illustrative Scenario</span>
             </div>
 
             <div class="case-hero__title-row">
@@ -30,12 +30,12 @@
 
             <div class="case-hero__meta-grid" data-reveal>
                 <div>
-                    <span>Client</span>
-                    <strong>{{ $project['client'] }}</strong>
+                    <span>Industri</span>
+                    <strong>{{ $project['category'] }}</strong>
                 </div>
                 <div>
-                    <span>Tahun</span>
-                    <strong>{{ $project['year'] }}</strong>
+                    <span>Status</span>
+                    <strong>Illustrative Scenario</strong>
                 </div>
                 <div class="case-hero__services">
                     <span>Lingkup</span>
@@ -48,15 +48,15 @@
         <div class="case-cover" data-reveal>
             <div class="container">
                 <div class="case-cover__frame" data-tilt>
-                    <img src="{{ asset($project['image']) }}" alt="Visual utama proyek {{ $project['name'] }} — {{ $project['descriptor'] }}" width="1200" height="900">
-                    <div class="case-cover__badge">{{ $project['category'] }}</div>
+                    <img src="{{ asset($project['image']) }}" alt="Ilustrasi skenario {{ $project['name'] }} — {{ $project['descriptor'] }}" width="1200" height="900">
+                    <div class="case-cover__badge">Illustrative Scenario</div>
                 </div>
             </div>
         </div>
     </header>
 
     <x-marquee
-        :items="[$project['name'], $project['descriptor'], $project['category'], $project['year']]"
+        :items="[$project['name'], $project['category'], 'Illustrative Scenario', 'Operational engineering']"
         class="marquee--case"
     />
 
@@ -70,6 +70,21 @@
                 </div>
                 <div class="case-context__body">
                     <p class="case-context__challenge" data-reveal>{{ $project['challenge'] }}</p>
+
+                    <div class="proof-block" data-reveal>
+                        <span>Proses yang berjalan</span>
+                        <ul class="fde-step__list">
+                            @foreach($project['existing_process'] as $process)
+                                <li>{{ $process }}</li>
+                            @endforeach
+                        </ul>
+                    </div>
+
+                    <div class="proof-block" data-reveal>
+                        <span>Hambatan utama</span>
+                        <p>{{ $project['bottleneck'] }}</p>
+                    </div>
+
                     <div class="case-facts" data-reveal>
                         @foreach($project['facts'] as $fact)
                             <div class="case-fact">
@@ -85,10 +100,10 @@
 
     <section class="section section--dark case-approach">
         <div class="container">
-            <x-section-label index="02" label="Pendekatan" light />
+            <x-section-label index="02" label="Solusi &amp; pendekatan" light />
             <div class="section-heading section-heading--split">
-                <h2 data-reveal>Keputusan yang<br>kami <em>jaga.</em></h2>
-                <p data-reveal>Setiap proyek punya kompromi. Yang penting adalah tahu alasan di baliknya dan memastikan alasan itu tetap hidup sampai produksi.</p>
+                <h2 data-reveal>Solusi yang <em>diusulkan.</em></h2>
+                <p data-reveal>{{ $project['solution'] }}</p>
             </div>
 
             <div class="case-approach__list">
@@ -106,25 +121,25 @@
 
     <section class="section case-gallery-section">
         <div class="container">
-            <x-section-label index="03" label="Detail" />
+            <x-section-label index="03" label="Implementasi &amp; teknologi" />
             <div class="case-gallery">
                 <div class="case-gallery__sticky" data-reveal>
-                    <p class="eyebrow">Satu produk, banyak momen.</p>
-                    <h2>Dirancang untuk terasa <em>wajar.</em></h2>
-                    <p>Kami tidak hanya memikirkan layar yang terlihat di presentasi. Kami memikirkan momen ketika produk dipakai sambil berjalan, terburu-buru, atau dalam keadaan tidak sempurna.</p>
+                    <p class="eyebrow">Teknologi yang terlibat.</p>
+                    <h2>Dirancang untuk terhubung dengan <em>sistem yang ada.</em></h2>
+                    <p>Solusi tidak dibangun sebagai pulau baru. Kami menyesuaikan pendekatan dengan sistem, data, dan proses yang sudah berjalan di perusahaan.</p>
                     <ul class="case-gallery__list">
-                        @foreach($project['services'] as $service)
-                            <li>{{ $service }}</li>
+                        @foreach($project['technology'] as $tech)
+                            <li>{{ $tech }}</li>
                         @endforeach
                     </ul>
                 </div>
                 <div class="case-gallery__media" data-reveal>
                     <div class="case-gallery__image case-gallery__image--main">
-                        <img src="{{ asset($project['image']) }}" alt="Detail antarmuka {{ $project['name'] }}" loading="lazy">
+                        <img src="{{ asset($project['image']) }}" alt="Ilustrasi solusi {{ $project['name'] }}" loading="lazy">
                     </div>
                     <div class="case-gallery__caption">
-                        <span>{{ $project['year'] }}</span>
-                        <p>Antarmuka {{ $project['name'] }} — dirancang dan dibangun oleh LiniDepan.</p>
+                        <span>Illustrative Scenario</span>
+                        <p>Ilustrasi alur dan solusi {{ $project['name'] }}. Bukan representasi klien aktual.</p>
                     </div>
                 </div>
             </div>
@@ -133,14 +148,14 @@
 
     <section class="section case-outcome">
         <div class="container">
-            <x-section-label index="04" label="Hasil" />
+            <x-section-label index="04" label="Dampak bisnis" />
             <div class="case-outcome__grid">
                 <span class="case-outcome__quote-mark" aria-hidden="true">“</span>
                 <div>
                     <p class="case-outcome__lead" data-reveal>{{ $project['outcome'] }}</p>
                     <div class="case-outcome__note" data-reveal>
-                        <span>Catatan studio</span>
-                        <p>Kami mengukur keberhasilan bukan hanya dari peluncuran, tetapi dari seberapa tenang tim dapat merawat produk setelahnya.</p>
+                        <span>Placeholder</span>
+                        <p>Angka penghematan, persentase efisiensi, dan testimoni tidak ditampilkan karena belum tersedia data yang terverifikasi. Bagian ini akan diperbarui setelah implementasi dan persetujuan publikasi.</p>
                     </div>
                 </div>
             </div>
@@ -149,7 +164,7 @@
 
     <section class="next-project" style="--case-accent: {{ $project['accent'] }}">
         <div class="container">
-            <span class="next-project__label">Proyek berikutnya</span>
+            <span class="next-project__label">Skenario berikutnya</span>
             <a class="next-project__link" href="{{ route('work.'.$nextProject['slug']) }}" data-cursor="Lanjut">
                 <span class="next-project__name">{{ $nextProject['name'] }}</span>
                 <span class="next-project__arrow" aria-hidden="true">↗</span>
@@ -159,9 +174,9 @@
     </section>
 
     <x-cta
-        eyebrow="Punya cerita serupa?"
-        title="Setiap produk dimulai dari percakapan yang jujur."
-        text="Bawa masalahnya, bukan hanya solusinya. Kami akan membantu melihat dari sudut yang mungkin belum terpikirkan."
-        label="Mulai percakapan"
+        eyebrow="Punya masalah serupa?"
+        title="Setiap perbaikan operasional dimulai dari pemahaman yang jujur."
+        text="Bawa kondisi proses Anda, bukan hanya daftar fitur. Kami akan membantu melihat pendekatan teknologi yang paling masuk akal."
+        label="Diskusikan Kebutuhan Anda"
     />
 @endsection

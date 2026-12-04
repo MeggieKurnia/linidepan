@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'LiniDepan — Rekayasa Sistem & Otomasi AI di Lapangan Operasional')
-@section('description', 'LiniDepan menerjunkan engineer ke lapangan operasional untuk merekayasa sistem, otomasi AI, dan integrasi data yang siap produksi—dalam minggu, bukan bulan.')
+@section('title', 'LiniDepan — Operational Engineering untuk Efisiensi Bisnis')
+@section('description', 'LiniDepan membantu perusahaan menengah dan besar membenahi proses operasional melalui otomasi, integrasi sistem, dan software kustom yang siap produksi.')
 @section('body_class', 'page-home')
 
 @section('content')
@@ -10,7 +10,7 @@
         <div class="hero__glow" aria-hidden="true"></div>
 
         <div class="container hero__topline" data-hero-item>
-            <span class="hero__topline-item"><i class="hero__topline-dot" aria-hidden="true"></i> Menerima 2 proyek intervensi kuartal ini</span>
+            <span class="hero__topline-item"><i class="hero__topline-dot" aria-hidden="true"></i> Menerima 2 engagement operasional kuartal ini</span>
             <span class="hero__topline-item hero__topline-item--meta">Jakarta, ID <span aria-hidden="true">/</span> <span data-clock>--:--</span> WIB</span>
         </div>
 
@@ -18,27 +18,27 @@
             <div class="hero__copy">
                 <p class="eyebrow hero__eyebrow" data-hero-item>
                     <span class="eyebrow__dot"></span>
-                    Rekayasa sistem & otomasi AI — Jakarta, ID
+                    Operational engineering — Jakarta, ID
                 </p>
 
                 <h1 class="hero__title">
-                    <span class="hero__line"><span class="hero__line-inner">Kami tidak</span></span>
-                    <span class="hero__line"><span class="hero__line-inner">menunggu brief.</span></span>
-                    <span class="hero__line hero__line--serif"><span class="hero__line-inner">Kami masuk ke <em>lapangan.</em></span></span>
+                    <span class="hero__line"><span class="hero__line-inner">Kami membenahi</span></span>
+                    <span class="hero__line"><span class="hero__line-inner">operasional bisnis</span></span>
+                    <span class="hero__line hero__line--serif"><span class="hero__line-inner">lewat <em>rekayasa teknologi.</em></span></span>
                 </h1>
 
                 <div class="hero__lower" data-hero-item>
-                    <p class="hero__lede">LiniDepan menerjunkan engineer langsung ke proses bisnis Anda untuk menemukan bottleneck yang tidak muncul di ruang meeting—lalu membangun AI workflow, integrasi ERP, dan sistem yang siap produksi. Dalam minggu, bukan bulan.</p>
+                    <p class="hero__lede">LiniDepan membantu perusahaan mengatasi proses manual, sistem yang terpisah, dan data yang tidak sinkron—melalui otomasi, integrasi, dan software kustom yang siap produksi. Kami tidak menunggu brief. Kami masuk ke lapangan.</p>
                     <div class="hero__actions">
                         <a class="btn btn--dark" href="#bedah-masalah" data-magnetic>
-                            <span>Bedah Masalah Operasional</span>
+                            <span>Diskusikan Masalah Operasional Anda</span>
                             <span class="btn__icon" aria-hidden="true">
                                 <svg viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
                             </span>
                         </a>
-                        <a class="text-link" href="#studi-kasus">Lihat Studi Kasus <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="{{ route('services.index') }}">Lihat Solusi Kami <span aria-hidden="true">→</span></a>
                     </div>
-                    <p class="hero__microcopy">30 menit. Tanpa komitmen. Tanpa proposal tebal.</p>
+                    <p class="hero__microcopy">Untuk CEO, COO, CTO, Head of Operations, dan IT Director.</p>
                 </div>
             </div>
 
@@ -52,23 +52,23 @@
                 <article class="field-card">
                     <div class="field-card__head">
                         <span class="field-card__live"><i aria-hidden="true"></i> Field log</span>
-                        <span>Minggu 1</span>
+                        <span>Observasi</span>
                     </div>
                     <h2 class="field-card__title">Masalah tidak selalu ada di dashboard.</h2>
                     <ul class="field-card__list">
-                        <li><span>06.40</span><span>Admin menyalin 40 pesanan dari WhatsApp ke ERP, satu per satu.</span></li>
-                        <li><span>09.15</span><span>Stok gudang B berbeda dengan catatan pusat. Tidak ada yang tahu sejak kapan.</span></li>
-                        <li><span>13.30</span><span>Rekap pengiriman baru dibuat setelah jam kerja. Keputusan menunggu besok.</span></li>
+                        <li><span>06.40</span><span>Pesanan masuk dari banyak kanal, lalu diketik ulang ke ERP.</span></li>
+                        <li><span>09.15</span><span>Stok gudang B tidak cocok dengan catatan pusat. Tidak ada yang tahu sejak kapan.</span></li>
+                        <li><span>13.30</span><span>Rekap pengiriman baru selesai setelah jam kerja. Keputusan menunggu besok.</span></li>
                     </ul>
                     <div class="field-card__foot">
-                        <span>Bottleneck terverifikasi</span>
-                        <strong>3 titik</strong>
+                        <span>Pola yang sering kami temui</span>
+                        <strong>Manual · Silo · Tidak sinkron</strong>
                     </div>
                 </article>
 
                 <div class="hero-note" data-float>
                     <span class="hero-note__index">Sejak 2018</span>
-                    <p>Engineer kami bekerja di lantai operasional, bukan hanya di ruang meeting.</p>
+                    <p>Engineer kami bekerja bersama tim operasional, bukan hanya di ruang meeting.</p>
                 </div>
             </aside>
         </div>
@@ -76,111 +76,125 @@
         <div class="container hero__footer">
             <span class="hero__scroll"><i aria-hidden="true"></i> Gulir untuk masuk</span>
             <span class="hero__coordinates">06°12′S / 106°49′E</span>
-            <span class="hero__disciplines">Embedded <b>·</b> 2–4 minggu <b>·</b> Production-ready</span>
+            <span class="hero__disciplines">Discovery <b>·</b> Integrasi <b>·</b> Otomasi <b>·</b> Production-ready</span>
         </div>
     </section>
 
-    <x-marquee :items="['Field discovery', 'AI workflow automation', 'Legacy ERP integration', 'Production hardening', 'Real-time field sync']" class="marquee--after-hero" />
+    <x-marquee :items="['Operational automation', 'ERP & API integration', 'Custom internal systems', 'Data synchronization', 'Business process improvement']" class="marquee--after-hero" />
 
-    <section class="section fde-positioning" id="pendekatan">
+    <section class="section fde-problems" id="masalah">
         <div class="container">
-            <x-section-label index="01" label="Kenapa berbeda" />
+            <x-section-label index="01" label="Masalah operasional" />
 
             <div class="section-heading section-heading--split">
-                <h2 data-reveal>Anda tidak kekurangan pilihan. <em>Anda kekurangan hasil.</em></h2>
-                <p data-reveal>Ada yang lambat tapi rapi. Ada yang cepat tapi rapuh. Kami memilih jalur yang lebih sulit: masuk ke lapangan, membangun yang benar-benar dipakai, lalu memastikan ia tetap jalan.</p>
+                <h2 data-reveal>Tujuh hambatan yang paling sering <em>menahan pertumbuhan.</em></h2>
+                <p data-reveal>Bukan daftar teknologi. Ini adalah titik di mana pekerjaan berhenti menghasilkan nilai karena proses, data, dan sistem tidak tersambung.</p>
             </div>
 
-            <div class="position-grid">
-                <article class="position-card" data-reveal>
-                    <span class="position-card__tag">Software house tradisional</span>
-                    <h3>Menunggu brief, menjual jam kerja.</h3>
-                    <ul>
-                        <li>Mulai dari daftar fitur, bukan akar masalah.</li>
-                        <li>Berbulan-bulan untuk rilis pertama.</li>
-                        <li>Integrasi dianggap proyek terpisah.</li>
-                        <li>Dampak bisnis baru terlihat di akhir.</li>
-                    </ul>
-                    <p class="position-card__foot">Rapi, tapi lambat.</p>
-                </article>
+            <div class="problem-grid">
+                @foreach([
+                    ['title' => 'Data tersebar di banyak sistem.', 'pain' => 'Informasi pelanggan, stok, penjualan, dan pengiriman tersimpan di ERP, spreadsheet, dan aplikasi terpisah. Setiap laporan harus direkonsiliasi manual sebelum bisa dipercaya.', 'impact' => 'Dampak: keputusan lambat, laporan saling bertentangan, dan tim menghabiskan waktu untuk mencocokkan angka.'],
+                    ['title' => 'Input data masih dilakukan manual.', 'pain' => 'Pesanan, faktur, dan data pelanggan diketik ulang dari chat, email, atau kertas ke sistem. Semakin tinggi volume, semakin besar beban administrasi dan risiko salah input.', 'impact' => 'Dampak: biaya administrasi naik, error berulang, dan tim lembur untuk pekerjaan yang seharusnya otomatis.'],
+                    ['title' => 'Stok tidak sinkron antar-gudang.', 'pain' => 'Setiap gudang memiliki catatan sendiri. Barang yang tersedia di satu lokasi bisa terlihat kosong di lokasi lain, dan penjualan tetap menerima pesanan yang tidak bisa dipenuhi.', 'impact' => 'Dampak: kehilangan penjualan, pengiriman tertunda, dan kepercayaan pelanggan menurun.'],
+                    ['title' => 'Proses approval terlalu panjang.', 'pain' => 'Persetujuan pembelian, penawaran, atau pengeluaran harus melewati banyak pihak melalui chat dan tanda tangan fisik. Tidak ada visibilitas siapa yang sedang menahan proses.', 'impact' => 'Dampak: siklus penjualan dan pengadaan melambat, peluang hilang, dan biaya operasional membengkak.'],
+                    ['title' => 'Laporan membutuhkan waktu berhari-hari.', 'pain' => 'Rekap penjualan, produksi, atau pengiriman disusun manual di spreadsheet setiap akhir periode. Angka baru tersedia ketika keputusan sudah terlambat diambil.', 'impact' => 'Dampak: manajemen bersifat reaktif, masalah baru terlihat setelah menjadi kerugian.'],
+                    ['title' => 'Sistem lama tidak bisa berkomunikasi dengan sistem baru.', 'pain' => 'ERP lama masih dipakai karena menyimpan data penting, tetapi tidak punya API atau dokumentasi yang memadai. Integrasi baru berakhir dengan file CSV dan pekerjaan manual.', 'impact' => 'Dampak: integrasi mahal, data tetap silo, dan inisiatif digital berhenti di tengah jalan.'],
+                    ['title' => 'Ketergantungan terhadap spreadsheet.', 'pain' => 'Proses bisnis penting bergantung pada file yang disalin dari satu orang ke orang lain. Versi bercabang, rumus rusak, dan hanya satu orang yang memahami isinya.', 'impact' => 'Dampak: risiko operasional tinggi, sulit diaudit, dan pengetahuan bisnis terpusat pada individu.'],
+                ] as $index => $problem)
+                    <article class="problem-card" data-reveal @if($index % 2 === 1) style="--delay: .06s" @endif>
+                        <span class="problem-card__index">{{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}</span>
+                        <h3>{{ $problem['title'] }}</h3>
+                        <p class="problem-card__pain">{{ $problem['pain'] }}</p>
+                        <p class="problem-card__impact">{{ $problem['impact'] }}</p>
+                    </article>
+                @endforeach
+            </div>
+        </div>
+    </section>
 
-                <article class="position-card" data-reveal style="--delay: .08s">
-                    <span class="position-card__tag">Tools AI / no-code instan</span>
-                    <h3>Menang di demo, mentok di produksi.</h3>
-                    <ul>
-                        <li>Cepat membuat prototipe yang meyakinkan.</li>
-                        <li>Rapuh saat volume dan variasi naik.</li>
-                        <li>Mentok di API, hak akses, dan data kotor.</li>
-                        <li>Sulit diaudit dan dirawat jangka panjang.</li>
-                    </ul>
-                    <p class="position-card__foot">Cepat, tapi rapuh.</p>
-                </article>
+    <section class="section fde-framework" id="solusi">
+        <div class="container">
+            <x-section-label index="02" label="Solusi" />
 
-                <article class="position-card position-card--feature" data-reveal style="--delay: .16s">
-                    <span class="position-card__tag">Forward deployed engineering</span>
-                    <h3>Masuk lapangan, bangun yang dipakai.</h3>
-                    <ul>
-                        <li>Mulai dari observasi proses dan audit data.</li>
-                        <li>Rilis irisan solusi dalam hitungan minggu.</li>
-                        <li>Dirancang untuk ERP, database, dan sistem lama.</li>
-                        <li>Diuji untuk reliability, keamanan, dan audit.</li>
-                    </ul>
-                    <p class="position-card__foot">Embedded. Terukur. Bisa dirawat.</p>
-                </article>
+            <div class="section-heading section-heading--split">
+                <h2 data-reveal>Empat cara kami memperbaiki <em>operasional.</em></h2>
+                <p data-reveal>Setiap layanan dimulai dari masalah yang ingin diselesaikan, bukan dari daftar teknologi. Kami memilih pendekatan yang paling masuk akal untuk proses Anda.</p>
             </div>
 
-            <p class="position-note" data-reveal>Kalau tujuan Anda hanya menambah fitur, kami mungkin bukan pilihan pertama. Kalau tujuan Anda membuat operasional lebih cepat, lebih akurat, dan lebih murah dijalankan—itu pekerjaan kami.</p>
+            <div class="capability-grid">
+                @foreach([
+                    ['num' => 'A', 'title' => 'Operational Automation', 'text' => 'Mengurangi pekerjaan berulang dan mempercepat keputusan dengan alur yang terukur.', 'items' => ['Otomatisasi pekerjaan berulang.', 'AI agent dan workflow automation.', 'Approval dan reporting automation.']],
+                    ['num' => 'B', 'title' => 'Enterprise System Integration', 'text' => 'Menghubungkan sistem yang sudah dipakai agar data bergerak tanpa input ulang.', 'items' => ['ERP integration.', 'API integration.', 'Database synchronization.', 'Legacy system integration.']],
+                    ['num' => 'C', 'title' => 'Custom Software Engineering', 'text' => 'Membangun aplikasi internal yang mengikuti proses bisnis, bukan memaksa proses mengikuti alat.', 'items' => ['Internal business applications.', 'Inventory management.', 'Distribution management.', 'Operational dashboards.']],
+                    ['num' => 'D', 'title' => 'Data & Operational Intelligence', 'text' => 'Membuat data operasional tersedia tepat waktu dan bisa dipercaya untuk pengambilan keputusan.', 'items' => ['Real-time data synchronization.', 'Reporting automation.', 'Business monitoring.', 'Operational analytics.']],
+                ] as $solution)
+                    <article class="capability" data-reveal>
+                        <span class="capability__num">{{ $solution['num'] }}</span>
+                        <h3>{{ $solution['title'] }}</h3>
+                        <p>{{ $solution['text'] }}</p>
+                        <ul>
+                            @foreach($solution['items'] as $item)
+                                <li>{{ $item }}</li>
+                            @endforeach
+                        </ul>
+                    </article>
+                @endforeach
+            </div>
+
+            <div style="margin-top: clamp(1.6rem, 3vw, 2.5rem);" data-reveal>
+                <a class="text-link" href="{{ route('services.index') }}">Pelajari layanan selengkapnya <span aria-hidden="true">→</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section fde-positioning" id="industri">
+        <div class="container">
+            <x-section-label index="03" label="Industri" />
+
+            <div class="section-heading section-heading--split">
+                <h2 data-reveal>Konteks industri menentukan <em>solusinya.</em></h2>
+                <p data-reveal>Kami mempelajari cara kerja lapangan sebelum merancang sistem. Berikut area yang paling sering kami tangani.</p>
+            </div>
+
+            <div class="capability-grid">
+                @foreach([
+                    ['title' => 'Distribution & Wholesale', 'text' => 'Menyatukan stok, pesanan, dan penjualan lintas gudang dan kanal.', 'items' => ['Inventory synchronization.', 'Order management.', 'Warehouse operations.', 'Sales reporting.']],
+                    ['title' => 'Logistics & Supply Chain', 'text' => 'Memberi visibilitas pada pergerakan barang dan pengiriman.', 'items' => ['Shipment tracking.', 'Delivery management.', 'Fleet operations.', 'Logistics reporting.']],
+                    ['title' => 'Manufacturing', 'text' => 'Menghubungkan lantai produksi dengan stok dan pelaporan.', 'items' => ['Production monitoring.', 'Inventory integration.', 'Production reporting.', 'Operational workflow.']],
+                    ['title' => 'FMCG', 'text' => 'Menjaga distribusi dan penjualan lapangan tetap sinkron.', 'items' => ['Distribution monitoring.', 'Sales order synchronization.', 'Stock visibility.', 'Field sales automation.']],
+                    ['title' => 'Property & Construction', 'text' => 'Memantau proyek, pengadaan, dan material secara terukur.', 'items' => ['Project monitoring.', 'Procurement workflow.', 'Material tracking.', 'Progress reporting.']],
+                ] as $industry)
+                    <article class="capability" data-reveal>
+                        <h3>{{ $industry['title'] }}</h3>
+                        <p>{{ $industry['text'] }}</p>
+                        <ul>
+                            @foreach($industry['items'] as $item)
+                                <li>{{ $item }}</li>
+                            @endforeach
+                        </ul>
+                    </article>
+                @endforeach
+            </div>
         </div>
     </section>
 
     <section class="section fde-framework" id="cara-kerja">
         <div class="container">
-            <x-section-label index="02" label="Cara kami bekerja" />
+            <x-section-label index="04" label="Cara kami bekerja" />
 
             <div class="section-heading section-heading--split">
-                <h2 data-reveal>Dari masalah lapangan menjadi sistem produksi dalam <em>4 minggu.</em></h2>
-                <p data-reveal>Tidak ada discovery tanpa akhir. Setiap minggu punya output yang bisa Anda lihat, uji, dan nilai—bukan hanya slide.</p>
+                <h2 data-reveal>Lima fase yang membuat pekerjaan <em>terukur.</em></h2>
+                <p data-reveal>Kami tidak menjanjikan durasi universal. Setiap proyek punya kompleksitas, ketergantungan, dan risiko yang berbeda. Yang konsisten adalah keluaran di setiap fase.</p>
             </div>
 
-            <div class="process-track process-track--three" data-process-track>
+            <div class="process-track process-track--five" data-process-track>
                 <span class="process-track__line" aria-hidden="true"><i></i></span>
                 @foreach([
-                    [
-                        'num' => '01',
-                        'title' => 'Field Discovery & Audit',
-                        'meta' => 'Minggu 1 · Memahami sebelum membangun',
-                        'points' => [
-                            'Observasi alur kerja harian.',
-                            'Wawancara operator dan supervisor.',
-                            'Audit sumber serta kualitas data.',
-                            'Ukur baseline waktu, error, dan volume.',
-                        ],
-                        'output' => 'Peta bottleneck, baseline metrik, dan prioritas solusi.',
-                    ],
-                    [
-                        'num' => '02',
-                        'title' => 'Rapid Prototyping & Integration',
-                        'meta' => 'Minggu 2–3 · Membangun bagian paling berdampak',
-                        'points' => [
-                            'Prototipe di atas data riil.',
-                            'Integrasi ERP, database, dan sistem lama.',
-                            'Uji coba langsung bersama operator.',
-                            'Iterasi berdasarkan hambatan nyata.',
-                        ],
-                        'output' => 'Irisan solusi yang berjalan dan sudah dipakai tim.',
-                    ],
-                    [
-                        'num' => '03',
-                        'title' => 'Deployment & Reliability',
-                        'meta' => 'Minggu 4 · Aman dipakai setiap hari',
-                        'points' => [
-                            'Autentikasi dan hak akses.',
-                            'Logging, monitoring, error handling.',
-                            'Uji beban dan skenario gagal.',
-                            'Pelatihan dan serah terima.',
-                        ],
-                        'output' => 'Sistem produksi, dokumentasi, dan tim yang siap merawatnya.',
-                    ],
+                    ['num' => '01', 'title' => 'Operational Discovery', 'meta' => 'Fase 1', 'points' => ['Observasi proses dan alur kerja harian.', 'Wawancara operator, supervisor, dan pemilik keputusan.', 'Pemetaan sistem dan sumber data yang dipakai.'], 'output' => 'Gambaran kondisi operasional saat ini.'],
+                    ['num' => '02', 'title' => 'Business Analysis', 'meta' => 'Fase 2', 'points' => ['Identifikasi bottleneck dan akar masalah.', 'Penilaian dampak bisnis dan prioritas.', 'Penentuan ruang lingkup yang realistis.'], 'output' => 'Peta masalah, prioritas, dan definisi keberhasilan.'],
+                    ['num' => '03', 'title' => 'Solution Architecture', 'meta' => 'Fase 3', 'points' => ['Perancangan alur dan arsitektur sistem.', 'Strategi integrasi dengan sistem yang ada.', 'Rencana implementasi dan mitigasi risiko.'], 'output' => 'Rancangan solusi dan rencana kerja.'],
+                    ['num' => '04', 'title' => 'Engineering & Integration', 'meta' => 'Fase 4', 'points' => ['Pengembangan dan pengujian solusi.', 'Integrasi ERP, API, dan database.', 'Demo berkala bersama tim Anda.'], 'output' => 'Solusi yang berjalan dan teruji.'],
+                    ['num' => '05', 'title' => 'Deployment & Continuous Improvement', 'meta' => 'Fase 5', 'points' => ['Implementasi dan monitoring.', 'Pendampingan tim operasional.', 'Perbaikan berdasarkan penggunaan nyata.'], 'output' => 'Sistem produksi dan rencana perawatan.'],
                 ] as $step)
                     <div class="process-step" data-reveal>
                         <span class="process-step__num">{{ $step['num'] }}</span>
@@ -199,147 +213,140 @@
         </div>
     </section>
 
-    <section class="section fde-problems" id="masalah">
+    <section class="section fde-proof" id="studi-kasus">
         <div class="container">
-            <x-section-label index="03" label="Yang kami selesaikan" />
+            <x-section-label index="05" label="Skenario ilustratif" />
 
             <div class="section-heading section-heading--split">
-                <h2 data-reveal>Empat masalah operasional yang paling sering <em>kami bedah.</em></h2>
-                <p data-reveal>Bukan daftar teknologi. Ini adalah titik di mana pekerjaan manusia berhenti menghasilkan nilai karena sistem, data, dan lapangan tidak tersambung.</p>
+                <h2 data-reveal>Bagaimana masalah operasional bisa <em>diselesaikan.</em></h2>
+                <p data-reveal>Skenario di bawah menggambarkan pola intervensi yang umum. Nama klien, angka, dan hasil aktual tidak kami tampilkan karena belum diverifikasi untuk publikasi.</p>
             </div>
 
-            <div class="problem-grid">
-                <article class="problem-card" data-reveal>
-                    <span class="problem-card__index">01</span>
-                    <h3>Operasional macet karena data masih dipindah tangan.</h3>
-                    <p class="problem-card__pain">Pesanan masuk lewat WhatsApp, invoice berupa PDF, rekap di Excel, dan keputusan menunggu satu orang yang paham semuanya. Volume naik, tim menambah jam kerja.</p>
-                    <div class="problem-card__solution">
-                        <span>Yang kami bangun</span>
-                        <strong>AI Agent & Workflow Automation</strong>
-                        <p>Pengambilan data otomatis, klasifikasi pesanan, validasi, dan sinkronisasi ke sistem tujuan—dengan jalur eskalasi untuk kasus yang tidak standar.</p>
-                    </div>
-                    <p class="problem-card__impact">Dampak: waktu proses turun, human error berkurang, tim pindah ke pekerjaan yang butuh penilaian.</p>
-                </article>
+            <div class="proof-list">
+                @foreach(array_slice(config('site.projects'), 0, 2) as $slug => $project)
+                    <article class="proof-card" data-reveal>
+                        <header class="proof-card__head">
+                            <span class="proof-card__sector">{{ $project['category'] }} · Illustrative Scenario</span>
+                            <h3>{{ $project['name'] }}</h3>
+                            <p>{{ $project['descriptor'] }}</p>
+                        </header>
 
-                <article class="problem-card" data-reveal style="--delay: .06s">
-                    <span class="problem-card__index">02</span>
-                    <h3>Sistem lama menahan Anda, tetapi tidak bisa dibuang.</h3>
-                    <p class="problem-card__pain">ERP sudah berjalan sepuluh tahun, database-nya tidak terdokumentasi, dan setiap integrasi baru berakhir dengan kerja manual atau file CSV tengah malam.</p>
-                    <div class="problem-card__solution">
-                        <span>Yang kami bangun</span>
-                        <strong>Data Readiness & Bridge Layer</strong>
-                        <p>Lapisan integrasi yang membaca, membersihkan, dan menyatukan data dari ERP, spreadsheet, dan aplikasi lapangan tanpa menghentikan operasi.</p>
-                    </div>
-                    <p class="problem-card__impact">Dampak: satu sumber kebenaran, laporan lebih cepat, dan sistem baru bisa hidup berdampingan dengan yang lama.</p>
-                </article>
+                        <div class="proof-card__body">
+                            <div class="proof-block">
+                                <span>Situasi &amp; hambatan</span>
+                                <ul>
+                                    @foreach($project['existing_process'] as $process)
+                                        <li>{{ $process }}</li>
+                                    @endforeach
+                                    <li>{{ $project['bottleneck'] }}</li>
+                                </ul>
+                            </div>
 
-                <article class="problem-card" data-reveal style="--delay: .12s">
-                    <span class="problem-card__index">03</span>
-                    <h3>Prototipe AI berhenti di tahap demo.</h3>
-                    <p class="problem-card__pain">Model sudah dibuat, presentasinya meyakinkan, tetapi belum ada yang berani memakainya untuk keputusan atau uang sungguhan. Tidak ada monitoring, tidak ada audit trail.</p>
-                    <div class="problem-card__solution">
-                        <span>Yang kami bangun</span>
-                        <strong>Production Hardening & System Connector</strong>
-                        <p>Kontrol akses, logging, evaluasi kualitas, penanganan kegagalan, dan koneksi aman ke sistem bisnis yang sudah ada.</p>
-                    </div>
-                    <p class="problem-card__impact">Dampak: AI berpindah dari slide ke alur kerja harian—terukur, bisa diaudit, dan bisa dihentikan saat perlu.</p>
-                </article>
+                            <div class="proof-block">
+                                <span>Solusi yang diusulkan</span>
+                                <p>{{ $project['solution'] }}</p>
+                            </div>
 
-                <article class="problem-card" data-reveal style="--delay: .18s">
-                    <span class="problem-card__index">04</span>
-                    <h3>Lapangan bergerak lebih cepat dari sistem pusat.</h3>
-                    <p class="problem-card__pain">Sales, teknisi, dan tim gudang mencatat di kertas atau grup chat. Data baru sampai ke kantor keesokan harinya, sering sudah tidak relevan.</p>
-                    <div class="problem-card__solution">
-                        <span>Yang kami bangun</span>
-                        <strong>Real-Time Field Sync</strong>
-                        <p>Aplikasi lapangan ringan yang tetap bekerja saat sinyal buruk, lalu menyinkronkan data, foto, dan status ke pusat secara konsisten.</p>
-                    </div>
-                    <p class="problem-card__impact">Dampak: keputusan dibuat dengan data hari ini, bukan data kemarin; konflik jadwal dan stok berkurang.</p>
+                            <div class="proof-block">
+                                <span>Dampak bisnis</span>
+                                <p>{{ $project['impact'] }}</p>
+                                <a class="text-link" href="{{ route('work.'.$slug) }}" style="margin-top: .8rem; display: inline-block;">Lihat skenario lengkap <span aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </article>
+                @endforeach
+            </div>
+
+            <p class="proof-note" data-reveal>Semua skenario diberi label Illustrative Scenario. Angka, nama klien, dan testimoni akan ditambahkan hanya setelah tersedia data terverifikasi.</p>
+        </div>
+    </section>
+
+    <section class="section section--dark values-section" id="kenapa">
+        <div class="container">
+            <x-section-label index="06" label="Mengapa LiniDepan" light />
+
+            <div class="section-heading section-heading--split">
+                <h2 data-reveal>Yang membedakan cara kami <em>bekerja.</em></h2>
+                <p data-reveal>Kami tidak menilai keberhasilan dari jumlah fitur. Kami menilainya dari proses yang lebih efisien dan sistem yang bisa dirawat.</p>
+            </div>
+
+            <div class="values-grid">
+                @foreach([
+                    ['num' => '01', 'title' => 'Mulai dari masalah operasional', 'text' => 'Kami memetakan proses dan dampaknya sebelum membicarakan fitur.'],
+                    ['num' => '02', 'title' => 'Memahami proses bisnis', 'text' => 'Solusi dirancang setelah kami memahami cara kerja tim, bukan hanya permintaan di dokumen.'],
+                    ['num' => '03', 'title' => 'Mengutamakan integrasi', 'text' => 'Sistem baru dirancang untuk terhubung dengan ERP, database, dan aplikasi yang sudah dipakai.'],
+                    ['num' => '04', 'title' => 'Solusi sesuai kebutuhan', 'text' => 'Kami tidak memaksakan satu stack atau satu template untuk semua perusahaan.'],
+                    ['num' => '05', 'title' => 'Reliability & maintainability', 'text' => 'Kami memperhatikan keamanan, performa, dan kemudahan perawatan jangka panjang.'],
+                    ['num' => '06', 'title' => 'Mendampingi implementasi', 'text' => 'Kami bekerja bersama tim Anda sampai solusi dipakai, bukan berhenti saat serah terima.'],
+                ] as $value)
+                    <article class="value-card" data-reveal>
+                        <span class="value-card__num">{{ $value['num'] }}</span>
+                        <div class="value-card__glyph" aria-hidden="true"><span></span><span></span></div>
+                        <h3>{{ $value['title'] }}</h3>
+                        <p>{{ $value['text'] }}</p>
+                    </article>
+                @endforeach
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--dark engagement-section" id="kerja-sama">
+        <div class="container">
+            <x-section-label index="07" label="Cara bekerja sama" light />
+
+            <div class="section-heading section-heading--split">
+                <h2 data-reveal>Tiga model engagement yang <em>jelas.</em></h2>
+                <p data-reveal>Bentuk kerja sama disesuaikan dengan tingkat kejelasan dan kebutuhan perusahaan Anda.</p>
+            </div>
+
+            <div class="engagement-grid">
+                <article class="engagement-card" data-reveal>
+                    <span class="engagement-card__num">01</span>
+                    <p class="eyebrow eyebrow--light">Sebelum membangun</p>
+                    <h3>Operational Assessment</h3>
+                    <p>Audit dan analisis proses operasional untuk menemukan bottleneck, ketergantungan data, dan prioritas perbaikan.</p>
+                    <ul><li>Pemetaan proses</li><li>Audit data dan sistem</li><li>Rekomendasi prioritas</li></ul>
+                </article>
+                <article class="engagement-card" data-reveal>
+                    <span class="engagement-card__num">02</span>
+                    <p class="eyebrow eyebrow--light">Untuk ruang lingkup yang jelas</p>
+                    <h3>Project-Based Engineering</h3>
+                    <p>Pengembangan aplikasi, otomasi, dan integrasi berdasarkan ruang lingkup proyek yang disepakati.</p>
+                    <ul><li>Ruang lingkup terukur</li><li>Pengembangan &amp; integrasi</li><li>Serah terima</li></ul>
+                </article>
+                <article class="engagement-card" data-reveal>
+                    <span class="engagement-card__num">03</span>
+                    <p class="eyebrow eyebrow--light">Untuk sistem yang berjalan</p>
+                    <h3>Managed Engineering</h3>
+                    <p>Maintenance, monitoring, support, dan pengembangan berkelanjutan untuk sistem yang sudah dipakai.</p>
+                    <ul><li>Monitoring &amp; support</li><li>Perawatan sistem</li><li>Pengembangan bertahap</li></ul>
                 </article>
             </div>
         </div>
     </section>
 
-    <section class="section fde-proof" id="studi-kasus">
+    <section class="section faq-section" id="faq">
         <div class="container">
-            <x-section-label index="04" label="Bukti lapangan" />
-
-            <div class="section-heading section-heading--split">
-                <h2 data-reveal>Yang berubah bukan hanya sistemnya. <em>Angkanya juga.</em></h2>
-                <p data-reveal>Kami menilai keberhasilan dari waktu yang kembali, error yang hilang, dan keputusan yang lebih cepat—bukan dari jumlah fitur yang dirilis.</p>
+            <x-section-label index="08" label="Pertanyaan" />
+            <div class="faq-grid">
+                <div class="faq-grid__head">
+                    <h2 data-reveal>Hal yang sering <em>ditanyakan.</em></h2>
+                    <p data-reveal>Jawaban di bawah bersifat umum. Detail kerja sama selalu disepakati setelah kami memahami kebutuhan Anda.</p>
+                </div>
+                <div class="faq-grid__items" data-reveal>
+                    <x-faq :items="[
+                        ['q' => 'Apakah LiniDepan menerima pengembangan software custom?', 'a' => 'Ya. Kami mengembangkan aplikasi internal, sistem operasional, dashboard, dan integrasi yang disesuaikan dengan proses bisnis Anda.'],
+                        ['q' => 'Apakah bisa mengintegrasikan ERP yang sudah digunakan?', 'a' => 'Bisa. Kami memetakan struktur data dan akses yang tersedia lebih dulu, lalu menentukan pendekatan integrasi yang sesuai dengan kondisi sistem.'],
+                        ['q' => 'Apakah bisa mengembangkan sistem internal perusahaan?', 'a' => 'Ya. Sistem internal adalah salah satu fokus kami, termasuk inventory, distribusi, operasional lapangan, dan pelaporan.'],
+                        ['q' => 'Apakah LiniDepan menyediakan AI automation?', 'a' => 'Ya, jika masalahnya memang cocok diselesaikan dengan otomasi. Kami selalu mempertimbangkan kualitas data, kontrol, dan kebutuhan audit sebelum menyarankan AI.'],
+                        ['q' => 'Bagaimana proses awal kerja sama?', 'a' => 'Dimulai dari percakapan untuk memahami masalah, dilanjutkan dengan assessment bila diperlukan. Setelah itu kami menyusun pendekatan dan ruang lingkup yang jelas.'],
+                        ['q' => 'Berapa lama implementasi proyek?', 'a' => 'Durasi bergantung pada kompleksitas, jumlah sistem yang harus diintegrasikan, dan kesiapan data. Kami tidak menggunakan patokan waktu universal dan akan menyampaikan estimasi setelah analisis awal.'],
+                        ['q' => 'Apakah tersedia maintenance?', 'a' => 'Kami menyediakan opsi maintenance, monitoring, dan pengembangan berkelanjutan. Cakupan dan ketentuannya disesuaikan dengan kebutuhan sistem Anda.'],
+                        ['q' => 'Apakah source code menjadi milik klien?', 'a' => 'Kepemilikan source code dan data dibahas serta disepakati dalam perjanjian kerja sama sebelum proyek dimulai. Kami tidak menggunakan kebijakan yang tidak tertulis.'],
+                        ['q' => 'Apakah LiniDepan dapat bekerja dengan sistem legacy?', 'a' => 'Ya. Kami sering bekerja dengan sistem lama yang tidak memiliki dokumentasi lengkap dan merancang lapisan integrasi agar sistem baru dapat berjalan berdampingan.'],
+                    ]" />
+                </div>
             </div>
-
-            <div class="proof-list">
-                <article class="proof-card" data-reveal>
-                    <header class="proof-card__head">
-                        <span class="proof-card__sector">Distribusi & Logistik</span>
-                        <h3>Distributor bahan bangunan nasional</h3>
-                        <p>14 gudang · 220 personel lapangan · volume pesanan naik 30% dalam setahun</p>
-                    </header>
-
-                    <div class="proof-card__body">
-                        <div class="proof-block">
-                            <span>Situasi awal</span>
-                            <ul>
-                                <li>Pesanan dan stok dicatat di empat tempat berbeda.</li>
-                                <li>Rekonsiliasi gudang memakan lima hari kerja.</li>
-                                <li>Tim pusat baru tahu masalah pengiriman setelah pelanggan menelepon.</li>
-                            </ul>
-                        </div>
-
-                        <div class="proof-block">
-                            <span>Intervensi FDE</span>
-                            <p>Kami menghabiskan minggu pertama di gudang dan kantor pusat, memetakan alur pesanan hingga pengiriman. Solusinya: agen otomasi untuk validasi pesanan, lapisan integrasi ke ERP lama, dan sinkronisasi stok antar-gudang dengan peringatan dini.</p>
-                        </div>
-
-                        <div class="proof-block">
-                            <span>Dampak terukur</span>
-                            <div class="proof-metrics">
-                                <div class="proof-metric"><strong>12 → 2</strong><small>menit input per pesanan</small></div>
-                                <div class="proof-metric"><strong>8% → 1,2%</strong><small>selisih stok gudang</small></div>
-                                <div class="proof-metric"><strong>5 hari → 1 hari</strong><small>waktu rekonsiliasi</small></div>
-                                <div class="proof-metric"><strong>+11 poin</strong><small>on-time in-full delivery</small></div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="proof-card" data-reveal style="--delay: .08s">
-                    <header class="proof-card__head">
-                        <span class="proof-card__sector">B2B Alat Industri</span>
-                        <h3>Pemasok peralatan industri dan MRO</h3>
-                        <p>60 sales · 4.000+ SKU · siklus penawaran panjang dengan spesifikasi teknis</p>
-                    </header>
-
-                    <div class="proof-card__body">
-                        <div class="proof-block">
-                            <span>Situasi awal</span>
-                            <ul>
-                                <li>Setiap penawaran butuh enam hari karena dicek manual.</li>
-                                <li>Sales dan tim teknis saling menunggu informasi.</li>
-                                <li>Kesalahan harga dan spesifikasi mencapai 15%.</li>
-                            </ul>
-                        </div>
-
-                        <div class="proof-block">
-                            <span>Intervensi FDE</span>
-                            <p>Kami membangun asisten penawaran yang membaca katalog dan riwayat harga, mencocokkan spesifikasi, serta menyiapkan draf untuk ditinjau tim teknis. Terintegrasi ke sistem stok dan hak akses yang sudah ada, dengan jejak audit setiap perubahan.</p>
-                        </div>
-
-                        <div class="proof-block">
-                            <span>Dampak terukur</span>
-                            <div class="proof-metrics">
-                                <div class="proof-metric"><strong>6 hari → 8 jam</strong><small>waktu penyusunan penawaran</small></div>
-                                <div class="proof-metric"><strong>15% → 2%</strong><small>error harga dan spesifikasi</small></div>
-                                <div class="proof-metric"><strong>+18%</strong><small>win rate penawaran</small></div>
-                                <div class="proof-metric"><strong>40 jam</strong><small>waktu tim teknis kembali per bulan</small></div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-            <p class="proof-note" data-reveal>Ilustrasi kasus berdasarkan pola intervensi nyata. Angka dan identitas disamarkan sesuai permintaan klien.</p>
         </div>
     </section>
 
@@ -348,12 +355,12 @@
             <div class="lead-panel" data-reveal>
                 <div class="lead-panel__copy">
                     <p class="eyebrow"><span class="eyebrow__dot"></span> Langkah pertama</p>
-                    <h2>Ceritakan satu masalah operasional terbesar Anda. Kami akan mendengarkan tanpa proposal tebal.</h2>
-                    <p>Dalam sesi 30 menit, kami memetakan proses yang mengganggu, menanyakan pertanyaan yang jarang ditanyakan vendor, lalu memberi tahu dengan jujur apakah ini bisa diselesaikan dalam hitungan minggu—atau belum layak dikerjakan.</p>
+                    <h2>Operasional bisnis Anda bisa berjalan lebih efisien.</h2>
+                    <p>Mulai dari satu proses yang paling menghambat bisnis Anda. Diskusikan bersama tim LiniDepan untuk menemukan pendekatan teknologi yang tepat—tanpa presentasi penjualan yang panjang.</p>
                     <ul class="lead-points">
-                        <li>Tanpa biaya, tanpa komitmen, tanpa presentasi penjualan.</li>
-                        <li>Anda keluar dengan peta bottleneck dan prioritas tindakan.</li>
-                        <li>Kalau kami bukan pihak yang tepat, kami akan mengatakannya.</li>
+                        <li>Kami mendengarkan proses dan hambatannya lebih dulu.</li>
+                        <li>Anda keluar dengan gambaran prioritas yang lebih jelas.</li>
+                        <li>Jika kami bukan pihak yang tepat, kami akan mengatakannya.</li>
                     </ul>
                 </div>
 
@@ -392,7 +399,7 @@
 
                             <div class="field">
                                 <label for="lead-company">Perusahaan &amp; industri</label>
-                                <input id="lead-company" name="company" type="text" value="{{ old('company') }}" placeholder="Contoh: Distribusi bahan bangunan, 14 gudang" required>
+                                <input id="lead-company" name="company" type="text" value="{{ old('company') }}" placeholder="Contoh: Distribusi FMCG, 3 gudang" required>
                                 @error('company')
                                     <span class="field__error">{{ $message }}</span>
                                 @enderror
@@ -400,7 +407,7 @@
 
                             <div class="field">
                                 <label for="lead-problem">Masalah operasional yang paling mengganggu</label>
-                                <textarea id="lead-problem" name="problem" rows="4" placeholder="Contoh: Rekap stok dari 14 gudang masih manual dan sering selisih." required>{{ old('problem') }}</textarea>
+                                <textarea id="lead-problem" name="problem" rows="4" placeholder="Contoh: Stok antar-gudang tidak sinkron dan rekap penjualan masih manual." required>{{ old('problem') }}</textarea>
                                 @error('problem')
                                     <span class="field__error">{{ $message }}</span>
                                 @enderror
@@ -408,12 +415,12 @@
                         </div>
 
                         <button class="btn btn--clay lead-form__submit" type="submit">
-                            <span>Jadwalkan Sesi 30 Menit</span>
+                            <span>Diskusikan Kebutuhan Anda</span>
                             <span class="btn__icon" aria-hidden="true">
                                 <svg viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
                             </span>
                         </button>
-                        <p class="lead-form__note">Kami membalas dalam 1 hari kerja. Data Anda hanya digunakan untuk menjadwalkan sesi ini.</p>
+                        <p class="lead-form__note">Kami membalas dalam 1–2 hari kerja. Data Anda hanya digunakan untuk menindaklanjuti diskusi ini.</p>
                     </form>
                 </div>
             </div>

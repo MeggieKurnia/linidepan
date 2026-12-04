@@ -406,7 +406,7 @@ function initWorkFilters() {
         });
 
         if (result) {
-            result.textContent = `Menampilkan ${visible.length} karya`;
+            result.textContent = `Menampilkan ${visible.length} skenario`;
         }
     };
 

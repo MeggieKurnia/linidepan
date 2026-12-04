@@ -2,7 +2,7 @@
 <html lang="id" class="@yield('html_class')">
 <head>
     @php
-        $seoTitle = trim($__env->yieldContent('title', 'LiniDepan — Rekayasa Sistem & Otomasi AI di Lapangan Operasional'));
+        $seoTitle = trim($__env->yieldContent('title', 'LiniDepan — Operational Engineering untuk Efisiensi Bisnis'));
         $seoDescription = trim($__env->yieldContent('description', config('site.description')));
         $seoRobots = trim($__env->yieldContent('robots', 'index, follow, max-image-preview:large'));
         $seoImage = trim($__env->yieldContent('og_image', asset('images/og-linidepan.png')));

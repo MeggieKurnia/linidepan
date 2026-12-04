@@ -1,49 +1,49 @@
 @extends('layouts.app')
 
-@section('title', 'Jasa Pembuatan Sistem Kustom & Internal Tools — LiniDepan')
-@section('description', 'Perancangan dan pengembangan sistem kustom, ERP, CRM, dan internal tools yang mengikuti cara kerja tim Anda.')
+@section('title', 'Enterprise System Integration — ERP, API & Legacy | LiniDepan')
+@section('description', 'Integrasi ERP, API, database synchronization, dan sistem legacy agar data operasional bergerak tanpa input ulang.')
 @section('body_class', 'page-service-detail')
 
 @section('content')
     @include('services._detail', [
         'number' => '03',
-        'eyebrow' => 'Sistem kustom',
+        'eyebrow' => 'Enterprise System Integration',
         'accent' => '#AFCBBB',
-        'titleLead' => 'Sistem yang mengikuti',
-        'titleAccent' => 'cara kerja Anda.',
-        'lede' => 'Ketika spreadsheet mulai menjadi beban, saatnya membangun sistem yang menyatukan data, peran, dan keputusan—tanpa memaksa tim bekerja dengan cara yang tidak wajar.',
+        'titleLead' => 'Sistem yang akhirnya',
+        'titleAccent' => 'saling bicara.',
+        'lede' => 'ERP, database, dan aplikasi lapangan sering berjalan sendiri-sendiri. Kami membangun lapisan integrasi agar data berpindah tanpa input ulang, termasuk dari sistem lama yang tidak punya dokumentasi lengkap.',
         'image' => 'images/work/rangkai.svg',
-        'imageAlt' => 'Tampilan sistem logistik Rangkai yang dirancang LiniDepan',
-        'tags' => ['ERP', 'CRM', 'Internal tools', 'Dashboard', 'API integration'],
-        'statement' => 'Sistem yang baik terasa sederhana di permukaan karena kerumitannya ditempatkan di tempat yang tepat.',
-        'statementText' => 'Kami memetakan aliran kerja sebelum menulis kode. Siapa menciptakan data, siapa mengubahnya, dan siapa yang harus bisa mempercayainya? Dari peta itu, kami merancang sistem yang mengurangi pekerjaan ganda dan memperjelas tanggung jawab.',
+        'imageAlt' => 'Ilustrasi integrasi ERP dan sistem enterprise',
+        'tags' => ['ERP integration', 'API integration', 'Database synchronization', 'Legacy system integration'],
+        'statement' => 'Integrasi yang baik membuat sistem lama dan baru bisa bekerja berdampingan tanpa menciptakan pulau data baru.',
+        'statementText' => 'Kami memetakan aliran data sebelum menulis integrasi. Data apa yang menjadi acuan, siapa yang mengubahnya, dan bagaimana konflik diselesaikan? Dari situ kami merancang sinkronisasi yang bisa dipercaya dan diaudit.',
         'for' => [
-            'Operasi yang mulai bergantung pada banyak spreadsheet.',
-            'Tim yang butuh satu sumber data untuk mengambil keputusan.',
-            'Perusahaan yang ingin menghubungkan CRM, ERP, dan layanan lain.',
-            'Layanan internal yang perlu lebih mudah dipakai oleh karyawan.',
+            'ERP yang sudah berjalan tetapi sulit terhubung dengan sistem baru.',
+            'Data yang harus dipindahkan manual antar aplikasi setiap hari.',
+            'Sistem lama yang masih menyimpan data penting dan tidak bisa dimatikan.',
+            'Tim yang butuh satu sumber data untuk pelaporan dan keputusan.',
         ],
         'features' => [
-            ['title' => 'Peta alur kerja', 'text' => 'Kami memetakan perpindahan data dan tanggung jawab sebelum merancang layar atau basis data.'],
-            ['title' => 'Peran & izin', 'text' => 'Setiap orang melihat informasi yang relevan. Hak akses dirancang sebagai bagian dari alur, bukan tambalan.'],
-            ['title' => 'Integritas data', 'text' => 'Aturan, validasi, dan riwayat perubahan disusun agar data bisa dipercaya dan ditelusuri.'],
-            ['title' => 'Integrasi', 'text' => 'Sistem baru dapat berbicara dengan layanan yang sudah ada tanpa menciptakan pulau data baru.'],
-            ['title' => 'Dasbor yang berguna', 'text' => 'Ringkasan dibuat untuk mendukung keputusan, bukan sekadar menampilkan semua angka yang tersedia.'],
-            ['title' => 'Dokumentasi', 'text' => 'Keputusan dan perilaku sistem dicatat agar tim berikutnya dapat merawatnya dengan tenang.'],
+            ['title' => 'Peta data', 'text' => 'Kami memetakan sumber, pemilik, dan alur data sebelum integrasi dibangun.'],
+            ['title' => 'Integrasi API', 'text' => 'Koneksi dibuat dengan dokumentasi dan penanganan kegagalan yang jelas.'],
+            ['title' => 'Sinkronisasi database', 'text' => 'Data diselaraskan dengan aturan konflik yang disepakati, bukan ditimpa diam-diam.'],
+            ['title' => 'Legacy bridge', 'text' => 'Sistem lama dihubungkan melalui lapisan perantara tanpa menghentikan operasi.'],
+            ['title' => 'Monitoring', 'text' => 'Kegagalan sinkronisasi terdeteksi lebih awal melalui log dan peringatan.'],
+            ['title' => 'Audit trail', 'text' => 'Perubahan data penting tercatat agar bisa ditelusuri saat diperlukan.'],
         ],
         'approach' => [
-            ['title' => 'Pahami pekerjaan sebenarnya', 'text' => 'Kami duduk bersama tim operasi dan mengamati alur nyata. Proses yang terdokumentasi sering berbeda dari yang terjadi setiap hari.'],
-            ['title' => 'Buat ruang untuk kenyataan', 'text' => 'Sistem harus mendukung pengecualian yang wajar. Kami merancang jalur utama dan jalur alternatifnya dengan sadar.'],
-            ['title' => 'Luncurkan tanpa menghentikan operasi', 'text' => 'Migrasi dan peluncuran direncanakan bertahap agar pekerjaan tetap berjalan dan tim bisa beradaptasi.'],
+            ['title' => 'Pahami sistem yang ada', 'text' => 'Kami menelusuri struktur data dan keterbatasan sistem lama sebelum menentukan pendekatan.'],
+            ['title' => 'Integrasi bertahap', 'text' => 'Sinkronisasi dijalankan per modul agar operasi tidak berhenti saat transisi.'],
+            ['title' => 'Uji skenario gagal', 'text' => 'Kami menguji koneksi terputus, data ganda, dan konflik agar integrasi tetap dapat dipulihkan.'],
         ],
-        'projectSlugs' => ['rangkai', 'nadi'],
+        'projectSlugs' => ['manufacturing-production-monitoring', 'distribution-stock-sync'],
         'faqs' => [
-            ['q' => 'Apakah sistem bisa menggantikan beberapa alat sekaligus?', 'a' => 'Bisa, jika memang masuk akal. Kami memetakan alat dan data yang ada, lalu menentukan apa yang sebaiknya disatukan dan apa yang lebih baik tetap terpisah dengan integrasi.'],
-            ['q' => 'Bagaimana jika proses bisnis kami belum rapi?', 'a' => 'Justru itu momen yang tepat untuk memetakan. Kami membantu memperjelas alur dan pengecualian sebelum sistem mengunci kebiasaan yang belum diputuskan.'],
-            ['q' => 'Apakah kami bisa memakai sistem lama sambil membangun yang baru?', 'a' => 'Bisa. Kami merancang migrasi bertahap, termasuk sinkronisasi data dan masa transisi, agar operasi tetap berjalan.'],
-            ['q' => 'Siapa yang memiliki kode dan data?', 'a' => 'Anda. Kami bekerja dengan akun, repositori, dan infrastruktur milik Anda sejak awal. Serah terima mencakup dokumentasi dan pengetahuan yang dibutuhkan tim internal.'],
+            ['q' => 'Apakah sistem lama harus diganti?', 'a' => 'Tidak selalu. Banyak kasus lebih efektif diselesaikan dengan lapisan integrasi yang membuat sistem lama dan baru bekerja berdampingan.'],
+            ['q' => 'Bagaimana jika dokumentasi sistem lama tidak lengkap?', 'a' => 'Kami melakukan pemetaan langsung terhadap struktur data dan perilaku sistem, lalu merancang integrasi dengan asumsi yang diuji secara bertahap.'],
+            ['q' => 'Bagaimana konflik data diselesaikan?', 'a' => 'Aturan konflik disepakati sebelum implementasi, termasuk data mana yang menjadi acuan dan bagaimana perubahan dicatat.'],
+            ['q' => 'Apakah integrasi bisa dipantau?', 'a' => 'Ya. Kami menyiapkan log, peringatan, dan pemeriksaan status agar kegagalan sinkronisasi terdeteksi lebih awal.'],
         ],
-        'ctaTitle' => 'Satu sistem yang membuat pekerjaan terasa lebih ringan.',
-        'ctaText' => 'Ceritakan alur kerja yang paling merepotkan saat ini dan dampaknya pada tim.',
+        'ctaTitle' => 'Hubungkan sistem tanpa menghentikan operasi.',
+        'ctaText' => 'Ceritakan sistem yang saat ini harus dihubungkan dan data yang paling sering bermasalah.',
     ])
 @endsection

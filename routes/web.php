@@ -78,7 +78,7 @@ Route::post('/bedah-masalah', function (Request $request) {
     return redirect()
         ->route('home')
         ->withFragment('bedah-masalah')
-        ->with('lead_status', 'Kami akan menghubungi Anda dalam 1 hari kerja untuk menjadwalkan sesi 30 menit.');
+        ->with('lead_status', 'Kami akan menghubungi Anda dalam 1–2 hari kerja untuk mendiskusikan langkah berikutnya.');
 })->name('lead.send');
 
 Route::get('/sitemap.xml', function () {

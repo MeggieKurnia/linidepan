@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Journal — Catatan desain, proses, dan engineering | LiniDepan')
-@section('description', 'Catatan dari LiniDepan tentang desain yang tenang, proses kerja, engineering, dan detail kecil yang membuat produk digital terasa lebih baik.')
+@section('title', 'Journal — Catatan operasional, proses, dan engineering | LiniDepan')
+@section('description', 'Catatan dari LiniDepan tentang proses operasional, integrasi sistem, engineering, dan pelajaran dari pekerjaan lapangan.')
 @section('body_class', 'page-journal')
 
 @section('content')
@@ -9,11 +9,11 @@
         <div class="container">
             <div class="page-hero__top">
                 <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Journal / Vol. 08</p>
-                <span class="page-hero__meta" data-reveal>Ditulis dari dalam studio</span>
+                <span class="page-hero__meta" data-reveal>Ditulis dari pengalaman lapangan</span>
             </div>
             <div class="page-hero__title-wrap">
-                <h1 class="page-hero__title" data-reveal>Catatan dari<br>dalam <em>studio.</em></h1>
-                <p class="page-hero__lede" data-reveal>Tentang desain yang tenang, proses yang jujur, dan detail kecil yang membuat produk terasa lebih manusiawi. Kami menulis untuk berpikir lebih jelas—dan semoga berguna untuk Anda juga.</p>
+                <h1 class="page-hero__title" data-reveal>Catatan dari<br>lapangan <em>operasional.</em></h1>
+                <p class="page-hero__lede" data-reveal>Tentang proses yang jujur, keputusan engineering, dan detail kecil yang membuat sistem lebih bisa dipakai. Kami menulis untuk berpikir lebih jelas—dan semoga berguna untuk Anda juga.</p>
             </div>
             <div class="journal-topics" data-reveal>
                 <span>Topik</span>

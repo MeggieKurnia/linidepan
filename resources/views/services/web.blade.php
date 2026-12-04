@@ -1,49 +1,49 @@
 @extends('layouts.app')
 
-@section('title', 'Jasa Pembuatan Website & Web App — LiniDepan')
-@section('description', 'Jasa pembuatan website company profile, commerce, dan web application yang responsif, cepat, dan dirancang untuk membangun kepercayaan.')
+@section('title', 'Custom Software Engineering — Aplikasi Internal & Dashboard | LiniDepan')
+@section('description', 'Pengembangan aplikasi internal, manajemen inventori, distribusi, dan dashboard operasional yang mengikuti proses bisnis perusahaan.')
 @section('body_class', 'page-service-detail')
 
 @section('content')
     @include('services._detail', [
         'number' => '01',
-        'eyebrow' => 'Website & web app',
+        'eyebrow' => 'Custom Software Engineering',
         'accent' => '#D98262',
-        'titleLead' => 'Website yang bukan sekadar',
-        'titleAccent' => 'katalog.',
-        'lede' => 'Website adalah tempat orang memutuskan apakah Anda layak dipercaya. Kami merancangnya untuk menjawab pertanyaan itu dengan jelas—dan membuat langkah berikutnya terasa wajar.',
-        'image' => 'images/work/luma.svg',
-        'imageAlt' => 'Tampilan web application Luma yang dirancang LiniDepan',
-        'tags' => ['Company profile', 'Commerce', 'Web application', 'CMS', 'Design system'],
-        'statement' => 'Website harus membawa orang dari mengenal ke memahami—dan membuat langkah berikutnya terasa wajar.',
-        'statementText' => 'Kami tidak mulai dari template atau daftar halaman. Kami mulai dari pertanyaan: siapa yang datang, apa yang mereka cari, dan keputusan apa yang perlu mereka ambil. Struktur, bahasa, dan desain dibangun dari jawaban itu.',
+        'titleLead' => 'Aplikasi yang mengikuti',
+        'titleAccent' => 'cara kerja tim.',
+        'lede' => 'Ketika spreadsheet dan alat terpisah mulai menghambat, saatnya membangun aplikasi internal yang menyatukan data, peran, dan keputusan—tanpa memaksa tim bekerja dengan cara yang tidak wajar.',
+        'image' => 'images/work/nadi.svg',
+        'imageAlt' => 'Ilustrasi aplikasi internal dan dashboard operasional',
+        'tags' => ['Internal applications', 'Inventory management', 'Distribution management', 'Operational dashboards'],
+        'statement' => 'Aplikasi internal yang baik terasa sederhana di permukaan karena kerumitan ditempatkan pada tempat yang tepat.',
+        'statementText' => 'Kami memetakan alur kerja sebelum menulis kode. Siapa menciptakan data, siapa mengubahnya, dan siapa yang harus bisa mempercayainya? Dari peta itu, kami merancang aplikasi yang mengurangi pekerjaan ganda dan memperjelas tanggung jawab.',
         'for' => [
-            'Bisnis yang ingin terlihat lebih matang dan dipercaya.',
-            'Produk baru yang butuh tempat untuk menjelaskan nilai dengan jernih.',
-            'Toko online yang ingin berjualan tanpa membuat pembeli lelah.',
-            'Tim internal yang butuh web app untuk pekerjaan sehari-hari.',
+            'Operasi yang mulai bergantung pada banyak spreadsheet.',
+            'Tim yang butuh satu sumber data untuk mengambil keputusan.',
+            'Distribusi dan inventori yang tidak sinkron antar-lokasi.',
+            'Manajemen yang membutuhkan dashboard operasional yang bisa dipercaya.',
         ],
         'features' => [
-            ['title' => 'Struktur pesan', 'text' => 'Kami menyusun urutan cerita, bukan sekadar halaman. Setiap bagian punya peran dalam membangun pemahaman.'],
-            ['title' => 'Identitas yang hidup', 'text' => 'Tipografi, warna, dan gerak dipilih untuk mencerminkan karakter brand tanpa mengorbankan kejelasan.'],
-            ['title' => 'Responsif dengan niat', 'text' => 'Bukan hanya mengecil di ponsel. Setiap breakpoint punya komposisi dan prioritasnya sendiri.'],
-            ['title' => 'CMS yang ramah', 'text' => 'Tim Anda bisa mengubah konten tanpa takut merusak tampilan. Struktur editor dibuat sesuai kebiasaan kerja.'],
-            ['title' => 'Performa', 'text' => 'Gambar, font, dan animasi dikelola agar halaman tetap ringan—termasuk di jaringan yang tidak sempurna.'],
-            ['title' => 'Aksesibilitas', 'text' => 'Kontras, fokus keyboard, dan struktur heading diperiksa agar website dapat digunakan lebih banyak orang.'],
+            ['title' => 'Peta alur kerja', 'text' => 'Kami memetakan perpindahan data dan tanggung jawab sebelum merancang layar atau basis data.'],
+            ['title' => 'Peran & izin', 'text' => 'Setiap orang melihat informasi yang relevan. Hak akses dirancang sebagai bagian dari alur, bukan tambalan.'],
+            ['title' => 'Integritas data', 'text' => 'Validasi, aturan, dan riwayat perubahan disusun agar data bisa dipercaya dan ditelusuri.'],
+            ['title' => 'Integrasi', 'text' => 'Aplikasi baru dapat berbicara dengan ERP, database, dan layanan yang sudah ada.'],
+            ['title' => 'Dashboard yang berguna', 'text' => 'Ringkasan dibuat untuk mendukung keputusan, bukan sekadar menampilkan semua angka.'],
+            ['title' => 'Dokumentasi', 'text' => 'Keputusan dan perilaku sistem dicatat agar tim berikutnya dapat merawatnya.'],
         ],
         'approach' => [
-            ['title' => 'Tujuan sebelum tampilan', 'text' => 'Kami menyepakati definisi berhasil lebih dulu. Dari sana, keputusan desain punya alasan yang bisa diuji.'],
-            ['title' => 'Tulis sebelum merancang', 'text' => 'Pesan disusun dalam dokumen ringkas sebelum masuk ke Figma. Ini membuat desain lebih jernih dan revisi lebih murah.'],
-            ['title' => 'Bangun untuk dirawat', 'text' => 'Komponen, konten, dan kode disiapkan agar perubahan di masa depan tidak berarti memulai dari nol.'],
+            ['title' => 'Pahami pekerjaan sebenarnya', 'text' => 'Kami duduk bersama tim operasi dan mengamati alur nyata. Proses terdokumentasi sering berbeda dari yang terjadi setiap hari.'],
+            ['title' => 'Buat ruang untuk kenyataan', 'text' => 'Sistem harus mendukung pengecualian yang wajar. Kami merancang jalur utama dan jalur alternatifnya.'],
+            ['title' => 'Luncurkan tanpa menghentikan operasi', 'text' => 'Migrasi dan peluncuran direncanakan bertahap agar pekerjaan tetap berjalan.'],
         ],
-        'projectSlugs' => ['luma', 'arka'],
+        'projectSlugs' => ['distribution-stock-sync', 'manufacturing-production-monitoring'],
         'faqs' => [
-            ['q' => 'Apakah website akan mudah diubah sendiri?', 'a' => 'Ya. Jika dibutuhkan, kami membangun CMS atau panel konten yang disesuaikan dengan kebiasaan tim Anda. Kami juga menyediakan sesi serah terima dan dokumentasi singkat.'],
-            ['q' => 'Apakah desain mengikuti template?', 'a' => 'Tidak. Setiap proyek dimulai dari kebutuhan dan karakter brand. Kami bisa memakai fondasi sistem desain, tetapi hasil akhirnya dirancang untuk konteks Anda.'],
-            ['q' => 'Bisakah website terhubung dengan sistem yang sudah ada?', 'a' => 'Bisa. Kami sering menghubungkan website dengan CRM, payment gateway, ERP, atau API internal. Integrasi dipetakan sejak awal agar tidak menjadi kejutan di akhir.'],
-            ['q' => 'Bagaimana proses revisi berjalan?', 'a' => 'Revisi dilakukan dalam siklus pendek dengan fokus yang jelas. Kami mengumpulkan umpan balik pada momen yang tepat agar tidak menumpuk di akhir proyek.'],
+            ['q' => 'Apakah aplikasi bisa menggantikan beberapa alat sekaligus?', 'a' => 'Bisa, jika memang masuk akal. Kami memetakan alat dan data yang ada, lalu menentukan apa yang sebaiknya disatukan dan apa yang lebih baik tetap terpisah dengan integrasi.'],
+            ['q' => 'Bagaimana jika proses bisnis belum rapi?', 'a' => 'Justru itu momen yang tepat untuk memetakan. Kami membantu memperjelas alur dan pengecualian sebelum sistem mengunci kebiasaan yang belum diputuskan.'],
+            ['q' => 'Apakah kami bisa memakai sistem lama sambil membangun yang baru?', 'a' => 'Bisa. Kami merancang migrasi bertahap, termasuk sinkronisasi data dan masa transisi, agar operasi tetap berjalan.'],
+            ['q' => 'Siapa yang memiliki kode dan data?', 'a' => 'Kepemilikan source code dan data disepakati dalam perjanjian kerja sama sebelum proyek dimulai.'],
         ],
-        'ctaTitle' => 'Website yang membuat orang ingin tahu lebih jauh.',
-        'ctaText' => 'Ceritakan siapa yang ingin Anda jangkau dan apa yang perlu mereka pahami.',
+        'ctaTitle' => 'Aplikasi yang membuat pekerjaan terasa lebih ringan.',
+        'ctaText' => 'Ceritakan alur kerja yang paling merepotkan saat ini dan dampaknya pada tim.',
     ])
 @endsection

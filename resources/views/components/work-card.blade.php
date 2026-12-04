@@ -15,7 +15,7 @@
         <div class="work-card__body">
             <div class="work-card__heading">
                 <h3>{{ $project['name'] }}</h3>
-                <span>{{ $project['year'] }}</span>
+                <span>{{ $project['label'] ?? $project['year'] }}</span>
             </div>
             <p>{{ $project['descriptor'] }}</p>
         </div>

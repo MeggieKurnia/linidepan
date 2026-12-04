@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Kontak — Mari mulai dengan percakapan | LiniDepan')
-@section('description', 'Ceritakan ide, masalah, atau rencana produk Anda. Hubungi LiniDepan untuk konsultasi awal tanpa komitmen.')
+@section('title', 'Kontak — Diskusikan masalah operasional Anda | LiniDepan')
+@section('description', 'Ceritakan proses operasional yang ingin diperbaiki. Hubungi LiniDepan untuk diskusi awal mengenai otomasi, integrasi sistem, atau software kustom.')
 @section('body_class', 'page-contact')
 
 @section('content')
@@ -12,9 +12,9 @@
                 <span class="availability" data-reveal><i></i> Tersedia untuk proyek baru</span>
             </div>
             <div class="contact-hero-grid">
-                <h1 class="page-hero__title" data-reveal>Mari mulai dengan <em>percakapan.</em></h1>
+                <h1 class="page-hero__title" data-reveal>Mari mulai dari masalah <em>operasional.</em></h1>
                 <div class="contact-hero-grid__aside" data-reveal>
-                    <p>Tidak perlu proposal rapi atau brief sempurna. Ceritakan apa yang sedang Anda pikirkan, dan kami akan membantu menemukan langkah pertama yang masuk akal.</p>
+                    <p>Tidak perlu proposal rapi atau brief sempurna. Ceritakan proses yang menghambat, sistem yang terpisah, atau data yang sulit dipercaya—kami akan membantu menemukan langkah pertama yang masuk akal.</p>
                     <span class="contact-hero-grid__email"><a href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a> <span aria-hidden="true">↗</span></span>
                 </div>
             </div>
@@ -32,7 +32,7 @@
                         <p>Untuk proyek baru, kolaborasi, atau sekadar bertanya.</p>
                     </div>
                     <div class="contact-info__block" data-reveal>
-                        <span>Studio</span>
+                        <span>Kantor</span>
                         <p>{{ config('site.address.display') }}</p>
                         <p class="contact-info__small">Kunjungan dengan janji terlebih dahulu.</p>
                     </div>
@@ -52,7 +52,7 @@
 
                 <div class="contact-form-wrap" data-reveal>
                     <div class="contact-form-head">
-                        <span class="eyebrow">Formulir proyek</span>
+                        <span class="eyebrow">Formulir konsultasi</span>
                         <span class="contact-form-head__step">01 / 01</span>
                     </div>
 
@@ -100,8 +100,8 @@
                                 <label for="service">Yang Anda butuhkan <span>*</span></label>
                                 <div class="select-wrap">
                                     <select id="service" name="service" required @error('service') aria-invalid="true" @enderror>
-                                        <option value="" disabled {{ old('service') ? '' : 'selected' }}>Pilih layanan</option>
-                                        @foreach(['Website & web app', 'Aplikasi mobile', 'Sistem kustom', 'Product strategy / audit', 'Belum tahu, ingin berdiskusi'] as $service)
+                                        <option value="" disabled {{ old('service') ? '' : 'selected' }}>Pilih kebutuhan</option>
+                                        @foreach(['Operational automation', 'Enterprise system integration', 'Custom software engineering', 'Data & operational intelligence', 'Operational assessment / audit', 'Belum tahu, ingin berdiskusi'] as $service)
                                             <option value="{{ $service }}" {{ old('service') === $service ? 'selected' : '' }}>{{ $service }}</option>
                                         @endforeach
                                     </select>
@@ -112,8 +112,8 @@
                         </div>
 
                         <div class="field {{ $errors->has('message') ? 'has-error' : '' }}">
-                            <label for="message">Ceritakan sedikit tentang proyek Anda <span>*</span></label>
-                            <textarea id="message" name="message" rows="6" required placeholder="Apa yang ingin Anda bangun? Apa masalah yang ingin diselesaikan?" @error('message') aria-invalid="true" @enderror>{{ old('message') }}</textarea>
+                            <label for="message">Ceritakan masalah atau proses operasional Anda <span>*</span></label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Apa proses yang menghambat? Sistem apa yang dipakai? Apa dampaknya pada tim atau bisnis?" @error('message') aria-invalid="true" @enderror>{{ old('message') }}</textarea>
                             @error('message')<span class="field__error">{{ $message }}</span>@enderror
                         </div>
 
@@ -137,23 +137,23 @@
             <x-section-label index="02" label="Setelah ini" light />
             <div class="section-heading section-heading--split">
                 <h2 data-reveal>Apa yang terjadi<br>setelah Anda <em>mengirim pesan.</em></h2>
-                <p data-reveal>Kami tidak langsung mengirim proposal panjang. Kami mulai dengan memahami, karena setiap proyek punya bentuk yang berbeda.</p>
+                <p data-reveal>Kami tidak langsung mengirim proposal panjang. Kami mulai dengan memahami proses dan konteks bisnis Anda.</p>
             </div>
             <div class="contact-steps">
                 <div class="contact-step" data-reveal>
                     <span>01</span>
                     <h3>Kami membaca</h3>
-                    <p>Tim yang relevan membaca pesan Anda dan menyiapkan beberapa pertanyaan awal.</p>
+                    <p>Tim yang relevan membaca pesan Anda dan menyiapkan pertanyaan awal tentang proses dan sistem.</p>
                 </div>
                 <div class="contact-step" data-reveal>
                     <span>02</span>
-                    <h3>Percakapan awal</h3>
-                    <p>Panggilan 30 menit untuk memahami konteks, prioritas, dan batasan Anda.</p>
+                    <h3>Diskusi awal</h3>
+                    <p>Percakapan untuk memahami konteks, prioritas, kendala, dan tingkat kejelasan kebutuhan Anda.</p>
                 </div>
                 <div class="contact-step" data-reveal>
                     <span>03</span>
                     <h3>Langkah berikutnya</h3>
-                    <p>Jika cocok, kami menyusun arah kerja yang jelas. Jika belum, kami tetap berterima kasih.</p>
+                    <p>Jika cocok, kami menyusun pendekatan dan ruang lingkup yang jelas. Jika belum, kami akan mengatakannya.</p>
                 </div>
             </div>
         </div>
@@ -168,10 +168,11 @@
                 </div>
                 <div class="faq-grid__items" data-reveal>
                     <x-faq :items="[
-                        ['q' => 'Apakah konsultasi awal berbayar?', 'a' => 'Percakapan awal untuk memahami kebutuhan tidak dikenakan biaya. Jika Anda membutuhkan sesi discovery atau audit yang lebih mendalam, kami akan menyampaikan lingkup dan bentuk kerjanya terlebih dahulu.'],
-                        ['q' => 'Apakah harus sudah punya brief lengkap?', 'a' => 'Tidak. Justru banyak proyek terbaik dimulai dari masalah yang belum terstruktur. Kami membantu menyusun brief bersama pada tahap awal.'],
-                        ['q' => 'Berapa lama waktu respons?', 'a' => 'Kami biasanya membalas dalam 1–2 hari kerja. Jika pesan Anda membutuhkan tim tertentu, kami akan memberi tahu dan memperkirakan waktu tindak lanjut.'],
-                        ['q' => 'Bisakah bekerja lintas kota atau negara?', 'a' => 'Bisa. Kami bekerja dengan partner dari berbagai lokasi menggunakan demo berkala, ruang kerja bersama, dan dokumentasi yang jelas.'],
+                        ['q' => 'Apakah diskusi awal berbayar?', 'a' => 'Percakapan awal untuk memahami kebutuhan tidak dikenakan biaya. Jika Anda membutuhkan assessment atau audit yang lebih mendalam, kami akan menyampaikan lingkup dan bentuk kerjanya terlebih dahulu.'],
+                        ['q' => 'Apakah harus sudah punya brief lengkap?', 'a' => 'Tidak. Banyak pekerjaan dimulai dari masalah yang belum terstruktur. Kami membantu menyusun pemahaman bersama pada tahap awal.'],
+                        ['q' => 'Berapa lama waktu respons?', 'a' => 'Kami biasanya membalas dalam 1–2 hari kerja. Jika pesan Anda membutuhkan tim tertentu, kami akan memberi tahu perkiraan waktu tindak lanjut.'],
+                        ['q' => 'Bisakah bekerja lintas kota atau negara?', 'a' => 'Bisa. Kami bekerja dengan tim dari berbagai lokasi melalui demo berkala, ruang kerja bersama, dan dokumentasi yang jelas.'],
+                        ['q' => 'Apakah bisa bekerja dengan sistem yang sudah ada?', 'a' => 'Ya. Kami terbiasa bekerja dengan ERP, database, dan aplikasi lama. Pemetaan sistem menjadi bagian dari diskusi awal.'],
                     ]" />
                 </div>
             </div>
