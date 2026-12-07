@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Halaman tidak ditemukan — LiniDepan')
+@section('title', 'Halaman tidak ditemukan — Linidepan')
 @section('description', 'Halaman yang Anda cari tidak ada atau sudah dipindahkan.')
 @section('robots', 'noindex, nofollow')
 @section('body_class', 'page-error')

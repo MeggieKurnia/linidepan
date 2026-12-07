@@ -2,14 +2,17 @@
 <html lang="id" class="@yield('html_class')">
 <head>
     @php
-        $seoTitle = trim($__env->yieldContent('title', 'LiniDepan — Operational Engineering untuk Efisiensi Bisnis'));
+        $seoTitle = trim($__env->yieldContent('title', 'Linidepan — Software Developer Independen | Meggi Kurnia Putra'));
         $seoDescription = trim($__env->yieldContent('description', config('site.description')));
         $seoRobots = trim($__env->yieldContent('robots', 'index, follow, max-image-preview:large'));
         $seoImage = trim($__env->yieldContent('og_image', asset('images/og-linidepan.png')));
         $seoType = trim($__env->yieldContent('og_type', 'website'));
-        $canonical = url()->current();
+        $siteUrl = rtrim(config('site.website'), '/');
+        $requestUri = request()->getRequestUri();
+        $canonical = $siteUrl.($requestUri === '/' ? '/' : $requestUri);
         $siteName = config('site.name');
-        $siteUrl = url('/');
+        $owner = config('site.owner');
+        $role = config('site.role');
     @endphp
 
     <meta charset="utf-8">
@@ -18,7 +21,7 @@
     <title>{!! $seoTitle !!}</title>
     <meta name="description" content="{!! $seoDescription !!}">
     <meta name="robots" content="{{ $seoRobots }}">
-    <meta name="author" content="{{ $siteName }}">
+    <meta name="author" content="{{ $owner }}">
     <link rel="canonical" href="{{ $canonical }}">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
@@ -49,19 +52,36 @@
             '@context' => 'https://schema.org',
             '@graph' => [
                 [
-                    '@type' => 'Organization',
-                    '@id' => $siteUrl.'#organization',
-                    'name' => $siteName,
+                    '@type' => 'Person',
+                    '@id' => $siteUrl.'#person',
+                    'name' => $owner,
+                    'jobTitle' => $role,
                     'url' => $siteUrl,
-                    'logo' => asset('logo.png'),
+                    'image' => asset('images/og-linidepan.png'),
                     'description' => config('site.description'),
                     'email' => config('site.email'),
+                    'worksFor' => [
+                        '@type' => 'Organization',
+                        'name' => $siteName,
+                        'url' => $siteUrl,
+                    ],
+                    'sameAs' => collect(config('site.socials'))->pluck('url')->all(),
+                ],
+                [
+                    '@type' => 'ProfessionalService',
+                    '@id' => $siteUrl.'#studio',
+                    'name' => $siteName,
+                    'url' => $siteUrl,
+                    'logo' => asset('images/logo-lockup.svg'),
+                    'description' => config('site.description'),
+                    'email' => config('site.email'),
+                    'founder' => ['@id' => $siteUrl.'#person'],
+                    'areaServed' => 'ID',
                     'address' => [
                         '@type' => 'PostalAddress',
                         'addressLocality' => 'Jakarta',
                         'addressCountry' => 'ID',
                     ],
-                    'sameAs' => collect(config('site.socials'))->pluck('url')->all(),
                 ],
                 [
                     '@type' => 'WebSite',
@@ -70,7 +90,7 @@
                     'name' => $siteName,
                     'description' => config('site.description'),
                     'inLanguage' => 'id-ID',
-                    'publisher' => ['@id' => $siteUrl.'#organization'],
+                    'publisher' => ['@id' => $siteUrl.'#person'],
                 ],
             ],
         ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}

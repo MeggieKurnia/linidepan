@@ -576,46 +576,153 @@ async function initContactForm() {
         return;
     }
 
+    const wrap = form.closest('.contact-form-wrap');
+    const alerts = wrap ? all('[data-form-alert]', wrap) : [];
+    const submitButton = form.querySelector('[data-submit-button]');
+    const submitLabel = form.querySelector('[data-submit-label]');
+    const controls = all('input, select, textarea, button', form);
+    const defaultLabel = submitLabel ? submitLabel.textContent : '';
+
+    const showAlert = (key) => {
+        alerts.forEach((alert) => {
+            alert.hidden = alert.dataset.formAlert !== key;
+        });
+
+        const alert = alerts.find((item) => item.dataset.formAlert === key) ?? null;
+
+        if (alert) {
+            alert.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'center' });
+            alert.focus({ preventScroll: true });
+        }
+
+        return alert;
+    };
+
+    const clearErrors = () => {
+        all('[data-field-error]', form).forEach((error) => {
+            error.hidden = true;
+            error.textContent = '';
+            error.closest('.field')?.classList.remove('has-error');
+        });
+
+        all('[aria-invalid="true"]', form).forEach((field) => {
+            field.removeAttribute('aria-invalid');
+        });
+
+        const list = wrap ? wrap.querySelector('[data-form-alert-list]') : null;
+
+        if (list) {
+            list.innerHTML = '';
+            list.hidden = true;
+        }
+    };
+
+    const showErrors = (errors) => {
+        const alert = showAlert('error');
+        const messages = Object.values(errors).flat().filter(Boolean);
+        const messageEl = alert ? alert.querySelector('[data-form-alert-message]') : null;
+        const list = alert ? alert.querySelector('[data-form-alert-list]') : null;
+
+        if (messageEl) {
+            messageEl.textContent = messages.length
+                ? 'Silakan perbaiki kolom berikut sebelum mengirim ulang.'
+                : 'Pesan belum dapat dikirim. Periksa koneksi Anda lalu coba lagi.';
+        }
+
+        if (list) {
+            list.innerHTML = '';
+            messages.forEach((message) => {
+                const item = document.createElement('li');
+                item.textContent = message;
+                list.appendChild(item);
+            });
+            list.hidden = messages.length === 0;
+        }
+
+        let firstInvalid = null;
+
+        Object.entries(errors).forEach(([field, fieldMessages]) => {
+            const input = form.querySelector(`[name="${field}"]`);
+
+            if (input) {
+                input.setAttribute('aria-invalid', 'true');
+                input.closest('.field')?.classList.add('has-error');
+                firstInvalid = firstInvalid ?? input;
+            }
+
+            const errorEl = form.querySelector(`[data-field-error="${field}"]`);
+
+            if (errorEl) {
+                errorEl.textContent = Array.isArray(fieldMessages) ? fieldMessages[0] : fieldMessages;
+                errorEl.hidden = false;
+            }
+        });
+
+        firstInvalid?.focus({ preventScroll: true });
+    };
+
+    const setLoading = (loading) => {
+        form.classList.toggle('is-loading', loading);
+        form.setAttribute('aria-busy', loading ? 'true' : 'false');
+
+        controls.forEach((control) => {
+            control.disabled = loading;
+        });
+
+        if (submitButton) {
+            submitButton.classList.toggle('is-loading', loading);
+        }
+
+        if (submitLabel) {
+            submitLabel.textContent = loading ? 'Mengirim pesan…' : defaultLabel;
+        }
+    };
+
     form.addEventListener('submit', async (event) => {
         event.preventDefault();
 
-        const wrap = form.closest('.contact-form-wrap');
-        const alerts = wrap ? all('[data-form-alert]', wrap) : [];
-        const showAlert = (key) => {
-            alerts.forEach((alert) => {
-                alert.hidden = alert.dataset.formAlert !== key;
-            });
-        };
+        if (form.dataset.submitting === 'true') {
+            return;
+        }
+
+        form.dataset.submitting = 'true';
+        clearErrors();
 
         const body = new FormData(form);
-        const response = await fetch(form.action, {
-            method: 'POST',
-            body,
-            headers: { 'X-Requested-With': 'XMLHttpRequest', Accept: 'application/json' },
-        });
+        setLoading(true);
 
-        if (response.ok) {
-            showAlert('success');
-            form.reset();
-        } else {
-            showAlert('error');
-
-            let errors = {};
-
-            try {
-                const data = await response.json();
-                errors = data.errors ?? {};
-            } catch {
-                errors = {};
-            }
-
-            Object.keys(errors).forEach((field) => {
-                const input = form.querySelector(`[name="${field}"]`);
-
-                if (input) {
-                    input.setAttribute('aria-invalid', 'true');
-                }
+        try {
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body,
+                headers: { 'X-Requested-With': 'XMLHttpRequest', Accept: 'application/json' },
             });
+
+            if (response.ok) {
+                form.reset();
+                const alert = showAlert('success');
+                const messageEl = alert ? alert.querySelector('[data-form-alert-message]') : null;
+
+                if (messageEl) {
+                    messageEl.textContent = 'Pesan Anda sudah saya terima. Saya akan membalas dalam 1–2 hari kerja.';
+                }
+            } else {
+                let errors = {};
+
+                try {
+                    const data = await response.json();
+                    errors = data.errors ?? {};
+                } catch {
+                    errors = {};
+                }
+
+                showErrors(errors);
+            }
+        } catch {
+            showErrors({});
+        } finally {
+            setLoading(false);
+            form.dataset.submitting = 'false';
         }
     });
 }

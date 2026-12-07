@@ -25,7 +25,7 @@
                     <img src="{{ asset($image) }}" alt="{{ $imageAlt }}" width="1200" height="900">
                 </div>
                 <span class="service-detail-hero__badge">{{ $eyebrow }}</span>
-                <span class="service-detail-hero__note">Dirancang & dibangun<br>oleh satu tim</span>
+                <span class="service-detail-hero__note">Dirancang & dibangun<br>langsung oleh Meggi</span>
             </div>
         </div>
 
@@ -59,7 +59,7 @@
 
 <section class="section section--dark service-approach">
     <div class="container">
-        <x-section-label index="02" label="Cara kami menjaga kualitas" light />
+        <x-section-label index="02" label="Cara saya menjaga kualitas" light />
         <div class="service-approach__grid">
             <div class="service-approach__head">
                 <h2 data-reveal>Detail yang<br><em>tidak dilewati.</em></h2>
@@ -88,7 +88,7 @@
     <div class="container">
         <x-section-label index="03" label="Cocok untuk" />
         <div class="service-fit__grid">
-            <h2 data-reveal>Kalau Anda mengenali salah satu dari ini, kita mungkin cocok <em>bekerja bersama.</em></h2>
+            <h2 data-reveal>Kalau Anda mengenali salah satu dari ini, Anda mungkin cocok <em>bekerja dengan saya.</em></h2>
             <div class="service-fit__list">
                 @foreach($for as $index => $item)
                     <div class="fit-item" data-reveal>
@@ -105,7 +105,7 @@
     <div class="container">
         <x-section-label index="04" label="Karya terkait" />
         <div class="section-heading section-heading--split">
-            <h2 data-reveal>Contoh bagaimana<br>kami <em>menerapkannya.</em></h2>
+            <h2 data-reveal>Contoh bagaimana<br>saya <em>menerapkannya.</em></h2>
             <a class="arrow-link" href="{{ route('work.index') }}" data-reveal>
                 <span>Semua karya</span>
                 <span class="arrow-link__circle" aria-hidden="true">↗</span>
@@ -139,5 +139,5 @@
     eyebrow="Satu langkah kecil"
     :title="$ctaTitle"
     :text="$ctaText"
-    label="Mulai percakapan"
+    label="Diskusikan Proyek Anda"
 />

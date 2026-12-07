@@ -1,0 +1,87 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Mail\ContactConfirmation;
+use App\Mail\ContactMessage;
+use Illuminate\Support\Facades\Mail;
+use Tests\TestCase;
+
+class ContactFormTest extends TestCase
+{
+    public function test_contact_form_sends_notification_email(): void
+    {
+        Mail::fake();
+
+        $response = $this->post(route('contact.send'), [
+            'name' => 'Budi Santoso',
+            'email' => 'budi@example.com',
+            'company' => 'PT Contoh',
+            'service' => 'Custom web application',
+            'message' => 'Kami ingin membangun aplikasi internal untuk memantau stok gudang.',
+        ]);
+
+        $response->assertRedirect(route('contact'));
+        $response->assertSessionHas('contact_status');
+
+        Mail::assertSent(ContactMessage::class, function (ContactMessage $mail): bool {
+            return $mail->hasTo(config('site.email'))
+                && $mail->hasReplyTo('budi@example.com')
+                && $mail->contact['name'] === 'Budi Santoso';
+        });
+
+        Mail::assertSent(ContactConfirmation::class, function (ContactConfirmation $mail): bool {
+            return $mail->hasTo('budi@example.com')
+                && $mail->contact['name'] === 'Budi Santoso';
+        });
+    }
+
+    public function test_contact_confirmation_email_renders_professional_content(): void
+    {
+        $rendered = (new ContactConfirmation([
+            'name' => 'Budi Santoso',
+            'email' => 'budi@example.com',
+            'company' => 'PT Contoh',
+            'service' => 'Custom web application',
+            'message' => 'Kami ingin membangun aplikasi internal.',
+        ]))->render();
+
+        $this->assertStringContainsString('Budi Santoso', $rendered);
+        $this->assertStringContainsString('Terima kasih', $rendered);
+        $this->assertStringContainsString('Custom web application', $rendered);
+        $this->assertStringContainsString('1–2 hari kerja', $rendered);
+    }
+
+    public function test_contact_message_email_renders_the_submitted_details(): void
+    {
+        $rendered = (new ContactMessage([
+            'name' => 'Budi Santoso',
+            'email' => 'budi@example.com',
+            'company' => 'PT Contoh',
+            'service' => 'Custom web application',
+            'message' => 'Kami ingin membangun aplikasi internal.',
+        ]))->render();
+
+        $this->assertStringContainsString('Budi Santoso', $rendered);
+        $this->assertStringContainsString('budi@example.com', $rendered);
+        $this->assertStringContainsString('PT Contoh', $rendered);
+        $this->assertStringContainsString('Custom web application', $rendered);
+        $this->assertStringContainsString('Kami ingin membangun aplikasi internal.', $rendered);
+    }
+
+    public function test_contact_form_does_not_send_email_when_validation_fails(): void
+    {
+        Mail::fake();
+
+        $response = $this->post(route('contact.send'), [
+            'name' => '',
+            'email' => 'bukan-email',
+            'service' => '',
+            'message' => 'Terlalu singkat',
+        ]);
+
+        $response->assertSessionHasErrors(['name', 'email', 'service', 'message']);
+
+        Mail::assertNothingSent();
+    }
+}

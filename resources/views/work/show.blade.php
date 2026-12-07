@@ -6,7 +6,7 @@
     $nextProject = $projects[$projectKeys[($currentIndex + 1) % count($projectKeys)]];
 @endphp
 
-@section('title', $project['name'].' — Illustrative Scenario | LiniDepan')
+@section('title', $project['name'].' — Skenario Ilustratif | Linidepan')
 @section('description', $project['summary'])
 @section('body_class', 'page-case-study')
 
@@ -15,7 +15,7 @@
         <div class="container">
             <div class="case-hero__top">
                 <a class="case-hero__back" href="{{ route('work.index') }}" data-reveal>← Semua skenario</a>
-                <span class="case-hero__meta" data-reveal>{{ $project['category'] }} / Illustrative Scenario</span>
+                <span class="case-hero__meta" data-reveal>{{ $project['category'] }} / Skenario Ilustratif</span>
             </div>
 
             <div class="case-hero__title-row">
@@ -35,7 +35,7 @@
                 </div>
                 <div>
                     <span>Status</span>
-                    <strong>Illustrative Scenario</strong>
+                    <strong>Skenario Ilustratif</strong>
                 </div>
                 <div class="case-hero__services">
                     <span>Lingkup</span>
@@ -49,14 +49,14 @@
             <div class="container">
                 <div class="case-cover__frame" data-tilt>
                     <img src="{{ asset($project['image']) }}" alt="Ilustrasi skenario {{ $project['name'] }} — {{ $project['descriptor'] }}" width="1200" height="900">
-                    <div class="case-cover__badge">Illustrative Scenario</div>
+                    <div class="case-cover__badge">Skenario Ilustratif</div>
                 </div>
             </div>
         </div>
     </header>
 
     <x-marquee
-        :items="[$project['name'], $project['category'], 'Illustrative Scenario', 'Operational engineering']"
+        :items="[$project['name'], $project['category'], 'Skenario Ilustratif', 'Operational engineering']"
         class="marquee--case"
     />
 
@@ -126,7 +126,7 @@
                 <div class="case-gallery__sticky" data-reveal>
                     <p class="eyebrow">Teknologi yang terlibat.</p>
                     <h2>Dirancang untuk terhubung dengan <em>sistem yang ada.</em></h2>
-                    <p>Solusi tidak dibangun sebagai pulau baru. Kami menyesuaikan pendekatan dengan sistem, data, dan proses yang sudah berjalan di perusahaan.</p>
+                    <p>Solusi tidak dibangun sebagai pulau baru. Saya menyesuaikan pendekatan dengan sistem, data, dan proses yang sudah berjalan di perusahaan.</p>
                     <ul class="case-gallery__list">
                         @foreach($project['technology'] as $tech)
                             <li>{{ $tech }}</li>
@@ -138,7 +138,7 @@
                         <img src="{{ asset($project['image']) }}" alt="Ilustrasi solusi {{ $project['name'] }}" loading="lazy">
                     </div>
                     <div class="case-gallery__caption">
-                        <span>Illustrative Scenario</span>
+                        <span>Skenario Ilustratif</span>
                         <p>Ilustrasi alur dan solusi {{ $project['name'] }}. Bukan representasi klien aktual.</p>
                     </div>
                 </div>
@@ -176,7 +176,7 @@
     <x-cta
         eyebrow="Punya masalah serupa?"
         title="Setiap perbaikan operasional dimulai dari pemahaman yang jujur."
-        text="Bawa kondisi proses Anda, bukan hanya daftar fitur. Kami akan membantu melihat pendekatan teknologi yang paling masuk akal."
+        text="Bawa kondisi proses Anda, bukan hanya daftar fitur. Saya akan membantu melihat pendekatan teknologi yang paling masuk akal."
         label="Diskusikan Kebutuhan Anda"
     />
 @endsection

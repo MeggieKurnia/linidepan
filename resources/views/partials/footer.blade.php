@@ -3,10 +3,10 @@
     <div class="container">
         <div class="footer__top">
             <div class="footer__identity">
-                <a class="brand brand--light" href="{{ route('home') }}" aria-label="LiniDepan — kembali ke beranda">
-                    <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="LiniDepan" width="40" height="40">
+                <a class="brand brand--light" href="{{ route('home') }}" aria-label="Linidepan — kembali ke beranda">
+                    <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="Linidepan" width="40" height="40">
                 </a>
-                <p class="footer__statement">Tim operational engineering yang membantu perusahaan membenahi proses bisnis melalui otomasi, integrasi sistem, dan software kustom yang siap produksi.</p>
+                <p class="footer__statement">Studio independen milik Meggi Kurnia Putra—Senior Fullstack &amp; Mobile Engineer. Web app, mobile app, modernisasi sistem, dan integrasi AI, dikerjakan langsung tanpa perantara.</p>
                 <a class="footer__email" href="mailto:{{ config('site.email') }}">
                     <span>{{ config('site.email') }}</span>
                     <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -23,18 +23,19 @@
                     <a href="{{ route('journal.index') }}">Journal</a>
                 </div>
                 <div class="footer__column">
-                    <p class="footer__heading">Solusi</p>
-                    <a href="{{ route('services.index') }}#operational-automation">Operational automation</a>
-                    <a href="{{ route('services.index') }}#enterprise-integration">Enterprise integration</a>
-                    <a href="{{ route('services.index') }}#custom-software">Custom software</a>
-                    <a href="{{ route('services.index') }}#data-intelligence">Data intelligence</a>
-                    <a href="{{ route('contact') }}">Konsultasi awal</a>
+                    <p class="footer__heading">Layanan</p>
+                    <a href="{{ route('services.web') }}">Web application</a>
+                    <a href="{{ route('services.mobile') }}">Mobile app</a>
+                    <a href="{{ route('services.system') }}">Modernisasi sistem</a>
+                    <a href="{{ route('services.ai') }}">AI workflow</a>
+                    <a href="{{ route('contact') }}">Konsultasi proyek</a>
                 </div>
                 <div class="footer__column">
                     <p class="footer__heading">Terhubung</p>
                     @foreach(config('site.socials') as $social)
                         <a href="{{ $social['url'] }}" target="_blank" rel="noreferrer">{{ $social['label'] }}</a>
                     @endforeach
+                    <a href="https://wa.me/{{ config('site.whatsapp') }}" target="_blank" rel="noreferrer">WhatsApp</a>
                     <a href="mailto:{{ config('site.email') }}">Email</a>
                 </div>
             </div>
@@ -42,8 +43,9 @@
 
         <div class="footer__address">
             <div>
-                <p class="footer__heading">Perusahaan</p>
+                <p class="footer__heading">Studio</p>
                 <p>{{ config('site.address.display') }}</p>
+                <p class="footer__tiny">{{ config('site.website') }}</p>
             </div>
             <div>
                 <p class="footer__heading">Jam kerja</p>
@@ -53,16 +55,16 @@
             <div>
                 <p class="footer__heading">Status</p>
                 <p class="availability availability--light"><i></i> Tersedia untuk proyek baru</p>
-                <p class="footer__tiny">Kami membalas dalam 1–2 hari kerja.</p>
+                <p class="footer__tiny">Saya membalas dalam 1–2 hari kerja.</p>
             </div>
         </div>
 
         <div class="footer__word" aria-hidden="true">
-            <span>L</span><span>i</span><span>n</span><span>i</span><span>D</span><span>e</span><span>p</span><span>a</span><span>n</span>
+            <span>L</span><span>i</span><span>n</span><span>i</span><span>d</span><span>e</span><span>p</span><span>a</span><span>n</span>
         </div>
 
         <div class="footer__bottom">
-            <p>© {{ date('Y') }} LiniDepan. Dibangun di lapangan, dari Jakarta.</p>
+            <p>© {{ date('Y') }} Linidepan. Dikerjakan langsung oleh Meggi Kurnia Putra.</p>
             <div>
                 <a href="{{ route('privacy') }}">Privasi</a>
                 <a href="mailto:{{ config('site.email') }}">hello@</a>

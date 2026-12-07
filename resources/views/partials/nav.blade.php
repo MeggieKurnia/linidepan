@@ -1,7 +1,7 @@
 <header class="nav" data-nav>
     <div class="nav__bar">
-        <a class="brand" href="{{ route('home') }}" aria-label="LiniDepan — kembali ke beranda">
-            <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="LiniDepan" width="40" height="40">
+        <a class="brand" href="{{ route('home') }}" aria-label="Linidepan — kembali ke beranda">
+            <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="Linidepan" width="40" height="40">
         </a>
 
         <nav class="nav__desktop" aria-label="Navigasi utama">
@@ -27,8 +27,8 @@
             </a>
         </nav>
 
-        <a class="nav__cta" href="{{ route('home') }}#bedah-masalah" data-magnetic>
-            <span>Diskusikan masalah</span>
+        <a class="nav__cta" href="{{ route('contact') }}" data-magnetic>
+            <span>Diskusikan proyek</span>
             <span class="nav__cta-arrow" aria-hidden="true">
                 <svg viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>

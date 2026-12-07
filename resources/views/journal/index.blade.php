@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Journal — Catatan operasional, proses, dan engineering | LiniDepan')
-@section('description', 'Catatan dari LiniDepan tentang proses operasional, integrasi sistem, engineering, dan pelajaran dari pekerjaan lapangan.')
+@section('title', 'Journal — Catatan operasional, proses, dan engineering | Linidepan')
+@section('description', 'Catatan dari Meggi Kurnia Putra tentang proses operasional, integrasi sistem, engineering, dan pelajaran dari pekerjaan lapangan.')
 @section('body_class', 'page-journal')
 
 @section('content')
@@ -13,7 +13,7 @@
             </div>
             <div class="page-hero__title-wrap">
                 <h1 class="page-hero__title" data-reveal>Catatan dari<br>lapangan <em>operasional.</em></h1>
-                <p class="page-hero__lede" data-reveal>Tentang proses yang jujur, keputusan engineering, dan detail kecil yang membuat sistem lebih bisa dipakai. Kami menulis untuk berpikir lebih jelas—dan semoga berguna untuk Anda juga.</p>
+                <p class="page-hero__lede" data-reveal>Tentang proses yang jujur, keputusan engineering, dan detail kecil yang membuat sistem lebih bisa dipakai. Saya menulis untuk berpikir lebih jelas—dan semoga berguna untuk Anda juga.</p>
             </div>
             <div class="journal-topics" data-reveal>
                 <span>Topik</span>
@@ -54,8 +54,8 @@
         <div class="container">
             <div class="journal-note__grid">
                 <x-section-label index="—" label="Editorial note" light />
-                <p data-reveal>Kami menulis perlahan. Tidak setiap minggu, tetapi setiap kali ada sesuatu yang layak dibagikan—sebuah pelajaran dari proyek, kesalahan yang membuat kami lebih baik, atau cara baru melihat masalah lama.</p>
-                <span data-reveal>— Tim LiniDepan</span>
+                <p data-reveal>Saya menulis perlahan. Tidak setiap minggu, tetapi setiap kali ada sesuatu yang layak dibagikan—sebuah pelajaran dari proyek, kesalahan yang membuat saya lebih baik, atau cara baru melihat masalah lama.</p>
+                <span data-reveal>— Meggi Kurnia Putra</span>
             </div>
         </div>
     </section>
@@ -63,7 +63,7 @@
     <x-cta
         eyebrow="Bukan hanya membaca"
         title="Punya pertanyaan atau masalah yang ingin dibahas?"
-        text="Kami senang berbincang tentang produk, proses, atau hal-hal yang belum jelas. Tidak harus langsung menjadi proyek."
-        label="Mulai percakapan"
+        text="Saya senang berbincang tentang produk, proses, atau hal-hal yang belum jelas. Tidak harus langsung menjadi proyek."
+        label="Diskusikan Proyek Anda"
     />
 @endsection

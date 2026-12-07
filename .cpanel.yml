@@ -1,0 +1,13 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/linidepa/public_html/
+    - export REPOPATH=/home/linidepa/repo
+    - export PHP_BIN=/usr/local/bin/php
+    - export COMPOSER_HOME=/home/linidepa/.composer
+    - cd $REPOPATH && $PHP_BIN -d memory_limit=-1 composer.phar install --no-dev --optimize-autoloader --no-interaction
+    - /bin/cp -R public/build $DEPLOYPATH
+    - /bin/cp -R public/images $DEPLOYPATH 2>/dev/null || :
+    - $PHP_BIN $REPOPATH/artisan config:cache
+    - $PHP_BIN $REPOPATH/artisan route:cache
+    - $PHP_BIN $REPOPATH/artisan view:cache

@@ -1,32 +1,32 @@
 @extends('layouts.app')
 
-@section('title', 'Tentang LiniDepan — Operational engineering dari lapangan')
-@section('description', 'LiniDepan adalah tim operational engineering yang membantu perusahaan membenahi proses bisnis melalui otomasi, integrasi sistem, dan software kustom.')
+@section('title', 'Tentang Meggi Kurnia Putra — Linidepan')
+@section('description', 'Meggi Kurnia Putra adalah Senior Fullstack & Mobile Engineer di balik Linidepan. Lebih dari 9 tahun membangun sistem enterprise, pemerintahan, keuangan, kesehatan, dan UMKM.')
 @section('body_class', 'page-about')
 
 @section('content')
     <section class="page-hero page-hero--about">
         <div class="container">
             <div class="page-hero__top">
-                <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Tentang LiniDepan</p>
-                <span class="page-hero__meta" data-reveal>Sejak 2018 — Jakarta</span>
+                <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Tentang Linidepan</p>
+                <span class="page-hero__meta" data-reveal>Sejak 2015 — Jakarta</span>
             </div>
 
             <div class="about-hero-grid">
                 <div class="page-hero__title-wrap">
-                    <h1 class="page-hero__title" data-reveal>Kami masuk ke lapangan sebelum menulis <em>kode.</em></h1>
-                    <p class="page-hero__lede" data-reveal>LiniDepan membantu perusahaan menengah dan besar membenahi proses operasional melalui rekayasa teknologi. Kami percaya solusi yang baik lahir dari pemahaman terhadap pekerjaan nyata, bukan dari daftar fitur.</p>
+                    <h1 class="page-hero__title" data-reveal>Saya membangun sistem dengan <em>tanggung jawab penuh.</em></h1>
+                    <p class="page-hero__lede" data-reveal>Linidepan adalah praktik independen saya, Meggi Kurnia Putra. Anda bekerja langsung dengan developer yang merancang arsitektur, menulis kode, dan mengawal sistem sampai dipakai—tanpa perantara.</p>
                 </div>
 
                 <div class="about-collage" data-reveal data-tilt>
                     <div class="about-collage__tile about-collage__tile--dark">
                         <img src="{{ asset('favicon.svg') }}" alt="" width="64" height="64">
-                        <p>Field first.<br>Business focused.</p>
+                        <p>Direct.<br>Principal-led.</p>
                         <span>JKT / ID</span>
                     </div>
                     <div class="about-collage__tile about-collage__tile--number">
-                        <span class="about-collage__big">08</span>
-                        <span class="about-collage__caption">tahun bekerja<br>di lapangan operasional</span>
+                        <span class="about-collage__big">9+</span>
+                        <span class="about-collage__caption">tahun membangun<br>software produksi</span>
                     </div>
                     <div class="about-collage__tile about-collage__tile--note">
                         <span class="about-collage__stamp">✳</span>
@@ -38,16 +38,16 @@
 
             <div class="page-hero__foot" data-reveal>
                 <div class="page-hero__foot-item">
-                    <span>Berdiri</span>
-                    <strong>2018</strong>
+                    <span>Mulai</span>
+                    <strong>2015</strong>
                 </div>
                 <div class="page-hero__foot-item">
-                    <span>Fokus</span>
-                    <strong>Operational engineering</strong>
+                    <span>Peran</span>
+                    <strong>Senior Fullstack &amp; Mobile Engineer</strong>
                 </div>
                 <div class="page-hero__foot-item">
                     <span>Pendekatan</span>
-                    <strong>Field-first — Business-driven</strong>
+                    <strong>Direct — Principal-led</strong>
                 </div>
             </div>
         </div>
@@ -64,10 +64,10 @@
                 <div class="story-grid__text">
                     <h2 class="statement" data-reveal>Berawal dari keinginan membuat hal yang <em>benar-benar dipakai.</em></h2>
                     <div class="story-columns">
-                        <p data-reveal>LiniDepan berdiri pada 2018. Sejak awal, kami mengerjakan pekerjaan yang dekat dengan pengguna dan proses sehari-hari—bukan sekadar produk yang tampak baik di presentasi. Dari pengalaman itu kami belajar bahwa hambatan terbesar sering berada di antara sistem, data, dan kebiasaan kerja.</p>
-                        <p data-reveal>Hari ini fokus kami adalah operational engineering: memahami proses bisnis, menemukan hambatan, lalu membangun otomasi, integrasi, dan aplikasi yang membantu perusahaan bekerja lebih efisien. Kami tidak mengambil semua proyek. Kami memilih pekerjaan yang punya masalah nyata dan ruang untuk diselesaikan dengan benar.</p>
+                        <p data-reveal>Saya mulai membangun software pada 2015. Sejak awal, saya mengerjakan sistem yang dekat dengan pengguna dan proses sehari-hari—bukan sekadar produk yang tampak baik di presentasi. Dari pengalaman itu saya belajar bahwa hambatan terbesar sering berada di antara sistem, data, dan kebiasaan kerja.</p>
+                        <p data-reveal>Selama lebih dari sembilan tahun, saya terlibat dalam sistem skala enterprise, pemerintahan, sekuritas dan keuangan, kesehatan, hingga aplikasi operasional UMKM. Linidepan adalah cara saya bekerja sekarang: fokus, langsung, dan bertanggung jawab penuh dari perancangan sampai deployment.</p>
                     </div>
-                    <blockquote class="story-quote" data-reveal>“Kami tidak ingin menjadi vendor yang mengirim fitur. Kami ingin menjadi partner yang membantu proses bisnis berjalan lebih baik.”</blockquote>
+                    <blockquote class="story-quote" data-reveal>“Saya tidak ingin menjadi vendor yang mengirim fitur. Saya ingin menjadi partner yang membantu proses bisnis berjalan lebih baik.”</blockquote>
                 </div>
             </div>
         </div>
@@ -77,16 +77,16 @@
         <div class="container">
             <x-section-label index="02" label="Prinsip" light />
             <div class="section-heading section-heading--split">
-                <h2 data-reveal>Hal yang kami jaga<br>ketika <em>tekanan datang.</em></h2>
+                <h2 data-reveal>Hal yang saya jaga<br>ketika <em>tekanan datang.</em></h2>
                 <p data-reveal>Prinsip bukan poster di dinding. Ia terlihat dari keputusan sehari-hari—terutama ketika tenggat mendekat dan pilihan menjadi sulit.</p>
             </div>
 
             <div class="values-grid">
                 @foreach([
-                    ['num' => '01', 'title' => 'Masalah sebelum solusi', 'text' => 'Kami memahami proses dan dampaknya sebelum membicarakan fitur atau teknologi.'],
-                    ['num' => '02', 'title' => 'Integrasi bukan tambahan', 'text' => 'Solusi baru harus bisa bekerja bersama ERP, database, dan sistem yang sudah dipakai.'],
-                    ['num' => '03', 'title' => 'Bisa dirawat', 'text' => 'Kami menulis kode dan dokumentasi untuk tim yang akan merawat sistem setelah kami.'],
-                    ['num' => '04', 'title' => 'Jujur soal batasan', 'text' => 'Risiko, ketergantungan, dan hal yang belum diketahui kami sampaikan lebih awal.'],
+                    ['num' => '01', 'title' => 'Masalah sebelum solusi', 'text' => 'Saya memahami proses dan dampaknya sebelum membicarakan fitur atau teknologi.'],
+                    ['num' => '02', 'title' => 'Arsitektur sebelum kecepatan', 'text' => 'Kode yang rapi di awal menghemat jauh lebih banyak waktu saat sistem bertumbuh.'],
+                    ['num' => '03', 'title' => 'Bisa dirawat', 'text' => 'Saya menulis kode dan dokumentasi untuk tim yang akan merawat sistem setelah saya.'],
+                    ['num' => '04', 'title' => 'Jujur soal batasan', 'text' => 'Risiko, ketergantungan, dan hal yang belum diketahui saya sampaikan lebih awal.'],
                 ] as $value)
                     <article class="value-card" data-reveal>
                         <span class="value-card__num">{{ $value['num'] }}</span>
@@ -104,13 +104,13 @@
             <x-section-label index="03" label="Cara berpikir" />
             <div class="philosophy-grid">
                 <div class="philosophy-grid__title">
-                    <h2 class="statement" data-reveal>Kami bekerja di antara <em>proses bisnis</em> dan <em>rekayasa sistem.</em></h2>
+                    <h2 class="statement" data-reveal>Saya bekerja di antara <em>proses bisnis</em> dan <em>rekayasa sistem.</em></h2>
                 </div>
                 <div class="philosophy-grid__body">
                     <div class="philosophy-item" data-reveal>
                         <span>01 / Arah</span>
                         <h3>Mulai dari proses nyata</h3>
-                        <p>Sebelum berbicara fitur, kami memastikan masalahnya dipahami dengan tepat. Kadang solusi terbaik adalah menyederhanakan ruang lingkup, bukan menambah kemampuan.</p>
+                        <p>Sebelum berbicara fitur, saya memastikan masalahnya dipahami dengan tepat. Kadang solusi terbaik adalah menyederhanakan ruang lingkup, bukan menambah kemampuan.</p>
                     </div>
                     <div class="philosophy-item" data-reveal>
                         <span>02 / Bentuk</span>
@@ -120,7 +120,7 @@
                     <div class="philosophy-item" data-reveal>
                         <span>03 / Fondasi</span>
                         <h3>Kode yang menghormati masa depan</h3>
-                        <p>Sistem yang baik harus bisa dirawat oleh orang yang belum bertemu kita. Kami menulis kode dan dokumentasi untuk tim yang akan datang.</p>
+                        <p>Sistem yang baik harus bisa dirawat oleh orang yang belum bertemu saya. Saya menulis kode dan dokumentasi untuk tim yang akan datang.</p>
                     </div>
                 </div>
             </div>
@@ -135,11 +135,11 @@
             <x-section-label index="04" label="Perjalanan" />
             <div class="timeline">
                 @foreach([
-                    ['year' => '2018', 'title' => 'Awal', 'text' => 'LiniDepan berdiri dengan fokus pada pekerjaan engineering yang dekat dengan kebutuhan pengguna.'],
-                    ['year' => '2020', 'title' => 'Belajar dari sistem internal', 'text' => 'Pekerjaan pada sistem internal membawa kami lebih dekat ke alur operasi, data, dan kebutuhan tim yang saling bergantung.'],
-                    ['year' => '2022', 'title' => 'Fokus operasional', 'text' => 'Kami mulai memusatkan pekerjaan pada perbaikan proses operasional, bukan hanya pembangunan produk digital.'],
-                    ['year' => '2024', 'title' => 'Integrasi & otomasi', 'text' => 'Ruang lingkup melebar ke integrasi sistem, otomasi proses, dan pekerjaan lapangan.'],
-                    ['year' => '2026', 'title' => 'Operational engineering', 'text' => 'Fokus kami sekarang: membantu perusahaan membenahi operasional melalui rekayasa teknologi yang siap produksi.'],
+                    ['year' => '2015', 'title' => 'Awal', 'text' => 'Mulai membangun aplikasi web untuk kebutuhan operasional dan bisnis.'],
+                    ['year' => '2017', 'title' => 'Sistem enterprise', 'text' => 'Menangani aplikasi dengan proses bisnis kompleks, banyak peran, dan kebutuhan integrasi.'],
+                    ['year' => '2019', 'title' => 'Pemerintahan & keuangan', 'text' => 'Terlibat dalam sistem layanan publik, pengelolaan data, dan aplikasi sekuritas yang menuntut ketelitian.'],
+                    ['year' => '2022', 'title' => 'Mobile & Flutter', 'text' => 'Memperluas pekerjaan ke aplikasi Android dan iOS lintas platform dengan integrasi API dan alur offline.'],
+                    ['year' => '2026', 'title' => 'Linidepan', 'text' => 'Membuka praktik independen: web, mobile, modernisasi sistem, dan integrasi AI yang dikerjakan langsung oleh principal engineer.'],
                 ] as $item)
                     <div class="timeline-item" data-reveal>
                         <span class="timeline-item__year">{{ $item['year'] }}</span>
@@ -158,53 +158,53 @@
         <div class="container">
             <x-section-label index="05" label="Kapabilitas" />
             <div class="section-heading section-heading--split">
-                <h2 data-reveal>Disiplin yang bekerja<br>di <em>masalah yang sama.</em></h2>
-                <p data-reveal>Analisis proses, integrasi, engineering, dan data tidak kami lempar dari satu meja ke meja lain. Mereka bekerja bersama sejak percakapan pertama.</p>
+                <h2 data-reveal>Keahlian yang bekerja<br>di <em>masalah yang sama.</em></h2>
+                <p data-reveal>Web, mobile, modernisasi, dan AI tidak saya lempar dari satu meja ke meja lain. Semuanya dikerjakan dengan pemahaman yang sama terhadap proses bisnis.</p>
             </div>
 
             <div class="capability-grid">
                 <div class="capability" data-reveal>
                     <span class="capability__num">A</span>
-                    <h3>Operational analysis</h3>
-                    <p>Memahami proses, hambatan, dan dampak bisnis sebelum merancang solusi.</p>
+                    <h3>Fullstack web</h3>
+                    <p>Membangun aplikasi web dan sistem internal dari antarmuka sampai database.</p>
                     <ul>
-                        <li>Process mapping</li>
-                        <li>Bottleneck analysis</li>
-                        <li>Data &amp; system audit</li>
-                        <li>Priority setting</li>
+                        <li>Laravel &amp; Node.js</li>
+                        <li>Angular &amp; React</li>
+                        <li>PostgreSQL / MySQL</li>
+                        <li>API &amp; integrasi</li>
                     </ul>
                 </div>
                 <div class="capability" data-reveal>
                     <span class="capability__num">B</span>
-                    <h3>System integration</h3>
-                    <p>Menghubungkan ERP, API, database, dan sistem lama agar data bergerak konsisten.</p>
+                    <h3>Mobile engineering</h3>
+                    <p>Aplikasi Android dan iOS lintas platform yang stabil dan siap produksi.</p>
                     <ul>
-                        <li>ERP integration</li>
-                        <li>API integration</li>
-                        <li>Database synchronization</li>
-                        <li>Legacy bridge</li>
+                        <li>Flutter</li>
+                        <li>Integrasi REST API</li>
+                        <li>Offline &amp; realtime workflow</li>
+                        <li>Notifikasi &amp; sinkronisasi</li>
                     </ul>
                 </div>
                 <div class="capability" data-reveal>
                     <span class="capability__num">C</span>
-                    <h3>Software engineering</h3>
-                    <p>Membangun aplikasi internal dan dashboard yang mengikuti cara kerja tim.</p>
+                    <h3>Modernisasi sistem</h3>
+                    <p>Membenahi sistem lama tanpa menghentikan operasi yang sedang berjalan.</p>
                     <ul>
-                        <li>Internal applications</li>
-                        <li>Inventory &amp; distribution</li>
-                        <li>Operational dashboards</li>
-                        <li>Workflow automation</li>
+                        <li>Audit performa database</li>
+                        <li>Migrasi legacy</li>
+                        <li>Optimasi server</li>
+                        <li>Bug fixing fitur kritis</li>
                     </ul>
                 </div>
                 <div class="capability" data-reveal>
                     <span class="capability__num">D</span>
-                    <h3>Data &amp; monitoring</h3>
-                    <p>Membuat data operasional tersedia tepat waktu dan bisa dipercaya.</p>
+                    <h3>AI &amp; automation</h3>
+                    <p>Integrasi AI yang praktis ke dalam alur kerja, dengan kontrol yang jelas.</p>
                     <ul>
-                        <li>Real-time synchronization</li>
-                        <li>Reporting automation</li>
-                        <li>Business monitoring</li>
-                        <li>Operational analytics</li>
+                        <li>Integrasi LLM API</li>
+                        <li>Otomatisasi data</li>
+                        <li>Asisten cerdas</li>
+                        <li>Quality control &amp; review</li>
                     </ul>
                 </div>
             </div>
@@ -213,8 +213,8 @@
 
     <x-cta
         eyebrow="Mari berkenalan"
-        title="Butuh tim yang memahami proses sebelum membangun sistem?"
-        text="Ceritakan satu proses yang paling menghambat bisnis Anda. Kami akan membantu melihat pendekatan yang paling masuk akal."
-        label="Diskusikan Kebutuhan Anda"
+        title="Butuh developer yang bisa Anda ajak bicara langsung?"
+        text="Ceritakan satu proses atau proyek yang paling mendesak. Saya akan membantu melihat pendekatan yang paling masuk akal."
+        label="Diskusikan Proyek Anda"
     />
 @endsection

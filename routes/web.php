@@ -1,7 +1,10 @@
 <?php
 
+use App\Mail\ContactConfirmation;
+use App\Mail\ContactMessage;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Validator;
 
@@ -15,6 +18,7 @@ Route::view('/layanan', 'services.index')->name('services.index');
 Route::view('/layanan/website', 'services.web')->name('services.web');
 Route::view('/layanan/aplikasi-mobile', 'services.mobile')->name('services.mobile');
 Route::view('/layanan/sistem-kustom', 'services.system')->name('services.system');
+Route::view('/layanan/ai-workflow', 'services.ai')->name('services.ai');
 
 Route::view('/karya', 'work.index', [
     'projects' => config('site.projects'),
@@ -51,11 +55,22 @@ Route::post('/kontak', function (Request $request) {
         'message' => ['required', 'string', 'min:20', 'max:3000'],
     ]);
 
-    Log::info('Pesan kontak LiniDepan', $validated);
+    Log::info('Pesan kontak Linidepan', $validated);
+
+    Mail::to(config('site.email'))->send(new ContactMessage($validated));
+
+    try {
+        Mail::to($validated['email'])->send(new ContactConfirmation($validated));
+    } catch (Throwable $e) {
+        Log::warning('Gagal mengirim email konfirmasi kontak', [
+            'email' => $validated['email'],
+            'error' => $e->getMessage(),
+        ]);
+    }
 
     return redirect()
         ->route('contact')
-        ->with('contact_status', 'Pesan Anda sudah kami terima. Kami akan membalas dalam 1–2 hari kerja.');
+        ->with('contact_status', 'Pesan Anda sudah saya terima. Saya akan membalas dalam 1–2 hari kerja.');
 })->name('contact.send');
 
 Route::post('/bedah-masalah', function (Request $request) {
@@ -73,36 +88,44 @@ Route::post('/bedah-masalah', function (Request $request) {
             ->withInput();
     }
 
-    Log::info('Lead magnet FDE LiniDepan', $validator->validated());
+    Log::info('Lead magnet Linidepan', $validator->validated());
 
     return redirect()
         ->route('home')
         ->withFragment('bedah-masalah')
-        ->with('lead_status', 'Kami akan menghubungi Anda dalam 1–2 hari kerja untuk mendiskusikan langkah berikutnya.');
+        ->with('lead_status', 'Saya akan menghubungi Anda dalam 1–2 hari kerja untuk mendiskusikan langkah berikutnya.');
 })->name('lead.send');
 
 Route::get('/sitemap.xml', function () {
-    $urls = [
-        route('home'),
-        route('about'),
-        route('process'),
-        route('contact'),
-        route('privacy'),
-        route('services.index'),
-        route('services.web'),
-        route('services.mobile'),
-        route('services.system'),
-        route('work.index'),
-        route('journal.index'),
+    $siteUrl = rtrim(config('site.website'), '/');
+
+    $paths = [
+        route('home', absolute: false),
+        route('about', absolute: false),
+        route('process', absolute: false),
+        route('contact', absolute: false),
+        route('privacy', absolute: false),
+        route('services.index', absolute: false),
+        route('services.web', absolute: false),
+        route('services.mobile', absolute: false),
+        route('services.system', absolute: false),
+        route('services.ai', absolute: false),
+        route('work.index', absolute: false),
+        route('journal.index', absolute: false),
     ];
 
     foreach (array_keys(config('site.projects')) as $slug) {
-        $urls[] = route('work.'.$slug);
+        $paths[] = route('work.'.$slug, absolute: false);
     }
 
     foreach (array_keys(config('site.articles')) as $slug) {
-        $urls[] = route('journal.'.$slug);
+        $paths[] = route('journal.'.$slug, absolute: false);
     }
+
+    $urls = array_map(
+        fn (string $path): string => $siteUrl.'/'.ltrim($path, '/'),
+        array_values(array_unique($paths))
+    );
 
     return response()
         ->view('sitemap', [
@@ -116,7 +139,7 @@ Route::get('/robots.txt', function () {
     $content = "User-agent: *\n"
         ."Allow: /\n"
         ."Disallow: /bedah-masalah\n\n"
-        .'Sitemap: '.route('sitemap')."\n";
+        .'Sitemap: '.rtrim(config('site.website'), '/')."/sitemap.xml\n";
 
     return response($content, 200, ['Content-Type' => 'text/plain; charset=UTF-8']);
 })->name('robots');

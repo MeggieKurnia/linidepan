@@ -9,7 +9,7 @@
     $articleDate = $year.'-'.($monthNumbers[$month] ?? '01').'-'.str_pad($day, 2, '0', STR_PAD_LEFT);
 @endphp
 
-@section('title', $article['title'].' | Journal LiniDepan')
+@section('title', $article['title'].' | Journal Linidepan')
 @section('description', $article['excerpt'])
 @section('body_class', 'page-article')
 @section('og_type', 'article')
@@ -26,12 +26,12 @@
             'inLanguage' => 'id-ID',
             'mainEntityOfPage' => url()->current(),
             'author' => [
-                '@type' => 'Organization',
-                'name' => config('site.name'),
+                '@type' => 'Person',
+                'name' => config('site.owner'),
             ],
             'publisher' => [
-                '@type' => 'Organization',
-                'name' => config('site.name'),
+                '@type' => 'Person',
+                'name' => config('site.owner'),
                 'logo' => [
                     '@type' => 'ImageObject',
                     'url' => asset('images/logo.svg'),
@@ -61,7 +61,7 @@
             <div class="article-hero__art journal-art--{{ $article['tone'] }}" data-reveal>
                 <span class="article-hero__number">{{ $article['number'] }}</span>
                 <div class="article-hero__art-glyph" aria-hidden="true"><i></i><i></i><i></i></div>
-                <span class="article-hero__art-label">LiniDepan Journal — {{ $article['category'] }}</span>
+                <span class="article-hero__art-label">Linidepan Journal — {{ $article['category'] }}</span>
             </div>
         </div>
     </header>
@@ -108,10 +108,10 @@
                         <img src="{{ asset('images/logo.svg') }}" alt="" width="42" height="42">
                         <div>
                             <span>Ditulis oleh</span>
-                            <strong>Tim LiniDepan</strong>
+                            <strong>Meggi Kurnia Putra</strong>
                         </div>
                     </div>
-                    <p>Catatan ini lahir dari pekerjaan kami sehari-hari. Jika ada bagian yang ingin didiskusikan, kirimkan pesan lewat email.</p>
+                    <p>Catatan ini lahir dari pekerjaan saya sehari-hari. Jika ada bagian yang ingin didiskusikan, kirimkan pesan lewat email.</p>
                 </footer>
             </article>
         </div>
@@ -132,6 +132,6 @@
         eyebrow="Mari berdiskusi"
         title="Ada masalah produk yang sedang Anda pikirkan?"
         text="Kadang percakapan tiga puluh menit sudah cukup untuk menemukan arah yang lebih jelas."
-        label="Hubungi kami"
+        label="Hubungi saya"
     />
 @endsection

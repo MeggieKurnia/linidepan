@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Skenario Implementasi — Operational Engineering | LiniDepan')
-@section('description', 'Skenario ilustratif bagaimana LiniDepan membenahi proses operasional di distribusi, logistik, manufaktur, FMCG, dan properti. Nama klien dan angka aktual tidak dipublikasikan tanpa verifikasi.')
+@section('title', 'Studi Kasus & Skenario — Linidepan')
+@section('description', 'Skenario ilustratif bagaimana Linidepan membenahi proses operasional di distribusi, logistik, manufaktur, FMCG, dan properti. Nama klien dan angka aktual tidak dipublikasikan tanpa verifikasi.')
 @section('body_class', 'page-work')
 
 @section('content')
@@ -9,11 +9,11 @@
         <div class="container">
             <div class="page-hero__top">
                 <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Skenario ilustratif / 05</p>
-                <span class="page-hero__meta" data-reveal>Illustrative Scenario</span>
+                <span class="page-hero__meta" data-reveal>Skenario Ilustratif</span>
             </div>
             <div class="page-hero__title-wrap">
                 <h1 class="page-hero__title" data-reveal>Bagaimana masalah operasional <em>diselesaikan.</em></h1>
-                <p class="page-hero__lede" data-reveal>Setiap skenario menggambarkan pola intervensi yang umum di industri. Nama klien, angka, dan hasil aktual tidak kami tampilkan sebelum tersedia data yang terverifikasi.</p>
+                <p class="page-hero__lede" data-reveal>Setiap skenario menggambarkan pola pekerjaan yang umum di industri. Nama klien, angka, dan hasil aktual tidak saya tampilkan sebelum tersedia data yang terverifikasi.</p>
             </div>
             <div class="work-intro-marquee" data-reveal>
                 <span>Distribusi</span><i></i><span>Logistik</span><i></i><span>Manufaktur</span><i></i><span>FMCG</span><i></i><span>Properti</span>
@@ -63,7 +63,7 @@
         <div class="container">
             <div class="archive-note__grid">
                 <span class="archive-note__index" aria-hidden="true">∵</span>
-                <h2 data-reveal>Kami tidak menampilkan hasil yang belum <em>terverifikasi.</em></h2>
+                <h2 data-reveal>Saya tidak menampilkan hasil yang belum <em>terverifikasi.</em></h2>
                 <p data-reveal>Skenario disusun untuk menjelaskan masalah, hambatan, dan pendekatan solusi. Angka bisnis, nama klien, dan testimoni hanya akan ditambahkan setelah implementasi dan persetujuan publikasi.</p>
             </div>
         </div>
@@ -72,7 +72,7 @@
     <x-cta
         eyebrow="Punya masalah serupa?"
         title="Mulai dari satu proses yang paling menghambat."
-        text="Ceritakan kondisi operasional Anda. Kami akan membantu memetakan apakah masalahnya bisa diselesaikan dengan otomasi, integrasi, atau software kustom."
-        label="Diskusikan Kebutuhan Anda"
+        text="Ceritakan kondisi Anda. Saya akan membantu memetakan apakah masalahnya bisa diselesaikan dengan web app, mobile app, modernisasi, atau integrasi AI."
+        label="Diskusikan Proyek Anda"
     />
 @endsection

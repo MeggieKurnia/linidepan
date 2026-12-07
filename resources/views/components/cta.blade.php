@@ -1,8 +1,8 @@
 @props([
-    'eyebrow' => 'Punya sesuatu di kepala?',
+    'eyebrow' => 'Punya proyek di kepala?',
     'title' => 'Mari bangun sesuatu yang layak dirawat.',
-    'text' => 'Ceritakan masalah, ide, atau rencana Anda. Kami akan membantu memetakan langkah paling masuk akal untuk memulainya.',
-    'label' => 'Mulai percakapan',
+    'text' => 'Ceritakan ide, masalah, atau rencana Anda. Saya akan membantu memetakan langkah paling masuk akal untuk memulainya.',
+    'label' => 'Diskusikan Proyek Anda',
     'route' => 'contact',
 ])
 

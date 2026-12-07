@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Cara kami bekerja — Dari lapangan ke produksi | LiniDepan')
-@section('description', 'Proses kerja LiniDepan: operational discovery, business analysis, solution architecture, engineering & integration, serta deployment dan continuous improvement.')
+@section('title', 'Cara saya bekerja — Dari diskusi ke produksi | Linidepan')
+@section('description', 'Alur kerja Linidepan: diskusi dan pemetaan kebutuhan, proposal teknis dengan estimasi transparan, pengembangan bertahap per sprint, lalu deployment, dokumentasi, dan handover penuh.')
 @section('body_class', 'page-process')
 
 @section('content')
@@ -9,21 +9,19 @@
         <div class="container">
             <div class="page-hero__top">
                 <p class="eyebrow" data-reveal><span class="eyebrow__dot"></span> Proses</p>
-                <span class="page-hero__meta" data-reveal>05 fase / 01 cara kerja</span>
+                <span class="page-hero__meta" data-reveal>04 langkah / 01 cara kerja</span>
             </div>
             <div class="process-hero-grid">
-                <h1 class="page-hero__title" data-reveal>Dari lapangan<br><em>ke produksi.</em></h1>
+                <h1 class="page-hero__title" data-reveal>Dari diskusi<br><em>ke produksi.</em></h1>
                 <div class="process-hero-grid__aside" data-reveal>
-                    <p>Proses yang baik tidak menjanjikan durasi yang seragam untuk semua proyek. Ia memastikan setiap fase menghasilkan keluaran yang jelas, bisa dinilai, dan tidak meninggalkan asumsi yang tidak tercatat.</p>
+                    <p>Alur kerja yang baik tidak menjanjikan durasi yang seragam untuk semua proyek. Ia memastikan setiap langkah menghasilkan keluaran yang jelas, bisa dinilai, dan tidak meninggalkan asumsi yang tidak tercatat.</p>
                     <span class="process-hero-grid__note">Durasi menyesuaikan kompleksitas proyek.</span>
                 </div>
             </div>
 
-            <div class="process-map" data-reveal>
-                <div class="process-map__line" aria-hidden="true">
-                    <span></span><span></span><span></span><span></span><span></span>
-                </div>
-                @foreach(['Discovery', 'Analisis', 'Arsitektur', 'Engineering', 'Deployment'] as $index => $phase)
+            <div class="process-map process-map--four" data-reveal>
+                <div class="process-map__line" aria-hidden="true"></div>
+                @foreach(['Diskusi', 'Proposal', 'Sprint', 'Handover'] as $index => $phase)
                     <div class="process-map__node">
                         <span>{{ str_pad($index + 1, 2, '0') }}</span>
                         <strong>{{ $phase }}</strong>
@@ -37,7 +35,7 @@
         <div class="container">
             <x-section-label index="01" label="Prinsip kerja" />
             <div class="process-values__grid">
-                <h2 class="statement" data-reveal>Kami bekerja dengan tiga hal yang tidak <em>kami tawar:</em> kejelasan ruang lingkup, keputusan yang tercatat, dan hasil yang bisa dinilai.</h2>
+                <h2 class="statement" data-reveal>Saya bekerja dengan tiga hal yang tidak <em>saya tawar:</em> kejelasan ruang lingkup, keputusan yang tercatat, dan hasil yang bisa dinilai.</h2>
                 <div class="process-values__list">
                     <div data-reveal>
                         <span>01</span>
@@ -47,12 +45,12 @@
                     <div data-reveal>
                         <span>02</span>
                         <h3>Demo, bukan laporan</h3>
-                        <p>Kami menunjukkan pekerjaan yang bisa dicoba, bukan hanya presentasi slide tentang progres.</p>
+                        <p>Saya menunjukkan pekerjaan yang bisa dicoba, bukan hanya presentasi slide tentang progres.</p>
                     </div>
                     <div data-reveal>
                         <span>03</span>
-                        <h3>Kolaborasi nyata</h3>
-                        <p>Tim Anda punya akses ke ruang kerja, prototipe, dan orang yang membuat keputusan.</p>
+                        <h3>Komunikasi langsung</h3>
+                        <p>Anda berbicara langsung dengan orang yang menulis kode. Tidak ada pesan yang diperantarai.</p>
                     </div>
                 </div>
             </div>
@@ -61,59 +59,51 @@
 
     <section class="section section--dark process-detail">
         <div class="container">
-            <x-section-label index="02" label="Fase" light />
+            <x-section-label index="02" label="Langkah" light />
             <div class="process-detail__grid">
                 <aside class="process-detail__rail">
                     <p class="eyebrow eyebrow--light">Alur kerja</p>
                     <ol>
-                        @foreach(['Operational Discovery', 'Business Analysis', 'Solution Architecture', 'Engineering & Integration', 'Deployment & Improvement'] as $index => $phase)
+                        @foreach(['Diskusi & Pemetaan', 'Proposal & Estimasi', 'Pengembangan Sprint', 'Deployment & Handover'] as $index => $phase)
                             <li><span>{{ str_pad($index + 1, 2, '0') }}</span>{{ $phase }}</li>
                         @endforeach
                     </ol>
-                    <p class="process-detail__rail-note">Proses menyesuaikan konteks dan kompleksitas proyek. Yang tidak berubah: setiap fase punya keluaran yang jelas.</p>
+                    <p class="process-detail__rail-note">Proses menyesuaikan konteks dan kompleksitas proyek. Yang tidak berubah: setiap langkah punya keluaran yang jelas.</p>
                 </aside>
 
                 <div class="process-detail__steps">
                     @foreach([
                         [
                             'num' => '01',
-                            'title' => 'Operational Discovery',
-                            'duration' => 'Menyesuaikan lingkup',
-                            'intro' => 'Kami masuk ke proses bisnis dan lapangan kerja untuk memahami kondisi aktual, bukan hanya asumsi di ruang meeting.',
-                            'activities' => ['Observasi alur kerja harian', 'Wawancara operator dan supervisor', 'Pemetaan sistem dan sumber data'],
-                            'outputs' => ['Peta proses saat ini', 'Daftar sistem dan data', 'Catatan hambatan awal'],
+                            'title' => 'Diskusi & Pemetaan Kebutuhan',
+                            'duration' => '1–2 sesi',
+                            'intro' => 'Kita mulai dari percakapan langsung. Saya ingin memahami masalah, tujuan bisnis, pengguna, dan batasan yang Anda hadapi sebelum membicarakan solusi.',
+                            'activities' => ['Konsultasi langsung dengan developer', 'Pemetaan proses dan kebutuhan', 'Identifikasi risiko dan ketergantungan'],
+                            'outputs' => ['Ringkasan kebutuhan', 'Ruang lingkup awal', 'Catatan risiko'],
                         ],
                         [
                             'num' => '02',
-                            'title' => 'Business Analysis',
-                            'duration' => 'Menyesuaikan lingkup',
-                            'intro' => 'Temuan diterjemahkan menjadi prioritas bisnis. Kami memisahkan gejala dari akar masalah dan menilai dampaknya terhadap operasional.',
-                            'activities' => ['Identifikasi bottleneck', 'Penilaian dampak bisnis', 'Prioritas dan ruang lingkup'],
-                            'outputs' => ['Peta masalah', 'Prioritas perbaikan', 'Definisi keberhasilan'],
+                            'title' => 'Proposal Teknis & Estimasi Transparan',
+                            'duration' => '3–5 hari kerja',
+                            'intro' => 'Saya menyusun proposal tertulis yang bisa Anda pegang: fitur apa yang dibangun, bagaimana pendekatannya, berapa lama, dan berapa biayanya.',
+                            'activities' => ['Rincian fitur dan keluaran', 'Penyusunan timeline', 'Estimasi biaya menyeluruh'],
+                            'outputs' => ['Proposal teknis', 'Timeline', 'Biaya pasti tanpa biaya tersembunyi'],
                         ],
                         [
                             'num' => '03',
-                            'title' => 'Solution Architecture',
-                            'duration' => 'Menyesuaikan lingkup',
-                            'intro' => 'Kami merancang solusi dan strategi integrasi yang sesuai dengan sistem, data, dan batasan yang ada.',
-                            'activities' => ['Perancangan arsitektur sistem', 'Strategi integrasi', 'Rencana implementasi dan risiko'],
-                            'outputs' => ['Rancangan solusi', 'Rencana kerja', 'Daftar risiko'],
+                            'title' => 'Pengembangan Bertahap',
+                            'duration' => 'Per sprint / milestone',
+                            'intro' => 'Pekerjaan berjalan dalam sprint atau milestone yang bisa Anda lihat dan uji. Progres tidak menunggu akhir proyek untuk diketahui.',
+                            'activities' => ['Pengembangan per milestone', 'Update progres rutin', 'Demo dan pengujian bersama'],
+                            'outputs' => ['Fitur yang bisa dicoba', 'Laporan progres', 'Catatan keputusan teknis'],
                         ],
                         [
                             'num' => '04',
-                            'title' => 'Engineering & Integration',
-                            'duration' => 'Menyesuaikan lingkup',
-                            'intro' => 'Pengembangan berjalan dalam iterasi yang bisa dilihat dan diuji. Integrasi dengan sistem lama dilakukan bertahap agar operasi tetap berjalan.',
-                            'activities' => ['Pengembangan dan pengujian', 'Integrasi ERP, API, dan database', 'Demo berkala'],
-                            'outputs' => ['Solusi berjalan', 'Dokumentasi teknis', 'Release teruji'],
-                        ],
-                        [
-                            'num' => '05',
-                            'title' => 'Deployment & Continuous Improvement',
-                            'duration' => 'Berkelanjutan',
-                            'intro' => 'Implementasi bukan garis akhir. Kami memantau, mendampingi tim, dan memperbaiki hal yang hanya terlihat setelah sistem dipakai.',
-                            'activities' => ['Implementasi bertahap', 'Monitoring dan pendampingan', 'Iterasi berdasarkan penggunaan'],
-                            'outputs' => ['Sistem produksi', 'Rencana perawatan', 'Laporan implementasi'],
+                            'title' => 'Deployment, Dokumentasi & Handover',
+                            'duration' => 'Sesuai kesiapan',
+                            'intro' => 'Setelah sistem siap, saya membantu deployment, menyiapkan dokumentasi, dan menyerahkan kepemilikan penuh kepada Anda.',
+                            'activities' => ['Deployment ke produksi', 'Dokumentasi teknis dan panduan', 'Sesi knowledge transfer'],
+                            'outputs' => ['Sistem live', 'Source code dan akses server', 'Dokumentasi handover'],
                         ],
                     ] as $phase)
                         <article class="process-phase" data-reveal>
@@ -154,16 +144,16 @@
             <div class="collaboration-grid">
                 <div class="collaboration-grid__head">
                     <h2 data-reveal>Ritme yang membuat<br>semua orang <em>tenang.</em></h2>
-                    <p data-reveal>Tidak perlu menunggu rapat besar untuk tahu progres. Kami membangun ritme kecil yang konsisten.</p>
+                    <p data-reveal>Tidak perlu menunggu rapat besar untuk tahu progres. Saya membangun ritme kecil yang konsisten.</p>
                 </div>
                 <div class="collaboration-grid__items">
                     <div class="collab-item" data-reveal>
-                        <span class="collab-item__num">Senin</span>
-                        <h3>Rencana singkat</h3>
+                        <span class="collab-item__num">Mingguan</span>
+                        <h3>Update singkat</h3>
                         <p>Fokus minggu ini, keputusan yang dibutuhkan, dan hal yang mungkin menghambat.</p>
                     </div>
                     <div class="collab-item" data-reveal>
-                        <span class="collab-item__num">Kamis</span>
+                        <span class="collab-item__num">Per milestone</span>
                         <h3>Demo yang bisa dicoba</h3>
                         <p>Bukan laporan status. Anda melihat dan mencoba hasil kerja langsung.</p>
                     </div>
@@ -173,9 +163,9 @@
                         <p>Akses ke board, prototipe, dan catatan keputusan agar tidak ada informasi yang tersembunyi.</p>
                     </div>
                     <div class="collab-item" data-reveal>
-                        <span class="collab-item__num">Setiap fase</span>
+                        <span class="collab-item__num">Setiap milestone</span>
                         <h3>Refleksi singkat</h3>
-                        <p>Apa yang berjalan, apa yang perlu diperbaiki, dan apa yang kita bawa ke fase berikutnya.</p>
+                        <p>Apa yang berjalan, apa yang perlu diperbaiki, dan apa yang dibawa ke tahap berikutnya.</p>
                     </div>
                 </div>
             </div>
@@ -192,11 +182,11 @@
                 </div>
                 <div class="faq-grid__items" data-reveal>
                     <x-faq :items="[
-                        ['q' => 'Apakah proses selalu lima fase?', 'a' => 'Kerangka fase selalu ada, tetapi bobot dan durasinya menyesuaikan proyek. Untuk assessment, Operational Discovery dan Business Analysis bisa menjadi inti. Untuk implementasi penuh, Engineering & Integration berjalan lebih panjang.'],
-                        ['q' => 'Siapa yang perlu terlibat dari tim kami?', 'a' => 'Idealnya satu pemilik keputusan yang bisa memberi arahan, satu orang yang memahami proses operasional, dan satu orang teknis jika ada sistem yang perlu diintegrasikan. Kami menyesuaikan dengan struktur Anda.'],
-                        ['q' => 'Bagaimana jika prioritas berubah di tengah proyek?', 'a' => 'Perubahan wajar. Kami menanganinya melalui percakapan prioritas dan penyesuaian ruang lingkup yang tercatat. Yang kami hindari adalah perubahan diam-diam yang membuat kualitas dan jadwal berkorban.'],
-                        ['q' => 'Apakah LiniDepan bisa bekerja dengan vendor lain?', 'a' => 'Bisa. Kami sering bekerja bersama tim internal, vendor ERP, atau penyedia integrasi. Peran dan batas kerja disepakati sejak awal agar tidak ada duplikasi.'],
-                        ['q' => 'Bagaimana serah terima dilakukan?', 'a' => 'Serah terima mencakup akses repositori, dokumentasi, dan sesi pengetahuan. Ketentuannya disepakati dalam perjanjian kerja sama agar tim Anda dapat melanjutkan perawatan.'],
+                        ['q' => 'Apakah prosesnya selalu empat langkah?', 'a' => 'Kerangka langkah selalu ada, tetapi bobot dan durasinya menyesuaikan proyek. Untuk audit, diskusi dan proposal bisa menjadi inti. Untuk pengembangan penuh, tahap sprint berjalan lebih panjang.'],
+                        ['q' => 'Siapa yang perlu terlibat dari tim Anda?', 'a' => 'Idealnya satu pemilik keputusan yang bisa memberi arahan, satu orang yang memahami proses bisnis, dan satu orang teknis jika ada sistem yang perlu diintegrasikan. Saya menyesuaikan dengan struktur Anda.'],
+                        ['q' => 'Bagaimana jika prioritas berubah di tengah proyek?', 'a' => 'Perubahan wajar. Kita menanganinya melalui percakapan prioritas dan penyesuaian ruang lingkup yang tercatat. Yang saya hindari adalah perubahan diam-diam yang membuat kualitas dan jadwal berkorban.'],
+                        ['q' => 'Apakah bisa bekerja dengan vendor atau tim lain?', 'a' => 'Bisa. Saya sering bekerja bersama tim internal, vendor ERP, atau penyedia integrasi. Peran dan batas kerja disepakati sejak awal agar tidak ada duplikasi.'],
+                        ['q' => 'Bagaimana serah terima dilakukan?', 'a' => 'Serah terima mencakup source code, dokumentasi, akses server, dan sesi pengetahuan. Ketentuannya juga dicantumkan dalam perjanjian kerja sama agar tim Anda dapat melanjutkan perawatan.'],
                     ]" />
                 </div>
             </div>
@@ -205,8 +195,8 @@
 
     <x-cta
         eyebrow="Siap mulai?"
-        title="Mulai dari satu proses yang paling menghambat."
-        text="Ceritakan kondisi operasional saat ini, termasuk hal yang belum jelas. Justru di situlah kami bisa paling membantu."
-        label="Diskusikan Kebutuhan Anda"
+        title="Mulai dari satu masalah yang paling menghambat."
+        text="Ceritakan kondisi saat ini, termasuk hal yang belum jelas. Justru di situlah saya bisa paling membantu."
+        label="Diskusikan Proyek Anda"
     />
 @endsection

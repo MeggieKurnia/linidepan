@@ -1,49 +1,49 @@
 @extends('layouts.app')
 
-@section('title', 'Operational Automation — Otomasi Proses & AI Workflow | LiniDepan')
-@section('description', 'Otomasi pekerjaan berulang, approval, dan pelaporan dengan workflow dan AI agent yang dirancang untuk operasional bisnis.')
+@section('title', 'Mobile App Development Android & iOS dengan Flutter | Linidepan')
+@section('description', 'Pengembangan aplikasi mobile lintas platform Android dan iOS menggunakan Flutter, lengkap dengan integrasi REST API, alur offline, dan sinkronisasi realtime.')
 @section('body_class', 'page-service-detail')
 
 @section('content')
     @include('services._detail', [
         'number' => '02',
-        'eyebrow' => 'Operational Automation',
+        'eyebrow' => 'Mobile App Development',
         'accent' => '#6F8F7A',
-        'titleLead' => 'Pekerjaan berulang yang',
-        'titleAccent' => 'berhenti menyita waktu.',
-        'lede' => 'Untuk proses yang masih dikerjakan manual: input data, validasi, persetujuan, dan pelaporan. Kami merancang otomasi yang mengurangi pekerjaan berulang, dengan jalur eskalasi untuk kasus yang tidak standar.',
-        'image' => 'images/work/luma.svg',
-        'imageAlt' => 'Ilustrasi otomasi proses dan workflow operasional',
-        'tags' => ['Workflow automation', 'AI agent', 'Approval automation', 'Reporting automation'],
-        'statement' => 'Otomasi yang baik bukan sekadar memindahkan pekerjaan manual ke mesin. Ia mengurangi kesalahan dan memberi ruang untuk pekerjaan yang butuh penilaian.',
-        'statementText' => 'Kami memetakan proses yang paling sering menghabiskan waktu, lalu menentukan bagian mana yang layak diotomatiskan. Untuk kasus yang tidak standar, kami menyiapkan jalur eskalasi agar keputusan manusia tetap ada di tempat yang tepat.',
+        'titleLead' => 'Aplikasi Android & iOS dari',
+        'titleAccent' => 'satu basis kode.',
+        'lede' => 'Aplikasi mobile yang cepat dan stabil menggunakan Flutter, untuk kebutuhan lapangan, operasional, maupun layanan pelanggan—lengkap dengan integrasi REST API dan alur offline atau realtime.',
+        'image' => 'images/work/arka.svg',
+        'imageAlt' => 'Ilustrasi aplikasi mobile Android dan iOS dengan Flutter',
+        'tags' => ['Flutter', 'Android & iOS', 'REST API', 'Offline & realtime'],
+        'statement' => 'Aplikasi mobile yang baik terasa ringan digunakan, tetapi tetap andal ketika jaringan tidak bersahabat.',
+        'statementText' => 'Saya merancang alur mobile berdasarkan cara pengguna bergerak di lapangan: kapan mereka butuh data, bagaimana ketika koneksi putus, dan bagaimana perubahan disinkronkan tanpa konflik. Satu basis kode Flutter menjaga konsistensi Android dan iOS.',
         'for' => [
-            'Proses input data dan validasi yang masih manual.',
-            'Approval berlapis yang berjalan lewat chat dan tanda tangan fisik.',
-            'Pelaporan rutin yang menyita waktu tim setiap periode.',
-            'Pekerjaan berulang yang menimbulkan kesalahan dan lembur.',
+            'Tim lapangan yang masih mencatat data di kertas atau aplikasi chat.',
+            'Aplikasi operasional yang butuh akses cepat dari ponsel.',
+            'Layanan pelanggan yang perlu terhubung ke sistem pusat.',
+            'Produk digital yang ingin hadir di Android dan iOS sekaligus.',
         ],
         'features' => [
-            ['title' => 'Pemetaan proses', 'text' => 'Kami memetakan langkah, keputusan, dan pengecualian sebelum satu otomasi pun dirancang.'],
-            ['title' => 'Workflow terukur', 'text' => 'Setiap langkah memiliki status, penanggung jawab, dan jejak agar mudah dipantau.'],
-            ['title' => 'AI dengan batas', 'text' => 'AI digunakan ketika memang relevan, dengan kontrol kualitas dan jalur review manusia.'],
-            ['title' => 'Approval otomatis', 'text' => 'Persetujuan berjalan sesuai aturan, dengan visibilitas siapa yang menahan proses.'],
-            ['title' => 'Pelaporan otomatis', 'text' => 'Rekap dibuat tanpa menunggu akhir periode dan dapat diakses tim yang berkepentingan.'],
-            ['title' => 'Eskalasi', 'text' => 'Kasus tidak standar diteruskan ke orang yang tepat, bukan dipaksa mengikuti alur mesin.'],
+            ['title' => 'Satu basis kode', 'text' => 'Flutter memungkinkan Android dan iOS dibangun dari basis kode yang sama tanpa kehilangan rasa native.'],
+            ['title' => 'Integrasi REST API', 'text' => 'Aplikasi terhubung ke layanan yang sudah ada dengan penanganan error dan status yang jelas.'],
+            ['title' => 'Mode offline', 'text' => 'Data penting tetap bisa dicatat saat sinyal buruk, lalu disinkronkan ketika koneksi kembali.'],
+            ['title' => 'Sinkronisasi realtime', 'text' => 'Perubahan data tersampaikan ke perangkat yang relevan tanpa harus memuat ulang manual.'],
+            ['title' => 'Notifikasi', 'text' => 'Pemberitahuan dibuat relevan agar tim tidak melewatkan hal penting.'],
+            ['title' => 'Siap rilis', 'text' => 'Build, konfigurasi, dan proses rilis ke Play Store maupun App Store disiapkan dengan rapi.'],
         ],
         'approach' => [
-            ['title' => 'Mulai dari bottleneck', 'text' => 'Kami memilih satu proses yang paling menghambat untuk diuji, sebelum memperluas otomasi.'],
-            ['title' => 'Uji dengan kasus nyata', 'text' => 'Alur diuji dengan data harian dan pengecualian yang sering terjadi di lapangan.'],
-            ['title' => 'Pantau setelah rilis', 'text' => 'Setelah dipakai, kami memantau kualitas hasil dan menyesuaikan aturan bila diperlukan.'],
+            ['title' => 'Pahami konteks penggunaan', 'text' => 'Saya memetakan kapan dan di mana aplikasi dipakai, termasuk kondisi jaringan dan kebiasaan pengguna.'],
+            ['title' => 'Uji di perangkat nyata', 'text' => 'Alur diuji di perangkat dengan ukuran layar dan performa yang beragam, bukan hanya di emulator.'],
+            ['title' => 'Rilis bertahap', 'text' => 'Versi awal diluncurkan ke kelompok kecil, dievaluasi, lalu diperluas dengan aman.'],
         ],
         'projectSlugs' => ['fmcg-field-sales', 'logistics-shipment-visibility'],
         'faqs' => [
-            ['q' => 'Apakah semua proses harus diotomatiskan sekaligus?', 'a' => 'Tidak. Kami menyarankan memulai dari proses yang paling berdampak dan paling jelas batasnya, lalu mengevaluasi hasilnya sebelum memperluas.'],
-            ['q' => 'Apakah AI selalu dipakai?', 'a' => 'Tidak. AI hanya dipakai jika masalahnya memang cocok. Banyak proses lebih tepat diselesaikan dengan aturan dan workflow biasa.'],
-            ['q' => 'Bagaimana jika ada kasus yang tidak standar?', 'a' => 'Kami merancang jalur eskalasi agar kasus tersebut diteruskan ke manusia yang berwenang, lengkap dengan konteks yang dibutuhkan.'],
-            ['q' => 'Apakah otomasi bisa terhubung ke sistem yang ada?', 'a' => 'Bisa. Otomasi dirancang untuk bekerja dengan ERP, database, dan aplikasi yang sudah dipakai.'],
+            ['q' => 'Apakah Flutter cukup untuk kebutuhan aplikasi bisnis?', 'a' => 'Untuk sebagian besar kebutuhan operasional dan layanan, Flutter sangat memadai dan mempercepat pengembangan lintas platform. Jika ada kebutuhan native yang sangat spesifik, saya akan menyampaikannya di awal.'],
+            ['q' => 'Bagaimana aplikasi bekerja tanpa internet?', 'a' => 'Data yang dibutuhkan dapat disimpan lokal dan disinkronkan ketika koneksi tersedia. Aturan konflik disepakati agar data tidak saling menimpa.'],
+            ['q' => 'Apakah termasuk proses rilis ke Play Store dan App Store?', 'a' => 'Ya. Saya membantu menyiapkan build, konfigurasi, dan kebutuhan rilis. Akun developer tetap milik Anda.'],
+            ['q' => 'Apakah aplikasi bisa terhubung ke sistem yang sudah ada?', 'a' => 'Bisa. Aplikasi dirancang untuk memakai REST API atau layanan yang sudah berjalan, dengan penanganan error yang jelas.'],
         ],
-        'ctaTitle' => 'Kurangi pekerjaan berulang di tim Anda.',
-        'ctaText' => 'Ceritakan proses yang paling banyak menyita waktu dan kesalahannya paling sering terjadi.',
+        'ctaTitle' => 'Aplikasi mobile yang siap dipakai di lapangan.',
+        'ctaText' => 'Ceritakan alur kerja yang ingin dipindahkan ke ponsel dan kondisi jaringan di lapangan.',
     ])
 @endsection
