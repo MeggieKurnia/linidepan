@@ -7,7 +7,7 @@
 </head>
 <body style="margin:0; padding:0; background-color:#f4f2ed; -webkit-text-size-adjust:100%;">
     <span style="display:none; max-height:0; overflow:hidden; opacity:0;">
-        Kami telah menerima pesan Anda dan akan membalas dalam 1–2 hari kerja.
+        Kami telah menerima pesan Anda dan akan membalas dalam 1 sampai 2 hari kerja.
     </span>
 
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f2ed; padding:32px 16px;">
