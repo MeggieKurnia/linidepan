@@ -6,8 +6,17 @@ deployment:
     - export PHP_BIN=/usr/local/bin/php
     - export COMPOSER_HOME=/home/linidepa/.composer
     - cd $REPOPATH && $PHP_BIN -d memory_limit=-1 composer.phar install --no-dev --optimize-autoloader --no-interaction
-    - /bin/cp -R public/build $DEPLOYPATH
-    - /bin/cp -R public/images $DEPLOYPATH 2>/dev/null || :
+    
+    - /bin/echo "STEP 2 - COMPOSER FINISHED"
+    - /bin/cp -R $REPOPATH/public/. $DEPLOYPATH/
+
+    - /bin/echo "STEP 3 - COPY FINISHED"
     - $PHP_BIN $REPOPATH/artisan config:cache
+
+    - /bin/echo "STEP 4 - CONFIG FINISHED"
     - $PHP_BIN $REPOPATH/artisan route:cache
+
+    - /bin/echo "STEP 5 - ROUTE FINISHED"
     - $PHP_BIN $REPOPATH/artisan view:cache
+
+    - /bin/echo "STEP 6 - DEPLOY FINISHED"
