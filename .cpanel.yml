@@ -5,13 +5,19 @@ deployment:
     - export REPOPATH=/home/linidepa/repo
     - export PHP_BIN=/usr/local/bin/php
     - export COMPOSER_HOME=/home/linidepa/.composer
-
+    # Install dependencies
     - cd $REPOPATH && $PHP_BIN -d memory_limit=-1 composer.phar install --no-dev --optimize-autoloader --no-interaction --no-scripts
+    # Fix permissions
+    - /usr/bin/find $REPOPATH/storage $REPOPATH/bootstrap/cache -type d -exec chmod 775 {} \;
+    - /usr/bin/find $REPOPATH/storage $REPOPATH/bootstrap/cache -type f -exec chmod 664 {} \;
 
+    # Laravel package discovery
     - $PHP_BIN $REPOPATH/artisan package:discover --ansi
 
-    - /bin/cp -R $REPOPATH/public/. $DEPLOYPATH/
+    # Copy public files except index.php
+    - /usr/bin/find $REPOPATH/public -mindepth 1 -maxdepth 1 ! -name index.php -exec /bin/cp -a {} $DEPLOYPATH/ \;
 
+    # Laravel cache
     - $PHP_BIN $REPOPATH/artisan config:cache
     - $PHP_BIN $REPOPATH/artisan route:cache
     - $PHP_BIN $REPOPATH/artisan view:cache
