@@ -1,0 +1,69 @@
+{
+  "_dm-mono-400-normal--0xN8mdc.woff": {
+    "file": "assets/dm-mono-400-normal--0xN8mdc.woff",
+    "src": "_dm-mono-400-normal--0xN8mdc.woff"
+  },
+  "_dm-mono-400-normal-4GdczIuU.woff2": {
+    "file": "assets/dm-mono-400-normal-4GdczIuU.woff2",
+    "src": "_dm-mono-400-normal-4GdczIuU.woff2"
+  },
+  "_fonts-B2YTo5Lo.css": {
+    "file": "assets/fonts-B2YTo5Lo.css",
+    "src": "_fonts-B2YTo5Lo.css"
+  },
+  "_instrument-sans-400-normal-D1W7dsQl.woff": {
+    "file": "assets/instrument-sans-400-normal-D1W7dsQl.woff",
+    "src": "_instrument-sans-400-normal-D1W7dsQl.woff"
+  },
+  "_instrument-sans-400-normal-DRC__1Mx.woff2": {
+    "file": "assets/instrument-sans-400-normal-DRC__1Mx.woff2",
+    "src": "_instrument-sans-400-normal-DRC__1Mx.woff2"
+  },
+  "_instrument-sans-500-normal-Dk9ku72i.woff2": {
+    "file": "assets/instrument-sans-500-normal-Dk9ku72i.woff2",
+    "src": "_instrument-sans-500-normal-Dk9ku72i.woff2"
+  },
+  "_instrument-sans-500-normal-Z6ESRlEs.woff": {
+    "file": "assets/instrument-sans-500-normal-Z6ESRlEs.woff",
+    "src": "_instrument-sans-500-normal-Z6ESRlEs.woff"
+  },
+  "_instrument-sans-600-normal-B7fBEWYG.woff2": {
+    "file": "assets/instrument-sans-600-normal-B7fBEWYG.woff2",
+    "src": "_instrument-sans-600-normal-B7fBEWYG.woff2"
+  },
+  "_instrument-sans-600-normal-B9e8oLYv.woff": {
+    "file": "assets/instrument-sans-600-normal-B9e8oLYv.woff",
+    "src": "_instrument-sans-600-normal-B9e8oLYv.woff"
+  },
+  "_instrument-serif-400-italic-DKMiL14s.woff2": {
+    "file": "assets/instrument-serif-400-italic-DKMiL14s.woff2",
+    "src": "_instrument-serif-400-italic-DKMiL14s.woff2"
+  },
+  "_instrument-serif-400-italic-u__WvvIK.woff": {
+    "file": "assets/instrument-serif-400-italic-u__WvvIK.woff",
+    "src": "_instrument-serif-400-italic-u__WvvIK.woff"
+  },
+  "_instrument-serif-400-normal-BVbkICAY.woff": {
+    "file": "assets/instrument-serif-400-normal-BVbkICAY.woff",
+    "src": "_instrument-serif-400-normal-BVbkICAY.woff"
+  },
+  "_instrument-serif-400-normal-DnYpCC2O.woff2": {
+    "file": "assets/instrument-serif-400-normal-DnYpCC2O.woff2",
+    "src": "_instrument-serif-400-normal-DnYpCC2O.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-EUUodX3x.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-CGVurprm.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
