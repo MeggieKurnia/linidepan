@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Journal — Catatan operasional, proses, dan engineering | Linidepan')
+@section('title', 'Journal — Catatan Operasional & Engineering | Linidepan')
 @section('description', 'Catatan dari Meggi Kurnia Putra tentang proses operasional, integrasi sistem, engineering, dan pelajaran dari pekerjaan lapangan.')
 @section('body_class', 'page-journal')
 
@@ -12,7 +12,7 @@
                 <span class="page-hero__meta" data-reveal>Ditulis dari pengalaman lapangan</span>
             </div>
             <div class="page-hero__title-wrap">
-                <h1 class="page-hero__title" data-reveal>Catatan dari<br>lapangan <em>operasional.</em></h1>
+                <h1 class="page-hero__title" data-reveal>Catatan dari<br> lapangan <em>operasional.</em></h1>
                 <p class="page-hero__lede" data-reveal>Tentang proses yang jujur, keputusan engineering, dan detail kecil yang membuat sistem lebih bisa dipakai. Saya menulis untuk berpikir lebih jelas—dan semoga berguna untuk Anda juga.</p>
             </div>
             <div class="journal-topics" data-reveal>

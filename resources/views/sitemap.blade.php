@@ -3,7 +3,6 @@
 @foreach($urls as $url)
     <url>
         <loc>{{ $url }}</loc>
-        <lastmod>{{ $lastmod }}</lastmod>
     </url>
 @endforeach
 </urlset>

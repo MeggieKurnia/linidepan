@@ -3,7 +3,7 @@
 <article {{ $attributes->class(['work-card', $variant]) }} data-reveal data-tilt>
     <a class="work-card__link" href="{{ route('work.'.$project['slug']) }}" data-cursor="Lihat">
         <div class="work-card__media">
-            <img src="{{ asset($project['image']) }}" alt="Visual karya {{ $project['name'] }} — {{ $project['descriptor'] }}" loading="lazy" decoding="async" data-parallax-image>
+            <img src="{{ asset($project['image']) }}" alt="Visual karya {{ $project['name'] }} — {{ $project['descriptor'] }}" width="1200" height="900" loading="lazy" decoding="async" data-parallax-image>
             <span class="work-card__category">{{ $project['category'] }}</span>
             @if($index)
                 <span class="work-card__index">{{ $index }}</span>

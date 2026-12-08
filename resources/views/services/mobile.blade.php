@@ -1,13 +1,14 @@
 @extends('layouts.app')
 
-@section('title', 'Mobile App Development Android & iOS dengan Flutter | Linidepan')
-@section('description', 'Pengembangan aplikasi mobile lintas platform Android dan iOS menggunakan Flutter, lengkap dengan integrasi REST API, alur offline, dan sinkronisasi realtime.')
+@section('title', 'Jasa Pembuatan Aplikasi Mobile Android & iOS | Linidepan')
+@section('description', 'Jasa pembuatan aplikasi mobile Android & iOS dengan Flutter untuk operasional lapangan dan layanan pelanggan, plus integrasi API dan mode offline.')
 @section('body_class', 'page-service-detail')
 
 @section('content')
     @include('services._detail', [
         'number' => '02',
         'eyebrow' => 'Mobile App Development',
+        'serviceName' => 'Jasa Pembuatan Aplikasi Mobile Android & iOS',
         'accent' => '#6F8F7A',
         'titleLead' => 'Aplikasi Android & iOS dari',
         'titleAccent' => 'satu basis kode.',

@@ -4,6 +4,14 @@
     'submitLabel' => 'Kirim pesan',
 ])
 
+@push('head')
+    @if (config('services.captcha.site'))
+        <link rel="preconnect" href="https://www.google.com">
+        <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+        <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    @endif
+@endpush
+
 <form class="contact-form" action="{{ route('contact.send') }}" method="POST" @if ($ajax) data-contact-form @endif>
     @csrf
     <input type="hidden" name="source" value="{{ $source }}">

@@ -1,13 +1,14 @@
 @extends('layouts.app')
 
-@section('title', 'AI Workflow & Automation Integration | Linidepan')
-@section('description', 'Integrasi LLM API, otomatisasi pengolahan data, dan asisten cerdas ke dalam alur kerja bisnis dengan kontrol kualitas dan review manusia.')
+@section('title', 'Business Process Automation & AI Workflow | Linidepan')
+@section('description', 'Integrasi AI workflow dan business process automation: LLM API, otomatisasi data, asisten internal, kontrol kualitas, dan review manusia.')
 @section('body_class', 'page-service-detail')
 
 @section('content')
     @include('services._detail', [
         'number' => '04',
         'eyebrow' => 'AI Workflow & Automation',
+        'serviceName' => 'Business Process Automation & AI Workflow',
         'accent' => '#DDB65C',
         'titleLead' => 'AI yang masuk akal ke dalam',
         'titleAccent' => 'alur kerja.',

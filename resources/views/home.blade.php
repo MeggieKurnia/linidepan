@@ -1,8 +1,43 @@
 @extends('layouts.app')
 
-@section('title', 'Linidepan — Software Developer Independen | Meggi Kurnia Putra')
-@section('description', 'Linidepan adalah studio independen Meggi Kurnia Putra, Senior Fullstack & Mobile Engineer. Anda bekerja langsung dengan developer untuk membangun web app, aplikasi mobile, modernisasi sistem, dan integrasi AI.')
+@section('title', 'Jasa Pembuatan Software & Aplikasi Web | Linidepan')
+@section('description', 'Jasa pembuatan software, aplikasi web, dan mobile app untuk perusahaan. Sistem internal, modernisasi sistem, dan AI workflow—langsung oleh developer.')
 @section('body_class', 'page-home')
+
+@php
+    $homeFaqs = [
+        ['q' => 'Apakah saya bekerja sendiri?', 'a' => 'Pekerjaan inti saya kerjakan langsung. Untuk kebutuhan tertentu, saya berkolaborasi dengan tim kecil yang sudah saya percaya—tetapi Anda tetap berkomunikasi langsung dengan saya sebagai penanggung jawab.'],
+        ['q' => 'Teknologi apa yang biasa dipakai?', 'a' => 'Untuk web dan sistem internal saya memakai Laravel, Node.js, Angular, React, serta PostgreSQL atau MySQL. Untuk aplikasi mobile saya memakai Flutter. Pilihan akhir selalu disesuaikan dengan kebutuhan proyek.'],
+        ['q' => 'Apakah bisa memperbaiki sistem yang sudah berjalan?', 'a' => 'Bisa. Saya menangani audit performa database, migrasi sistem legacy, optimasi server, dan perbaikan fitur kritis pada aplikasi yang sudah dipakai.'],
+        ['q' => 'Apakah bisa mengintegrasikan AI ke alur kerja?', 'a' => 'Bisa, jika memang cocok. Saya membantu integrasi LLM API, otomatisasi pengolahan data, dan asisten cerdas dengan kontrol kualitas serta jalur review manusia.'],
+        ['q' => 'Bagaimana proses awal kerja sama?', 'a' => 'Dimulai dari diskusi untuk memahami kebutuhan. Setelah itu saya menyusun proposal teknis berisi rincian fitur, timeline, dan estimasi biaya yang transparan.'],
+        ['q' => 'Berapa lama sebuah proyek dikerjakan?', 'a' => 'Durasi bergantung pada kompleksitas dan ruang lingkup. Saya tidak memakai patokan waktu universal; estimasi disampaikan setelah pemetaan kebutuhan awal.'],
+        ['q' => 'Apakah tersedia maintenance?', 'a' => 'Ya. Saya menyediakan opsi retainer untuk perawatan, monitoring, perbaikan, dan pengembangan berkelanjutan sesuai kebutuhan sistem Anda.'],
+        ['q' => 'Apakah source code dan akses server menjadi milik klien?', 'a' => 'Ya. Pada serah terima, source code, dokumentasi, dan akses server sepenuhnya menjadi milik Anda. Ketentuannya juga dicantumkan dalam perjanjian kerja sama.'],
+        ['q' => 'Apakah bisa bekerja secara remote?', 'a' => 'Bisa. Saya bekerja dengan klien dari berbagai kota melalui komunikasi rutin, demo milestone, dan dokumentasi yang jelas.'],
+    ];
+
+    $faqSchema = [
+        '@' . 'context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => collect($homeFaqs)
+            ->map(fn (array $faq): array => [
+                '@type' => 'Question',
+                'name' => $faq['q'],
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => $faq['a'],
+                ],
+            ])
+            ->all(),
+    ];
+@endphp
+
+@push('head')
+    <script type="application/ld+json">
+        {!! json_encode($faqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+    </script>
+@endpush
 
 @section('content')
     <section class="hero" data-hero>
@@ -28,7 +63,7 @@
                 </h1>
 
                 <div class="hero__lower" data-hero-item>
-                    <p class="hero__lede">Linidepan adalah praktik independen Meggi Kurnia Putra—Senior Fullstack &amp; Mobile Engineer dengan pengalaman lebih dari 9 tahun. Tidak ada account manager atau perantara: Anda berdiskusi, merancang, dan menguji sistem langsung bersama orang yang menulis kodenya.</p>
+                    <p class="hero__lede">Linidepan adalah studio pengembangan software independen Meggi Kurnia Putra—Senior Fullstack &amp; Mobile Engineer dengan pengalaman lebih dari 9 tahun. Tidak ada account manager atau perantara: Anda berdiskusi, merancang, dan menguji sistem langsung bersama orang yang menulis kodenya.</p>
                     <div class="hero__actions">
                         <a class="btn btn--dark" href="#bedah-masalah" data-magnetic>
                             <span>Diskusikan Proyek Anda</span>
@@ -123,14 +158,14 @@
 
             <div class="capability-grid">
                 @foreach([
-                    ['num' => 'A', 'title' => 'Custom Web Application & Sistem Internal', 'text' => 'ERP ringan, dashboard operasional, portal bisnis, dan API yang mengikuti proses kerja nyata.', 'items' => ['Laravel & Node.js.', 'Angular & React.', 'PostgreSQL / MySQL.', 'API dan integrasi internal.']],
-                    ['num' => 'B', 'title' => 'Mobile App Development', 'text' => 'Aplikasi Android dan iOS lintas platform yang cepat dan stabil dari satu basis kode.', 'items' => ['Flutter untuk Android & iOS.', 'Integrasi REST API.', 'Offline & realtime workflow.', 'Notifikasi dan sinkronisasi data.']],
-                    ['num' => 'C', 'title' => 'System Modernization & Bug Fixing', 'text' => 'Membenahi sistem yang sudah berjalan, bukan hanya membangun dari nol.', 'items' => ['Audit performa database.', 'Migrasi sistem legacy.', 'Optimasi server.', 'Perbaikan fitur kritis.']],
-                    ['num' => 'D', 'title' => 'AI Workflow & Automation', 'text' => 'Integrasi AI yang masuk akal ke dalam alur kerja bisnis, dengan kontrol dan batas yang jelas.', 'items' => ['Integrasi LLM API.', 'Otomatisasi pengolahan data.', 'Asisten cerdas internal.', 'Review manusia tetap terjaga.']],
+                    ['num' => 'A', 'route' => 'services.web', 'title' => 'Custom Web Application & Sistem Internal', 'text' => 'ERP ringan, dashboard operasional, portal bisnis, dan API yang mengikuti proses kerja nyata.', 'items' => ['Laravel & Node.js.', 'Angular & React.', 'PostgreSQL / MySQL.', 'API dan integrasi internal.']],
+                    ['num' => 'B', 'route' => 'services.mobile', 'title' => 'Mobile App Development', 'text' => 'Aplikasi Android dan iOS lintas platform yang cepat dan stabil dari satu basis kode.', 'items' => ['Flutter untuk Android & iOS.', 'Integrasi REST API.', 'Offline & realtime workflow.', 'Notifikasi dan sinkronisasi data.']],
+                    ['num' => 'C', 'route' => 'services.system', 'title' => 'System Modernization & Bug Fixing', 'text' => 'Membenahi sistem yang sudah berjalan, bukan hanya membangun dari nol.', 'items' => ['Audit performa database.', 'Migrasi sistem legacy.', 'Optimasi server.', 'Perbaikan fitur kritis.']],
+                    ['num' => 'D', 'route' => 'services.ai', 'title' => 'AI Workflow & Automation', 'text' => 'Integrasi AI yang masuk akal ke dalam alur kerja bisnis, dengan kontrol dan batas yang jelas.', 'items' => ['Integrasi LLM API.', 'Otomatisasi pengolahan data.', 'Asisten cerdas internal.', 'Review manusia tetap terjaga.']],
                 ] as $solution)
                     <article class="capability" data-reveal>
                         <span class="capability__num">{{ $solution['num'] }}</span>
-                        <h3>{{ $solution['title'] }}</h3>
+                        <h3><a href="{{ route($solution['route']) }}">{{ $solution['title'] }}</a></h3>
                         <p>{{ $solution['text'] }}</p>
                         <ul>
                             @foreach($solution['items'] as $item)
@@ -333,17 +368,7 @@
                     <p data-reveal>Jawaban di bawah bersifat umum. Detail kerja sama selalu disepakati setelah saya memahami kebutuhan Anda.</p>
                 </div>
                 <div class="faq-grid__items" data-reveal>
-                    <x-faq :items="[
-                        ['q' => 'Apakah saya bekerja sendiri?', 'a' => 'Pekerjaan inti saya kerjakan langsung. Untuk kebutuhan tertentu, saya berkolaborasi dengan tim kecil yang sudah saya percaya—tetapi Anda tetap berkomunikasi langsung dengan saya sebagai penanggung jawab.'],
-                        ['q' => 'Teknologi apa yang biasa dipakai?', 'a' => 'Untuk web dan sistem internal saya memakai Laravel, Node.js, Angular, React, serta PostgreSQL atau MySQL. Untuk aplikasi mobile saya memakai Flutter. Pilihan akhir selalu disesuaikan dengan kebutuhan proyek.'],
-                        ['q' => 'Apakah bisa memperbaiki sistem yang sudah berjalan?', 'a' => 'Bisa. Saya menangani audit performa database, migrasi sistem legacy, optimasi server, dan perbaikan fitur kritis pada aplikasi yang sudah dipakai.'],
-                        ['q' => 'Apakah bisa mengintegrasikan AI ke alur kerja?', 'a' => 'Bisa, jika memang cocok. Saya membantu integrasi LLM API, otomatisasi pengolahan data, dan asisten cerdas dengan kontrol kualitas serta jalur review manusia.'],
-                        ['q' => 'Bagaimana proses awal kerja sama?', 'a' => 'Dimulai dari diskusi untuk memahami kebutuhan. Setelah itu saya menyusun proposal teknis berisi rincian fitur, timeline, dan estimasi biaya yang transparan.'],
-                        ['q' => 'Berapa lama sebuah proyek dikerjakan?', 'a' => 'Durasi bergantung pada kompleksitas dan ruang lingkup. Saya tidak memakai patokan waktu universal; estimasi disampaikan setelah pemetaan kebutuhan awal.'],
-                        ['q' => 'Apakah tersedia maintenance?', 'a' => 'Ya. Saya menyediakan opsi retainer untuk perawatan, monitoring, perbaikan, dan pengembangan berkelanjutan sesuai kebutuhan sistem Anda.'],
-                        ['q' => 'Apakah source code dan akses server menjadi milik klien?', 'a' => 'Ya. Pada serah terima, source code, dokumentasi, dan akses server sepenuhnya menjadi milik Anda. Ketentuannya juga dicantumkan dalam perjanjian kerja sama.'],
-                        ['q' => 'Apakah bisa bekerja secara remote?', 'a' => 'Bisa. Saya bekerja dengan klien dari berbagai kota melalui komunikasi rutin, demo milestone, dan dokumentasi yang jelas.'],
-                    ]" />
+                    <x-faq :items="$homeFaqs" />
                 </div>
             </div>
         </div>

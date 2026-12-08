@@ -4,10 +4,15 @@
     $projectKeys = array_keys($projects);
     $currentIndex = array_search($project['slug'], $projectKeys, true);
     $nextProject = $projects[$projectKeys[($currentIndex + 1) % count($projectKeys)]];
+    $serviceCatalog = collect(config('site.services'))->keyBy('route');
+    $relatedServices = collect($project['related_services'] ?? [])
+        ->map(fn (string $route): mixed => $serviceCatalog->get($route))
+        ->filter()
+        ->values();
 @endphp
 
 @section('title', $project['name'].' — Skenario Ilustratif | Linidepan')
-@section('description', $project['summary'])
+@section('description', str()->limit($project['summary'], 155, '…'))
 @section('body_class', 'page-case-study')
 
 @section('content')
@@ -48,7 +53,7 @@
         <div class="case-cover" data-reveal>
             <div class="container">
                 <div class="case-cover__frame" data-tilt>
-                    <img src="{{ asset($project['image']) }}" alt="Ilustrasi skenario {{ $project['name'] }} — {{ $project['descriptor'] }}" width="1200" height="900">
+                    <img src="{{ asset($project['image']) }}" alt="Ilustrasi skenario {{ $project['name'] }} — {{ $project['descriptor'] }}" width="1200" height="900" decoding="async" fetchpriority="high">
                     <div class="case-cover__badge">Skenario Ilustratif</div>
                 </div>
             </div>
@@ -135,7 +140,7 @@
                 </div>
                 <div class="case-gallery__media" data-reveal>
                     <div class="case-gallery__image case-gallery__image--main">
-                        <img src="{{ asset($project['image']) }}" alt="Ilustrasi solusi {{ $project['name'] }}" loading="lazy">
+                        <img src="{{ asset($project['image']) }}" alt="Ilustrasi solusi {{ $project['name'] }}" width="1200" height="900" loading="lazy" decoding="async">
                     </div>
                     <div class="case-gallery__caption">
                         <span>Skenario Ilustratif</span>
@@ -161,6 +166,23 @@
             </div>
         </div>
     </section>
+
+    @if($relatedServices->isNotEmpty())
+        <section class="section case-related">
+            <div class="container">
+                <x-section-label index="05" label="Layanan terkait" />
+                <div class="section-heading section-heading--split">
+                    <h2 data-reveal>Layanan yang mendukung skenario ini.</h2>
+                    <p data-reveal>Skenario ini menggambarkan pendekatan yang bisa diterapkan melalui layanan berikut.</p>
+                </div>
+                <div class="case-related__links" data-reveal>
+                    @foreach($relatedServices as $service)
+                        <a class="text-link" href="{{ route($service['route']) }}">{{ $service['name'] }} <span aria-hidden="true">→</span></a>
+                    @endforeach
+                </div>
+            </div>
+        </section>
+    @endif
 
     <section class="next-project" style="--case-accent: {{ $project['accent'] }}">
         <div class="container">

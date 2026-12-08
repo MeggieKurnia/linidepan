@@ -36,7 +36,7 @@
                         <a href="{{ $social['url'] }}" target="_blank" rel="noreferrer">{{ $social['label'] }}</a>
                     @endforeach
                     <a href="https://wa.me/{{ config('site.whatsapp') }}" target="_blank" rel="noreferrer">WhatsApp</a>
-                    <a href="mailto:{{ config('site.email') }}">Email</a>
+                    <a href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a>
                 </div>
             </div>
         </div>
@@ -67,7 +67,7 @@
             <p>© {{ date('Y') }} Linidepan. Dikerjakan langsung oleh Meggi Kurnia Putra.</p>
             <div>
                 <a href="{{ route('privacy') }}">Privasi</a>
-                <a href="mailto:{{ config('site.email') }}">hello@</a>
+                <a href="mailto:{{ config('site.email') }}">Email</a>
             </div>
             <a class="footer__top-link" href="#main">Kembali ke atas ↑</a>
         </div>

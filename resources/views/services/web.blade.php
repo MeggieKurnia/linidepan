@@ -1,13 +1,14 @@
 @extends('layouts.app')
 
-@section('title', 'Custom Web Application & Sistem Internal | Linidepan')
-@section('description', 'Pengembangan ERP ringan, dashboard operasional, portal bisnis, dan API dengan Laravel, Node.js, Angular, React, serta PostgreSQL atau MySQL.')
+@section('title', 'Jasa Pembuatan Aplikasi Web & Sistem Internal | Linidepan')
+@section('description', 'Jasa pembuatan aplikasi web & sistem informasi perusahaan: ERP ringan, dashboard operasional, portal bisnis, dan API dengan Laravel, Node.js, atau React.')
 @section('body_class', 'page-service-detail')
 
 @section('content')
     @include('services._detail', [
         'number' => '01',
         'eyebrow' => 'Custom Web Application',
+        'serviceName' => 'Jasa Pembuatan Aplikasi Web & Sistem Internal',
         'accent' => '#D98262',
         'titleLead' => 'Sistem internal yang mengikuti',
         'titleAccent' => 'cara kerja tim.',

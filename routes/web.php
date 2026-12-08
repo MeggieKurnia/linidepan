@@ -127,16 +127,14 @@ Route::get('/sitemap.xml', function () {
     return response()
         ->view('sitemap', [
             'urls' => array_values(array_unique($urls)),
-            'lastmod' => now()->toDateString(),
         ])
         ->header('Content-Type', 'application/xml; charset=UTF-8');
-})->name('sitemap');
+})->withoutMiddleware(['web'])->name('sitemap');
 
 Route::get('/robots.txt', function () {
     $content = "User-agent: *\n"
-        ."Allow: /\n"
-        ."Disallow: /bedah-masalah\n\n"
+        ."Allow: /\n\n"
         .'Sitemap: '.rtrim(config('site.website'), '/')."/sitemap.xml\n";
 
     return response($content, 200, ['Content-Type' => 'text/plain; charset=UTF-8']);
-})->name('robots');
+})->withoutMiddleware(['web'])->name('robots');

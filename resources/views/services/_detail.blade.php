@@ -1,3 +1,49 @@
+@php
+    $siteUrl = rtrim(config('site.website'), '/');
+    $serviceUrl = $siteUrl.'/'.ltrim(request()->path(), '/');
+    $serviceImage = $siteUrl.'/'.ltrim($image, '/');
+    $serviceSchema = [
+        '@' . 'context' => 'https://schema.org',
+        '@type' => 'Service',
+        'name' => $serviceName,
+        'serviceType' => $serviceName,
+        'description' => $lede,
+        'url' => $serviceUrl,
+        'image' => $serviceImage,
+        'provider' => ['@id' => $siteUrl.'#studio'],
+        'areaServed' => collect(config('site.area_served'))
+            ->map(fn (string $area): array => [
+                '@type' => $area === 'Indonesia' ? 'Country' : 'City',
+                'name' => $area,
+            ])
+            ->all(),
+        'mainEntityOfPage' => $serviceUrl,
+    ];
+    $serviceFaqSchema = [
+        '@' . 'context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => collect($faqs)
+            ->map(fn (array $faq): array => [
+                '@type' => 'Question',
+                'name' => $faq['q'],
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => $faq['a'],
+                ],
+            ])
+            ->all(),
+    ];
+@endphp
+
+@push('head')
+    <script type="application/ld+json">
+        {!! json_encode($serviceSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+    </script>
+    <script type="application/ld+json">
+        {!! json_encode($serviceFaqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+    </script>
+@endpush
+
 <section class="service-detail-hero" style="--service-accent: {{ $accent }}">
     <div class="container">
         <div class="page-hero__top">
@@ -22,7 +68,7 @@
 
             <div class="service-detail-hero__media" data-reveal data-tilt>
                 <div class="service-detail-hero__media-frame">
-                    <img src="{{ asset($image) }}" alt="{{ $imageAlt }}" width="1200" height="900">
+                    <img src="{{ asset($image) }}" alt="{{ $imageAlt }}" width="1200" height="900" decoding="async" fetchpriority="high">
                 </div>
                 <span class="service-detail-hero__badge">{{ $eyebrow }}</span>
                 <span class="service-detail-hero__note">Dirancang & dibangun<br>langsung oleh Meggi</span>

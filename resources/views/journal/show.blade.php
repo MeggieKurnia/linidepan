@@ -7,6 +7,43 @@
     $monthNumbers = ['Jan' => '01', 'Feb' => '02', 'Mar' => '03', 'Apr' => '04', 'Mei' => '05', 'Jun' => '06', 'Jul' => '07', 'Agu' => '08', 'Sep' => '09', 'Okt' => '10', 'Nov' => '11', 'Des' => '12'];
     [$day, $month, $year] = explode(' ', $article['date']);
     $articleDate = $year.'-'.($monthNumbers[$month] ?? '01').'-'.str_pad($day, 2, '0', STR_PAD_LEFT);
+    $siteUrl = rtrim(config('site.website'), '/');
+    $articleUrl = $siteUrl.'/journal/'.$article['slug'];
+    $articleImage = $siteUrl.'/images/og-linidepan.png';
+    $articleSchema = [
+        '@' . 'context' => 'https://schema.org',
+        '@type' => 'Article',
+        'headline' => $article['title'],
+        'description' => $article['excerpt'],
+        'datePublished' => $articleDate,
+        'dateModified' => $articleDate,
+        'inLanguage' => 'id-ID',
+        'mainEntityOfPage' => [
+            '@type' => 'WebPage',
+            '@id' => $articleUrl,
+        ],
+        'image' => [$articleImage],
+        'author' => [
+            '@type' => 'Person',
+            'name' => config('site.owner'),
+            'url' => $siteUrl.'/tentang',
+        ],
+        'publisher' => [
+            '@type' => 'Organization',
+            'name' => config('site.name'),
+            'url' => $siteUrl,
+            'logo' => [
+                '@type' => 'ImageObject',
+                'url' => $siteUrl.'/images/logo.svg',
+            ],
+        ],
+    ];
+
+    $serviceCatalog = collect(config('site.services'))->keyBy('route');
+    $relatedServices = collect($article['related_services'] ?? [])
+        ->map(fn (string $route): mixed => $serviceCatalog->get($route))
+        ->filter()
+        ->values();
 @endphp
 
 @section('title', $article['title'].' | Journal Linidepan')
@@ -16,28 +53,7 @@
 
 @push('head')
     <script type="application/ld+json">
-        {!! json_encode([
-            '@context' => 'https://schema.org',
-            '@type' => 'Article',
-            'headline' => $article['title'],
-            'description' => $article['excerpt'],
-            'datePublished' => $articleDate,
-            'dateModified' => $articleDate,
-            'inLanguage' => 'id-ID',
-            'mainEntityOfPage' => url()->current(),
-            'author' => [
-                '@type' => 'Person',
-                'name' => config('site.owner'),
-            ],
-            'publisher' => [
-                '@type' => 'Person',
-                'name' => config('site.owner'),
-                'logo' => [
-                    '@type' => 'ImageObject',
-                    'url' => asset('images/logo.svg'),
-                ],
-            ],
-        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+        {!! json_encode($articleSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
     </script>
 @endpush
 
@@ -113,6 +129,17 @@
                     </div>
                     <p>Catatan ini lahir dari pekerjaan saya sehari-hari. Jika ada bagian yang ingin didiskusikan, kirimkan pesan lewat email.</p>
                 </footer>
+
+                @if($relatedServices->isNotEmpty())
+                    <aside class="article-related" data-reveal>
+                        <span class="article-related__label">Layanan terkait</span>
+                        <div class="article-related__links">
+                            @foreach($relatedServices as $service)
+                                <a class="text-link" href="{{ route($service['route']) }}">{{ $service['name'] }} <span aria-hidden="true">→</span></a>
+                            @endforeach
+                        </div>
+                    </aside>
+                @endif
             </article>
         </div>
     </section>

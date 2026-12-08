@@ -20,10 +20,30 @@ return [
     'hours' => 'Senin–Jumat, 09.00–18.00 WIB',
     'founded' => '2015',
     'experience' => '9+ tahun',
-    'socials' => [
-        ['label' => 'LinkedIn', 'url' => 'https://linkedin.com'],
-        ['label' => 'GitHub', 'url' => 'https://github.com'],
-        ['label' => 'Instagram', 'url' => 'https://instagram.com'],
+    // Hanya tambahkan URL profil yang benar-benar aktif dan terverifikasi.
+    'socials' => [],
+    'area_served' => ['Jakarta', 'Tangerang', 'Tangerang Selatan', 'Indonesia'],
+    'services' => [
+        [
+            'route' => 'services.web',
+            'name' => 'Custom Web Application & Sistem Internal',
+            'description' => 'ERP ringan, dashboard operasional, portal bisnis, dan API yang mengikuti proses kerja nyata.',
+        ],
+        [
+            'route' => 'services.mobile',
+            'name' => 'Mobile App Development Android & iOS',
+            'description' => 'Aplikasi Android dan iOS lintas platform dengan Flutter, integrasi API, serta alur offline dan realtime.',
+        ],
+        [
+            'route' => 'services.system',
+            'name' => 'System Modernization & Bug Fixing',
+            'description' => 'Audit performa database, migrasi sistem legacy, optimasi server, dan perbaikan fitur kritis.',
+        ],
+        [
+            'route' => 'services.ai',
+            'name' => 'AI Workflow & Business Process Automation',
+            'description' => 'Integrasi LLM API, otomatisasi pengolahan data, dan asisten internal dengan kontrol kualitas.',
+        ],
     ],
     'projects' => [
         'distribution-stock-sync' => [
@@ -38,6 +58,7 @@ return [
             'accent' => '#D98262',
             'services' => ['Inventory management', 'ERP integration', 'Order management', 'Sales reporting'],
             'technology' => ['Custom web application', 'ERP API integration', 'Database synchronization'],
+            'related_services' => ['services.web', 'services.system'],
             'summary' => 'Distributor dengan beberapa gudang mencatat stok dan pesanan di tempat berbeda. Tim pusat tidak pernah yakin angka mana yang benar, sementara penjualan tetap menerima pesanan yang stoknya tidak tersedia.',
             'challenge' => 'Setiap gudang memiliki catatan sendiri, sementara pesanan dari sales dan marketplace masuk melalui kanal yang berbeda. Rekonsiliasi dilakukan manual setiap hari dan hasilnya sering terlambat.',
             'existing_process' => [
@@ -74,6 +95,7 @@ return [
             'accent' => '#6F8F7A',
             'services' => ['Shipment tracking', 'Delivery management', 'Fleet operations', 'Logistics reporting'],
             'technology' => ['Operational dashboard', 'Mobile data capture', 'API integration'],
+            'related_services' => ['services.web', 'services.mobile'],
             'summary' => 'Perusahaan logistik perlu menjawab pertanyaan pelanggan tentang posisi kiriman, tetapi status tersebar di grup chat, telepon, dan catatan driver. Tim operasi menghabiskan waktu untuk merekonsiliasi informasi.',
             'challenge' => 'Status pengiriman berubah di lapangan tanpa langsung tercatat di pusat. Pelanggan menghubungi tim operasi, lalu tim menghubungi driver untuk memastikan kondisi terkini.',
             'existing_process' => [
@@ -110,6 +132,7 @@ return [
             'accent' => '#9BBDB3',
             'services' => ['Production monitoring', 'Inventory integration', 'Production reporting', 'Operational workflow'],
             'technology' => ['Internal application', 'ERP integration', 'Automated reporting'],
+            'related_services' => ['services.web', 'services.system'],
             'summary' => 'Tim produksi mencatat hasil dan pemakaian bahan secara manual, sementara gudang memiliki catatan stok sendiri. Selisih bahan baru diketahui setelah laporan akhir periode.',
             'challenge' => 'Data produksi dan data bahan tidak bertemu di satu sistem. Perencanaan bergantung pada rekap manual yang sering terlambat dan sulit ditelusuri.',
             'existing_process' => [
@@ -146,6 +169,7 @@ return [
             'accent' => '#DDB65C',
             'services' => ['Distribution monitoring', 'Sales order synchronization', 'Stock visibility', 'Field sales automation'],
             'technology' => ['Mobile application', 'Order synchronization', 'Operational reporting'],
+            'related_services' => ['services.mobile', 'services.web'],
             'summary' => 'Tim sales lapangan mencatat pesanan di aplikasi chat atau kertas. Kantor pusat baru menerima data setelah kembali ke kantor, dan stok sering tidak sesuai saat pesanan diproses.',
             'challenge' => 'Pesanan lapangan tidak langsung masuk ke sistem pusat. Sales tidak memiliki visibilitas stok, sementara admin harus mengetik ulang pesanan.',
             'existing_process' => [
@@ -182,6 +206,7 @@ return [
             'accent' => '#AFCBBB',
             'services' => ['Project monitoring', 'Procurement workflow', 'Material tracking', 'Progress reporting'],
             'technology' => ['Project dashboard', 'Procurement workflow', 'Document and data integration'],
+            'related_services' => ['services.web', 'services.system'],
             'summary' => 'Proyek konstruksi mengandalkan laporan progres manual dan catatan material yang tersebar. Manajemen sulit melihat hambatan pengadaan sebelum berdampak pada jadwal.',
             'challenge' => 'Progres lapangan, pengadaan, dan pemakaian material berada di dokumen berbeda. Persetujuan pengadaan berjalan melalui chat dan tanda tangan fisik.',
             'existing_process' => [
@@ -217,6 +242,7 @@ return [
             'read' => '6 menit',
             'number' => '01',
             'tone' => 'sage',
+            'related_services' => ['services.web', 'services.mobile'],
             'intro' => 'Ada anggapan bahwa produk digital harus selalu ramai: animasi di mana-mana, notifikasi yang mengejar, dan warna yang berebut untuk dilihat. Padahal, perhatian bukanlah hal yang sama dengan kepercayaan. Produk yang tenang memilih untuk tidak mengambil lebih banyak ruang daripada yang diperlukan.',
             'sections' => [
                 ['heading' => 'Tenang bukan kosong', 'paragraphs' => ['Desain tenang bukan berarti membuang kepribadian sampai semuanya terasa netral. Ia adalah hasil dari keputusan yang disengaja: apa yang perlu hadir sekarang, apa yang bisa menunggu, dan apa yang sebaiknya tidak pernah muncul.', 'Ruang kosong memberi mata tempat untuk beristirahat. Ia juga memberi pengguna keberanian untuk mencoba. Ketika layar tidak penuh dengan ajakan, satu tindakan utama terasa lebih mungkin dilakukan.']],
@@ -235,6 +261,7 @@ return [
             'read' => '5 menit',
             'number' => '02',
             'tone' => 'clay',
+            'related_services' => ['services.web', 'services.system'],
             'intro' => 'Dalam proyek digital, keputusan sering hidup di kepala satu orang, berpindah lewat rapat, lalu menghilang saat orang itu sibuk. Menulis bukan pekerjaan birokrasi. Menulis adalah cara membuat pemikiran dapat dilihat, diperdebatkan, dan diperbaiki.',
             'sections' => [
                 ['heading' => 'Tulisan adalah prototipe termurah', 'paragraphs' => ['Satu halaman yang menjelaskan alur lebih cepat dibuat daripada satu set layar. Ia juga lebih cepat diubah. Dengan menuliskan alur sebelum merancang, saya menemukan celah logika saat perbaikannya masih murah.', 'Tulisan tidak harus sempurna. Ia hanya harus cukup jelas untuk memancing pertanyaan yang tepat. Dari pertanyaan itulah keputusan tumbuh.']],
@@ -253,6 +280,7 @@ return [
             'read' => '7 menit',
             'number' => '03',
             'tone' => 'ink',
+            'related_services' => ['services.system', 'services.ai'],
             'intro' => 'Teknologi jarang gagal karena kurang canggih. Ia lebih sering gagal karena dibangun untuk pertanyaan yang salah. Tim bisa menghabiskan berbulan-bulan membuat fitur yang rapi, sementara masalah utama tetap tidak tersentuh.',
             'sections' => [
                 ['heading' => 'Fitur bukan tujuan', 'paragraphs' => ['Fitur adalah cara. Tujuan adalah perubahan yang ingin diciptakan: keputusan lebih cepat, pekerjaan lebih ringan, pelanggan lebih mengerti. Ketika fitur menjadi tujuan, keberhasilan diukur dari daftar centang, bukan dari kehidupan pengguna.', 'Pertanyaan pertama saya selalu: siapa yang akan bekerja atau hidup lebih baik setelah sistem ini ada? Jawabannya harus spesifik, bukan “semua orang”.']],
@@ -271,6 +299,7 @@ return [
             'read' => '4 menit',
             'number' => '04',
             'tone' => 'blue',
+            'related_services' => ['services.web', 'services.mobile'],
             'intro' => 'Banyak produk kehilangan karakternya di perjalanan dari file desain ke browser. Jarak, ritme, dan detail kecil menghilang satu per satu sampai hasil akhirnya terasa seperti salinan yang lelah. Padahal, jarak dan detail itulah yang membuat desain terasa hidup.',
             'sections' => [
                 ['heading' => 'Desain bukan gambar', 'paragraphs' => ['File desain adalah representasi, bukan kebenaran akhir. Yang perlu dijaga bukan posisi piksel, tetapi niat di baliknya: mengapa ruang ini lega, mengapa tombol ini kecil, mengapa transisi ini lambat.', 'Saat desainer dan engineer berbicara tentang niat, mereka dapat menemukan solusi yang lebih baik daripada memindahkan angka secara buta.']],

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Layanan — Web, Mobile, Modernisasi & AI | Linidepan')
-@section('description', 'Layanan Linidepan: custom web application dan sistem internal, aplikasi mobile Flutter, modernisasi sistem dan bug fixing, serta integrasi AI workflow dan otomasi.')
+@section('title', 'Jasa Pembuatan Software, Web & Mobile App | Linidepan')
+@section('description', 'Pengembangan software untuk perusahaan: aplikasi web & sistem internal, mobile app, modernisasi sistem legacy, serta automation dan AI workflow.')
 @section('body_class', 'page-services')
 
 @section('content')

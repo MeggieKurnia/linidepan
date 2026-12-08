@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Studi Kasus & Skenario — Linidepan')
-@section('description', 'Skenario ilustratif bagaimana Linidepan membenahi proses operasional di distribusi, logistik, manufaktur, FMCG, dan properti. Nama klien dan angka aktual tidak dipublikasikan tanpa verifikasi.')
+@section('title', 'Skenario Ilustratif & Studi Kasus Software | Linidepan')
+@section('description', 'Skenario ilustratif penerapan software di distribusi, logistik, manufaktur, FMCG, dan properti: masalah, pendekatan solusi, dan teknologi.')
 @section('body_class', 'page-work')
 
 @section('content')

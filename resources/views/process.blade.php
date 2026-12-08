@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Cara saya bekerja — Dari diskusi ke produksi | Linidepan')
-@section('description', 'Alur kerja Linidepan: diskusi dan pemetaan kebutuhan, proposal teknis dengan estimasi transparan, pengembangan bertahap per sprint, lalu deployment, dokumentasi, dan handover penuh.')
+@section('description', 'Alur kerja Linidepan: pemetaan kebutuhan, proposal teknis dengan estimasi transparan, pengembangan bertahap per sprint, lalu deployment dan handover penuh.')
 @section('body_class', 'page-process')
 
 @section('content')
@@ -12,7 +12,7 @@
                 <span class="page-hero__meta" data-reveal>04 langkah / 01 cara kerja</span>
             </div>
             <div class="process-hero-grid">
-                <h1 class="page-hero__title" data-reveal>Dari diskusi<br><em>ke produksi.</em></h1>
+                <h1 class="page-hero__title" data-reveal>Dari diskusi<br> <em>ke produksi.</em></h1>
                 <div class="process-hero-grid__aside" data-reveal>
                     <p>Alur kerja yang baik tidak menjanjikan durasi yang seragam untuk semua proyek. Ia memastikan setiap langkah menghasilkan keluaran yang jelas, bisa dinilai, dan tidak meninggalkan asumsi yang tidak tercatat.</p>
                     <span class="process-hero-grid__note">Durasi menyesuaikan kompleksitas proyek.</span>

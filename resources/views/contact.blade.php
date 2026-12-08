@@ -1,8 +1,39 @@
 @extends('layouts.app')
 
 @section('title', 'Kontak — Diskusikan proyek Anda | Linidepan')
-@section('description', 'Ceritakan proyek atau masalah yang ingin diselesaikan. Hubungi Meggi Kurnia Putra di Linidepan untuk diskusi langsung mengenai web app, mobile app, modernisasi sistem, atau integrasi AI.')
+@section('description', 'Diskusikan proyek software Anda langsung dengan Meggi Kurnia Putra: web app, mobile app, modernisasi sistem, atau integrasi AI. Respons 1–2 hari kerja.')
 @section('body_class', 'page-contact')
+
+@php
+    $contactFaqs = [
+        ['q' => 'Apakah diskusi awal berbayar?', 'a' => 'Percakapan awal untuk memahami kebutuhan tidak dikenakan biaya. Jika Anda membutuhkan audit atau assessment yang lebih mendalam, saya akan menyampaikan lingkup dan bentuk kerjanya terlebih dahulu.'],
+        ['q' => 'Apakah harus sudah punya brief lengkap?', 'a' => 'Tidak. Banyak pekerjaan dimulai dari masalah yang belum terstruktur. Saya membantu menyusun pemahaman bersama pada tahap awal.'],
+        ['q' => 'Berapa lama waktu respons?', 'a' => 'Saya biasanya membalas dalam 1–2 hari kerja. Jika pesan Anda membutuhkan pengecekan tertentu, saya akan memberi tahu perkiraan waktu tindak lanjut.'],
+        ['q' => 'Bisakah bekerja lintas kota atau negara?', 'a' => 'Bisa. Saya bekerja dengan klien dari berbagai lokasi melalui komunikasi rutin, demo milestone, dan dokumentasi yang jelas.'],
+        ['q' => 'Apakah bisa bekerja dengan sistem yang sudah ada?', 'a' => 'Ya. Saya terbiasa bekerja dengan ERP, database, dan aplikasi lama. Pemetaan sistem menjadi bagian dari diskusi awal.'],
+    ];
+
+    $contactFaqSchema = [
+        '@' . 'context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => collect($contactFaqs)
+            ->map(fn (array $faq): array => [
+                '@type' => 'Question',
+                'name' => $faq['q'],
+                'acceptedAnswer' => [
+                    '@type' => 'Answer',
+                    'text' => $faq['a'],
+                ],
+            ])
+            ->all(),
+    ];
+@endphp
+
+@push('head')
+    <script type="application/ld+json">
+        {!! json_encode($contactFaqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) !!}
+    </script>
+@endpush
 
 @section('content')
     <section class="page-hero page-hero--contact">
@@ -119,13 +150,7 @@
                     <h2 data-reveal>Beberapa hal<br>yang mungkin <em>membantu.</em></h2>
                 </div>
                 <div class="faq-grid__items" data-reveal>
-                    <x-faq :items="[
-                        ['q' => 'Apakah diskusi awal berbayar?', 'a' => 'Percakapan awal untuk memahami kebutuhan tidak dikenakan biaya. Jika Anda membutuhkan audit atau assessment yang lebih mendalam, saya akan menyampaikan lingkup dan bentuk kerjanya terlebih dahulu.'],
-                        ['q' => 'Apakah harus sudah punya brief lengkap?', 'a' => 'Tidak. Banyak pekerjaan dimulai dari masalah yang belum terstruktur. Saya membantu menyusun pemahaman bersama pada tahap awal.'],
-                        ['q' => 'Berapa lama waktu respons?', 'a' => 'Saya biasanya membalas dalam 1–2 hari kerja. Jika pesan Anda membutuhkan pengecekan tertentu, saya akan memberi tahu perkiraan waktu tindak lanjut.'],
-                        ['q' => 'Bisakah bekerja lintas kota atau negara?', 'a' => 'Bisa. Saya bekerja dengan klien dari berbagai lokasi melalui komunikasi rutin, demo milestone, dan dokumentasi yang jelas.'],
-                        ['q' => 'Apakah bisa bekerja dengan sistem yang sudah ada?', 'a' => 'Ya. Saya terbiasa bekerja dengan ERP, database, dan aplikasi lama. Pemetaan sistem menjadi bagian dari diskusi awal.'],
-                    ]" />
+                    <x-faq :items="$contactFaqs" />
                 </div>
             </div>
         </div>

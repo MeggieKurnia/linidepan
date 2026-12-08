@@ -1,13 +1,14 @@
 @extends('layouts.app')
 
-@section('title', 'System Modernization & Bug Fixing | Linidepan')
-@section('description', 'Audit performa database, migrasi sistem legacy, optimasi server, dan perbaikan fitur kritis pada aplikasi yang sudah berjalan.')
+@section('title', 'Modernisasi Sistem & Perbaikan Aplikasi Legacy | Linidepan')
+@section('description', 'Jasa modernisasi sistem dan perbaikan aplikasi legacy: audit database, migrasi sistem, optimasi server, refactor, dan bug fixing tanpa menghentikan operasi.')
 @section('body_class', 'page-service-detail')
 
 @section('content')
     @include('services._detail', [
         'number' => '03',
         'eyebrow' => 'System Modernization & Bug Fixing',
+        'serviceName' => 'Modernisasi Sistem & Perbaikan Aplikasi Legacy',
         'accent' => '#AFCBBB',
         'titleLead' => 'Membenahi sistem yang sudah',
         'titleAccent' => 'berjalan.',

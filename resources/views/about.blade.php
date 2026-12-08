@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Tentang Meggi Kurnia Putra — Linidepan')
-@section('description', 'Meggi Kurnia Putra adalah Senior Fullstack & Mobile Engineer di balik Linidepan. Lebih dari 9 tahun membangun sistem enterprise, pemerintahan, keuangan, kesehatan, dan UMKM.')
+@section('description', 'Meggi Kurnia Putra, Senior Fullstack & Mobile Engineer di balik Linidepan. Lebih dari 9 tahun membangun sistem enterprise, pemerintahan, keuangan, dan UMKM.')
 @section('body_class', 'page-about')
 
 @section('content')
