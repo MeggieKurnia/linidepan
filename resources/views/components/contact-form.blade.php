@@ -8,7 +8,6 @@
     @if (config('services.captcha.site'))
         <link rel="preconnect" href="https://www.google.com">
         <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
-        <script src="https://www.google.com/recaptcha/api.js" async defer></script>
     @endif
 @endpush
 
