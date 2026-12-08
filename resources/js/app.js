@@ -904,14 +904,14 @@ function initHeroSlider() {
 
 let recaptchaPromise = null;
 
-function loadRecaptcha(siteKey) {
+function loadRecaptcha() {
     if (recaptchaPromise) {
         return recaptchaPromise;
     }
 
     recaptchaPromise = new Promise((resolve) => {
         const script = document.createElement('script');
-        script.src = `https://www.google.com/recaptcha/api.js?render=${siteKey}`;
+        script.src = 'https://www.google.com/recaptcha/api.js';
         script.async = true;
         script.defer = true;
         script.onload = () => resolve(window.grecaptcha ?? null);
@@ -933,7 +933,7 @@ function initRecaptcha() {
         }
 
         const load = () => {
-            const promise = loadRecaptcha(siteKey);
+            const promise = loadRecaptcha();
 
             promise?.then((grecaptcha) => {
                 if (grecaptcha && typeof grecaptcha.ready === 'function') {
