@@ -902,6 +902,54 @@ function initHeroSlider() {
     go(0);
 }
 
+let recaptchaPromise = null;
+
+function loadRecaptcha(siteKey) {
+    if (recaptchaPromise) {
+        return recaptchaPromise;
+    }
+
+    recaptchaPromise = new Promise((resolve) => {
+        const script = document.createElement('script');
+        script.src = `https://www.google.com/recaptcha/api.js?render=${siteKey}`;
+        script.async = true;
+        script.defer = true;
+        script.onload = () => resolve(window.grecaptcha ?? null);
+        script.onerror = () => resolve(null);
+        document.head.appendChild(script);
+    });
+
+    return recaptchaPromise;
+}
+
+function initRecaptcha() {
+    const forms = document.querySelectorAll('form.contact-form');
+
+    forms.forEach((form) => {
+        const siteKey = form.querySelector('.g-recaptcha')?.dataset?.sitekey ?? null;
+
+        if (! siteKey) {
+            return;
+        }
+
+        const load = () => {
+            const promise = loadRecaptcha(siteKey);
+
+            promise?.then((grecaptcha) => {
+                if (grecaptcha && typeof grecaptcha.ready === 'function') {
+                    grecaptcha.ready();
+                }
+            });
+        };
+
+        if (window.requestIdleCallback) {
+            window.requestIdleCallback(load, { timeout: 3000 });
+        } else {
+            window.setTimeout(load, 1500);
+        }
+    });
+}
+
 function init() {
     initCurtain();
     initReveals();
@@ -920,6 +968,7 @@ function init() {
     initContactForm();
     initMagnetics();
     initFloats();
+    initRecaptcha();
 }
 
 if (document.readyState === 'loading') {
