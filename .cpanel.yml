@@ -7,6 +7,14 @@ deployment:
     - export COMPOSER_HOME=/home/linidepa/.composer
     # Install dependencies
     - cd $REPOPATH && $PHP_BIN -d memory_limit=-1 composer.phar install --no-dev --optimize-autoloader --no-interaction --no-scripts
+
+    # 2. Prepare Laravel directories
+    - /bin/mkdir -p $REPOPATH/storage/framework/cache
+    - /bin/mkdir -p $REPOPATH/storage/framework/sessions
+    - /bin/mkdir -p $REPOPATH/storage/framework/views
+    - /bin/mkdir -p $REPOPATH/storage/logs
+    - /bin/mkdir -p $REPOPATH/bootstrap/cache
+
     # Fix permissions
     - /usr/bin/find $REPOPATH/storage $REPOPATH/bootstrap/cache -type d -exec chmod 775 {} \;
     - /usr/bin/find $REPOPATH/storage $REPOPATH/bootstrap/cache -type f -exec chmod 664 {} \;
