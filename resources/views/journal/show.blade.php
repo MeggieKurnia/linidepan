@@ -46,7 +46,10 @@
         ->values();
 @endphp
 
-@section('title', $article['title'].' | Journal Linidepan')
+@php
+    $articleSeoTitle = $article['seo_title'] ?? ($article['title'].' | Journal Linidepan');
+@endphp
+@section('title', $articleSeoTitle)
 @section('description', $article['excerpt'])
 @section('body_class', 'page-article')
 @section('og_type', 'article')
@@ -109,6 +112,30 @@
                         @foreach($section['paragraphs'] as $paragraph)
                             <p>{{ $paragraph }}</p>
                         @endforeach
+
+                        @if(isset($section['table']))
+                            <div class="article-table-wrap" data-reveal>
+                                <table class="article-table">
+                                    <caption>{{ $section['table']['caption'] }}</caption>
+                                    <thead>
+                                        <tr>
+                                            @foreach($section['table']['columns'] as $column)
+                                                <th scope="col">{{ $column }}</th>
+                                            @endforeach
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach($section['table']['rows'] as $row)
+                                            <tr>
+                                                @foreach($row as $cell)
+                                                    <td>{{ $cell }}</td>
+                                                @endforeach
+                                            </tr>
+                                        @endforeach
+                                    </tbody>
+                                </table>
+                            </div>
+                        @endif
                     </section>
 
                     @if($loop->iteration === 2)

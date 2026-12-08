@@ -307,7 +307,68 @@ return [
                 ['heading' => 'Detail yang tidak terlihat', 'paragraphs' => ['Kualitas sering tinggal di hal-hal yang tidak dilihat: fokus keyboard yang tidak terlihat tetapi terasa, transisi yang tidak mengganggu, teks yang tidak melompat saat dimuat, dan tombol yang tetap nyaman di layar kecil.', 'Tidak semua detail perlu menjadi fitur yang dibanggakan. Sebagian besar hanya perlu dikerjakan dengan benar.']],
                 ['heading' => 'Uji di tangan pengguna', 'paragraphs' => ['Proses terbaik tetap perlu diuji oleh orang yang akan memakainya. Saya membawa prototipe ke pengguna, memperhatikan jeda, dan menanyakan hal yang tidak terduga. Dari sanalah detail terakhir lahir.', 'Jiwa sebuah produk tidak berasal dari file Figma. Ia berasal dari keputusan yang dirawat dari awal sampai setelah rilis.']],
             ],
-            'quote' => 'Handoff yang baik bukan menyerahkan file. Ia menjaga alasan di balik setiap detail tetap hidup.',
+            'quote' => 'Sistem yang baik bukan yang paling rumit. Ia yang paling jujur tentang tujuan dan batasnya.',
+        ],
+        'aplikasi-custom-vs-software-siap-pakai' => [
+            'slug' => 'aplikasi-custom-vs-software-siap-pakai',
+            'title' => 'Aplikasi Custom vs Software Siap Pakai: Mana yang Cocok untuk Bisnis?',
+            'seo_title' => 'Aplikasi Custom vs Software Siap Pakai untuk Bisnis',
+            'excerpt' => 'Kenali perbedaan aplikasi custom dan software siap pakai. Pelajari kelebihan, kekurangan, biaya, dan cara memilih solusi yang tepat untuk bisnis.',
+            'category' => 'Engineering',
+            'date' => '08 Dec 2026',
+            'read' => '6 menit',
+            'number' => '05',
+            'tone' => 'clay',
+            'related_services' => ['services.system', 'services.web'],
+            'intro' => 'Perbedaan antara aplikasi custom dan software siap pakai bukan sekadar perbedaan teknologi. Ia adalah keputusan strategis tentang seberapa cepat, seberapa besar, dan seberapa dalam sebuah solusi dapat mencakup kebutuhan bisnis itu sendiri.',
+            'sections' => [
+                [
+                    'heading' => 'Software siap pakai: cepat hadir, terbatas pada kebutuhan yang diketahui',
+                    'paragraphs' => [
+                        'Software siap pakai menawarkan solusi yang sudah terbentuk untuk kebutuhan umum. Banyak fitur utama sudah dirancang, diuji, dan didokumentasikan, sehingga waktu dari ide ke deployment bisa lebih pendek daripada membangun dari nol.',
+                        'Kelemahannya bukan pada kualitas teknis, melainkan pada cakupan. Kapabilitas terbatas pada proses yang sudah diantisipasi. Ketika bisnis memiliki alur kerja yang tidak lazim, atau membutuhkan integrasi yang kompleks dengan sistem lama, software siap pakai bisa terasa seperti memaksa proses ke dalam kotak yang tidak muat.',
+                    ],
+                ],
+                [
+                    'heading' => 'Aplikasi custom: dibangun untuk proses bisnis sendiri',
+                    'paragraphs' => [
+                        'Aplikasi custom dibangun dari kebutuhan spesifik perusahaan, termasuk alur kerja, regulasi, dan kebiasaan operasional yang di masa lalu belum terwakili oleh solusi umum.',
+                        'Tidak semua proyek butuh kepemilikan penuh seperti ini. Biaya dan waktu awal lebih tinggi, kerumitan perubahan lebih besar, dan hasil akhirnya bergantung pada kualitas perancangan serta komitmen tim.',
+                    ],
+                ],
+                [
+                    'heading' => 'Kapan software siap pakai sudah cukup',
+                    'paragraphs' => [
+                        'Banyak bisnis hanya membutuhkan solusi yang mempercepat proses yang sudah berjalan, tanpa mengubah fondasi. Jika kebutuhan masuk akal di antara fitur-fitur yang tersedia, software siap pakai bisa menjadi pilihan yang cepat dan terukur.',
+                        'Kondisi ini cocok untuk tim yang ingin memperbaiki efisiensi dengan modal dan waktu yang lebih rendah, asalkan kebutuhan inti dapat dipetakan ke dalam perilaku produk yang sudah ada.',
+                    ],
+                ],
+                [
+                    'heading' => 'Kapan aplikasi custom wajib dibangun',
+                    'paragraphs' => [
+                        'Ada kebutuhan yang tidak bisa diakomodasi dengan baik pada solusi umum: alur kerja yang unik, regulasi atau integrasi kritis, atau kebutuhan untuk memiliki alur internal yang padat dan dapat dikunci.',
+                        'Ketika aplikasi custom menjadi jawaban, investasi bukan hanya modal teknologi, tetapi juga keputusan produk dan proses yang perlu direka bersama.',
+                    ],
+                ],
+                [
+                    'heading' => 'Membandingkan biaya, waktu, dan tanggung jawab',
+                    'paragraphs' => [
+                        'Software siap pakai menang pada kecepatan proyek dan biaya awal. Aplikasi custom menang pada ketepatan kebutuhan dan akuntabilitas penuh atas hasil akhir.',
+                        'Perbandingan ini bukan untuk mencari pemenang. Ia untuk menentukan titik di mana trade-off antara kecepatan, biaya, dan akuntabilitas menjadi layak untuk dibahas lebih dalam.',
+                    ],
+                    'table' => [
+                        'caption' => 'Perbandingan kondisi umum software siap pakai dan aplikasi custom',
+                        'columns' => ['Dimensi', 'Software siap pakai', 'Aplikasi custom'],
+                        'rows' => [
+                            ['Kecepatan proyek', 'Lebih cepat', 'Lebih panjang'],
+                            ['Biaya awal', 'Lebih rendah', 'Lebih tinggi'],
+                            ['Keputusan fitur', 'Terbatas pada kebutuhan yang diketahui', 'Dibuat untuk kebutuhan spesifik'],
+                            ['Akuntabilitas hasil', 'Berdasarkan perilaku produk', 'Penuh atas hasil akhir'],
+                        ],
+                    ],
+                ],
+            ],
+            'quote' => 'Pilihan antara software siap pakai dan aplikasi custom bukan tentang mana yang lebih hebat. Ia tentang seberapa nyata kebutuhan yang ingin dibantu.',
         ],
     ],
 ];
