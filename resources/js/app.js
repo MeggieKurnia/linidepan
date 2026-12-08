@@ -583,6 +583,12 @@ async function initContactForm() {
     const controls = all('input, select, textarea, button', form);
     const defaultLabel = submitLabel ? submitLabel.textContent : '';
 
+    const resetRecaptcha = () => {
+        if (window.grecaptcha && typeof window.grecaptcha.reset === 'function') {
+            window.grecaptcha.reset();
+        }
+    };
+
     const showAlert = (key) => {
         alerts.forEach((alert) => {
             alert.hidden = alert.dataset.formAlert !== key;
@@ -700,6 +706,7 @@ async function initContactForm() {
 
             if (response.ok) {
                 form.reset();
+                resetRecaptcha();
                 const alert = showAlert('success');
                 const messageEl = alert ? alert.querySelector('[data-form-alert-message]') : null;
 
@@ -716,9 +723,11 @@ async function initContactForm() {
                     errors = {};
                 }
 
+                resetRecaptcha();
                 showErrors(errors);
             }
         } catch {
+            resetRecaptcha();
             showErrors({});
         } finally {
             setLoading(false);

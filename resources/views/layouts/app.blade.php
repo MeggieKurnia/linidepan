@@ -98,6 +98,10 @@
 
     @stack('head')
 
+    @if (config('services.captcha.site'))
+        <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    @endif
+
     <script>document.documentElement.classList.add('js');</script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>

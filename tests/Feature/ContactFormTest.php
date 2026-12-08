@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Mail\ContactConfirmation;
 use App\Mail\ContactMessage;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Mail;
 use Tests\TestCase;
 
@@ -12,6 +13,9 @@ class ContactFormTest extends TestCase
     public function test_contact_form_sends_notification_email(): void
     {
         Mail::fake();
+        Http::fake([
+            'https://www.google.com/recaptcha/api/siteverify' => Http::response(['success' => true]),
+        ]);
 
         $response = $this->post(route('contact.send'), [
             'name' => 'Budi Santoso',
@@ -19,6 +23,7 @@ class ContactFormTest extends TestCase
             'company' => 'PT Contoh',
             'service' => 'Custom web application',
             'message' => 'Kami ingin membangun aplikasi internal untuk memantau stok gudang.',
+            'g-recaptcha-response' => 'test-token',
         ]);
 
         $response->assertRedirect(route('contact'));
@@ -72,15 +77,107 @@ class ContactFormTest extends TestCase
     public function test_contact_form_does_not_send_email_when_validation_fails(): void
     {
         Mail::fake();
+        Http::fake([
+            'https://www.google.com/recaptcha/api/siteverify' => Http::response(['success' => true]),
+        ]);
 
         $response = $this->post(route('contact.send'), [
             'name' => '',
             'email' => 'bukan-email',
             'service' => '',
             'message' => 'Terlalu singkat',
+            'g-recaptcha-response' => 'test-token',
         ]);
 
         $response->assertSessionHasErrors(['name', 'email', 'service', 'message']);
+
+        Mail::assertNothingSent();
+    }
+
+    public function test_contact_form_fails_when_recaptcha_is_invalid(): void
+    {
+        Mail::fake();
+        Http::fake([
+            'https://www.google.com/recaptcha/api/siteverify' => Http::response(['success' => false]),
+        ]);
+
+        $response = $this->post(route('contact.send'), [
+            'name' => 'Budi Santoso',
+            'email' => 'budi@example.com',
+            'company' => 'PT Contoh',
+            'service' => 'Custom web application',
+            'message' => 'Kami ingin membangun aplikasi internal untuk memantau stok gudang.',
+            'g-recaptcha-response' => 'invalid-token',
+        ]);
+
+        $response->assertSessionHasErrors(['g-recaptcha-response']);
+
+        Mail::assertNothingSent();
+    }
+
+    public function test_home_form_redirects_back_to_the_lead_section(): void
+    {
+        Mail::fake();
+        Http::fake([
+            'https://www.google.com/recaptcha/api/siteverify' => Http::response(['success' => true]),
+        ]);
+
+        $response = $this->post(route('contact.send'), [
+            'source' => 'home',
+            'name' => 'Budi Santoso',
+            'email' => 'budi@example.com',
+            'company' => 'PT Contoh',
+            'service' => 'Custom web application',
+            'message' => 'Kami ingin membangun aplikasi internal untuk memantau stok gudang.',
+            'g-recaptcha-response' => 'test-token',
+        ]);
+
+        $response->assertRedirect(route('home').'#bedah-masalah');
+        $response->assertSessionHas('contact_status');
+
+        Mail::assertSent(ContactMessage::class);
+        Mail::assertSent(ContactConfirmation::class);
+    }
+
+    public function test_home_form_validation_errors_redirect_back_to_the_lead_section(): void
+    {
+        Mail::fake();
+        Http::fake([
+            'https://www.google.com/recaptcha/api/siteverify' => Http::response(['success' => true]),
+        ]);
+
+        $response = $this->post(route('contact.send'), [
+            'source' => 'home',
+            'name' => '',
+            'email' => 'bukan-email',
+            'service' => '',
+            'message' => 'Terlalu singkat',
+            'g-recaptcha-response' => 'test-token',
+        ]);
+
+        $response->assertRedirect(route('home').'#bedah-masalah');
+        $response->assertSessionHasErrors(['name', 'email', 'service', 'message']);
+
+        Mail::assertNothingSent();
+    }
+
+    public function test_contact_form_returns_json_errors_for_ajax_requests(): void
+    {
+        Mail::fake();
+        Http::fake([
+            'https://www.google.com/recaptcha/api/siteverify' => Http::response(['success' => true]),
+        ]);
+
+        $response = $this->postJson(route('contact.send'), [
+            'name' => '',
+            'email' => 'bukan-email',
+            'service' => '',
+            'message' => 'Terlalu singkat',
+            'g-recaptcha-response' => 'test-token',
+        ]);
+
+        $response->assertUnprocessable();
+        $response->assertJsonValidationErrors(['name', 'email', 'service', 'message']);
 
         Mail::assertNothingSent();
     }

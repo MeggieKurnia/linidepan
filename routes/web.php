@@ -2,11 +2,13 @@
 
 use App\Mail\ContactConfirmation;
 use App\Mail\ContactMessage;
+use App\Rules\Recaptcha;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Validator;
+use Illuminate\Validation\ValidationException;
 
 Route::view('/', 'home')->name('home');
 Route::view('/tentang', 'about')->name('about');
@@ -47,13 +49,33 @@ foreach ($articles as $slug => $article) {
 }
 
 Route::post('/kontak', function (Request $request) {
-    $validated = $request->validate([
+    $validator = Validator::make($request->all(), [
+        'source' => ['nullable', 'string', 'in:contact,home'],
         'name' => ['required', 'string', 'max:80'],
         'email' => ['required', 'email', 'max:120'],
         'company' => ['nullable', 'string', 'max:100'],
         'service' => ['required', 'string', 'max:60'],
         'message' => ['required', 'string', 'min:20', 'max:3000'],
+        'g-recaptcha-response' => [new Recaptcha],
     ]);
+
+    $redirect = $request->input('source') === 'home'
+        ? redirect()->route('home')->withFragment('bedah-masalah')
+        : redirect()->route('contact');
+
+    if ($validator->fails()) {
+        if ($request->expectsJson()) {
+            throw new ValidationException($validator);
+        }
+
+        return $redirect
+            ->withErrors($validator)
+            ->withInput();
+    }
+
+    $validated = $validator->validated();
+
+    unset($validated['source'], $validated['g-recaptcha-response']);
 
     Log::info('Pesan kontak Linidepan', $validated);
 
@@ -68,33 +90,8 @@ Route::post('/kontak', function (Request $request) {
         ]);
     }
 
-    return redirect()
-        ->route('contact')
-        ->with('contact_status', 'Pesan Anda sudah saya terima. Saya akan membalas dalam 1–2 hari kerja.');
+    return $redirect->with('contact_status', 'Pesan Anda sudah saya terima. Saya akan membalas dalam 1–2 hari kerja.');
 })->name('contact.send');
-
-Route::post('/bedah-masalah', function (Request $request) {
-    $validator = Validator::make($request->all(), [
-        'name' => ['required', 'string', 'max:100'],
-        'company' => ['required', 'string', 'max:120'],
-        'problem' => ['required', 'string', 'min:20', 'max:3000'],
-    ]);
-
-    if ($validator->fails()) {
-        return redirect()
-            ->route('home')
-            ->withFragment('bedah-masalah')
-            ->withErrors($validator)
-            ->withInput();
-    }
-
-    Log::info('Lead magnet Linidepan', $validator->validated());
-
-    return redirect()
-        ->route('home')
-        ->withFragment('bedah-masalah')
-        ->with('lead_status', 'Saya akan menghubungi Anda dalam 1–2 hari kerja untuk mendiskusikan langkah berikutnya.');
-})->name('lead.send');
 
 Route::get('/sitemap.xml', function () {
     $siteUrl = rtrim(config('site.website'), '/');

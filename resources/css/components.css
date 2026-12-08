@@ -3209,11 +3209,14 @@ body.menu-open .mobile-menu__nav a:nth-child(6) {
     font-size: 0.72rem;
 }
 
-.select-wrap {
-    position: relative;
+.g-recaptcha {
+    max-width: 100%;
+    overflow: hidden;
 }
 
-.select-wrap select {
+.select-wrap {
+    position: relative;
+}.select-wrap select {
     appearance: none;
     padding-right: 2.4rem;
 }

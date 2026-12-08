@@ -364,63 +364,29 @@
                 </div>
 
                 <div class="lead-panel__form">
-                    @if (session('lead_status'))
-                        <div class="form-alert form-alert--success" role="status">
-                            <span class="form-alert__icon" aria-hidden="true">✓</span>
-                            <div>
-                                <strong>Permintaan terkirim.</strong>
-                                <p>{{ session('lead_status') }}</p>
-                            </div>
+                    <div class="form-alert form-alert--success" role="status" tabindex="-1" @if(! session('contact_status')) hidden @endif>
+                        <span class="form-alert__icon" aria-hidden="true">✓</span>
+                        <div>
+                            <strong>Pesan terkirim.</strong>
+                            <p>{{ session('contact_status') }}</p>
                         </div>
-                    @endif
+                    </div>
 
                     @if ($errors->any())
                         <div class="form-alert form-alert--error" role="alert">
                             <span class="form-alert__icon" aria-hidden="true">!</span>
                             <div>
                                 <strong>Ada yang perlu dilengkapi.</strong>
-                                <p>{{ $errors->first() }}</p>
+                                <ul class="form-alert__list">
+                                    @foreach ($errors->all() as $error)
+                                        <li>{{ $error }}</li>
+                                    @endforeach
+                                </ul>
                             </div>
                         </div>
                     @endif
 
-                    <form action="{{ route('lead.send') }}" method="POST">
-                        @csrf
-
-                        <div class="lead-form__fields">
-                            <div class="field">
-                                <label for="lead-name">Nama &amp; jabatan</label>
-                                <input id="lead-name" name="name" type="text" value="{{ old('name') }}" placeholder="Contoh: Rani Hartono, Head of Operations" required>
-                                @error('name')
-                                    <span class="field__error">{{ $message }}</span>
-                                @enderror
-                            </div>
-
-                            <div class="field">
-                                <label for="lead-company">Perusahaan &amp; industri</label>
-                                <input id="lead-company" name="company" type="text" value="{{ old('company') }}" placeholder="Contoh: Distribusi FMCG, 3 gudang" required>
-                                @error('company')
-                                    <span class="field__error">{{ $message }}</span>
-                                @enderror
-                            </div>
-
-                            <div class="field">
-                                <label for="lead-problem">Masalah atau proyek yang ingin dibahas</label>
-                                <textarea id="lead-problem" name="problem" rows="4" placeholder="Contoh: Stok antar-gudang tidak sinkron dan rekap penjualan masih manual." required>{{ old('problem') }}</textarea>
-                                @error('problem')
-                                    <span class="field__error">{{ $message }}</span>
-                                @enderror
-                            </div>
-                        </div>
-
-                        <button class="btn btn--clay lead-form__submit" type="submit">
-                            <span>Diskusikan Proyek Anda</span>
-                            <span class="btn__icon" aria-hidden="true">
-                                <svg viewBox="0 0 16 16" fill="none"><path d="M3 13 13 3M5 3h8v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                            </span>
-                        </button>
-                        <p class="lead-form__note">Saya membalas dalam 1–2 hari kerja. Data Anda hanya digunakan untuk menindaklanjuti diskusi ini.</p>
-                    </form>
+                    <x-contact-form source="home" submit-label="Diskusikan Proyek Anda" />
                 </div>
             </div>
         </div>

@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'captcha' => [
+        'site' => env('captcha_site'),
+        'secret' => env('captcha_key'),
+    ],
+
 ];
