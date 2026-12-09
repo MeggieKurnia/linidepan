@@ -217,7 +217,7 @@ function initClock() {
 
     const update = () => {
         const now = new Date();
-        const minutes = (now.getUTCHours() * 60 + now.getUTCMinutes() + 7) % (24 * 60);
+        const minutes = (now.getUTCHours() * 60 + now.getUTCMinutes() + 7 * 60) % (24 * 60);
         const hours = Math.floor(minutes / 60);
         const mins = minutes % 60;
         const time = `${String(hours).padStart(2, '0')}:${String(mins).padStart(2, '0')}`;

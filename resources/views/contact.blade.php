@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Kontak — Diskusikan proyek Anda | Linidepan')
-@section('description', 'Diskusikan proyek software Anda langsung dengan Meggi Kurnia Putra: web app, mobile app, modernisasi sistem, atau integrasi AI. Respons 1–2 hari kerja.')
+@section('description', 'Diskusikan proyek software Anda langsung dengan Linidepan: web app, mobile app, modernisasi sistem, atau integrasi AI. Respons 1–2 hari kerja.')
 @section('body_class', 'page-contact')
 
 @php

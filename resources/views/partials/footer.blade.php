@@ -6,7 +6,7 @@
                 <a class="brand brand--light" href="{{ route('home') }}" aria-label="Linidepan — kembali ke beranda">
                     <img class="brand__mark" src="{{ asset('favicon.svg') }}" alt="Linidepan" width="40" height="40">
                 </a>
-                <p class="footer__statement">Studio independen milik Meggi Kurnia Putra—Senior Fullstack &amp; Mobile Engineer. Web app, mobile app, modernisasi sistem, dan integrasi AI, dikerjakan langsung tanpa perantara.</p>
+                <p class="footer__statement">Linidepan adalah studio independen—Senior Fullstack &amp; Mobile Engineer. Web app, mobile app, modernisasi sistem, dan integrasi AI, dikerjakan langsung tanpa perantara.</p>
                 <a class="footer__email" href="mailto:{{ config('site.email') }}">
                     <span>{{ config('site.email') }}</span>
                     <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -59,7 +59,7 @@
         </div>
 
         <div class="footer__bottom">
-            <p>© {{ date('Y') }} Linidepan. Dikerjakan langsung oleh Meggi Kurnia Putra.</p>
+            <p>© {{ date('Y') }} Linidepan. Dikerjakan langsung oleh Linidepan.</p>
             <div>
                 <a href="{{ route('privacy') }}">Privasi</a>
                 <a href="mailto:{{ config('site.email') }}">Email</a>
