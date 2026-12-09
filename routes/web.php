@@ -4,6 +4,7 @@ use App\Mail\ContactConfirmation;
 use App\Mail\ContactMessage;
 use App\Rules\Recaptcha;
 use Illuminate\Http\Request;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Route;
@@ -35,11 +36,13 @@ foreach ($projects as $slug => $project) {
     ])->name("work.{$slug}");
 }
 
-Route::view('/journal', 'journal.index', [
-    'articles' => config('site.articles'),
-])->name('journal.index');
+$articles = collect(config('site.articles'))
+    ->sortByDesc(fn (array $article): int => Carbon::createFromLocaleFormat('d M Y', 'id', $article['date'])->timestamp)
+    ->all();
 
-$articles = config('site.articles');
+Route::view('/journal', 'journal.index', [
+    'articles' => $articles,
+])->name('journal.index');
 
 foreach ($articles as $slug => $article) {
     Route::view("/journal/{$slug}", 'journal.show', [

@@ -490,6 +490,10 @@
     color: var(--ink);
 }
 
+.fde-lead .lead-panel > * {
+    min-width: 0;
+}
+
 .fde-lead .lead-panel .eyebrow {
     color: var(--ink-soft);
 }
@@ -647,7 +651,7 @@
     }
 
     .fde-lead .lead-panel {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .lead-panel h2 {
@@ -662,6 +666,14 @@
 }
 
 @media (max-width: 640px) {
+    .fde-lead .lead-panel {
+        padding: 1.15rem;
+    }
+
+    .lead-panel__form {
+        padding: 1rem;
+    }
+
     .fde-framework .process-step {
         display: flex;
         flex-direction: column;

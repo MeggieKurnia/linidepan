@@ -48,11 +48,6 @@
                 <p class="footer__tiny">{{ config('site.website') }}</p>
             </div>
             <div>
-                <p class="footer__heading">Jam kerja</p>
-                <p>{{ config('site.hours') }}</p>
-                <p class="footer__clock"><span data-clock>--:--</span> WIB</p>
-            </div>
-            <div>
                 <p class="footer__heading">Status</p>
                 <p class="availability availability--light"><i></i> Tersedia untuk proyek baru</p>
                 <p class="footer__tiny">Saya membalas dalam 1–2 hari kerja.</p>

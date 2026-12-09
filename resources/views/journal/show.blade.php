@@ -78,8 +78,7 @@
             <p class="article-hero__excerpt" data-reveal>{{ $article['excerpt'] }}</p>
 
             <div class="article-hero__art journal-art--{{ $article['tone'] }}" data-reveal>
-                <span class="article-hero__number">{{ $article['number'] }}</span>
-                <div class="article-hero__art-glyph" aria-hidden="true"><i></i><i></i><i></i></div>
+                <x-journal-artwork :slug="$article['slug']" class="article-hero__artwork" />
                 <span class="article-hero__art-label">Linidepan Journal — {{ $article['category'] }}</span>
             </div>
         </div>
@@ -113,6 +112,25 @@
                             <p>{{ $paragraph }}</p>
                         @endforeach
 
+                        @if(!empty($section['list']))
+                            <x-article-list :items="$section['list']['items']" :ordered="($section['list']['type'] ?? 'ul') === 'ol'" />
+                        @endif
+
+                        @foreach($section['subsections'] ?? [] as $subsection)
+                            <h3>{{ $subsection['heading'] }}</h3>
+                            @foreach($subsection['paragraphs'] ?? [] as $paragraph)
+                                <p>{{ $paragraph }}</p>
+                            @endforeach
+
+                            @if(!empty($subsection['list']))
+                                <x-article-list :items="$subsection['list']['items']" :ordered="($subsection['list']['type'] ?? 'ul') === 'ol'" />
+                            @endif
+
+                            @foreach($subsection['after'] ?? [] as $paragraph)
+                                <p>{{ $paragraph }}</p>
+                            @endforeach
+                        @endforeach
+
                         @if(isset($section['table']))
                             <div class="article-table-wrap" data-reveal>
                                 <table class="article-table">
@@ -135,6 +153,18 @@
                                     </tbody>
                                 </table>
                             </div>
+                        @endif
+
+                        @foreach($section['after'] ?? [] as $paragraph)
+                            <p>{{ $paragraph }}</p>
+                        @endforeach
+
+                        @if(!empty($section['links']))
+                            <p class="article-links">
+                                @foreach($section['links'] as $link)
+                                    <a class="text-link" href="{{ route($link['route']) }}">{{ $link['label'] }} <span aria-hidden="true">→</span></a>
+                                @endforeach
+                            </p>
                         @endif
                     </section>
 
@@ -183,9 +213,9 @@
     </section>
 
     <x-cta
-        eyebrow="Mari berdiskusi"
-        title="Ada masalah produk yang sedang Anda pikirkan?"
-        text="Kadang percakapan tiga puluh menit sudah cukup untuk menemukan arah yang lebih jelas."
-        label="Hubungi saya"
+        :eyebrow="$article['cta']['eyebrow'] ?? 'Mari berdiskusi'"
+        :title="$article['cta']['title'] ?? 'Ada masalah produk yang sedang Anda pikirkan?'"
+        :text="$article['cta']['text'] ?? 'Kadang percakapan tiga puluh menit sudah cukup untuk menemukan arah yang lebih jelas.'"
+        :label="$article['cta']['label'] ?? 'Hubungi saya'"
     />
 @endsection

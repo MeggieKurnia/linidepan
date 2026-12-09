@@ -17,7 +17,6 @@ return [
         'city' => 'Jakarta',
         'country' => 'Indonesia',
     ],
-    'hours' => 'Senin–Jumat, 09.00–18.00 WIB',
     'founded' => '2015',
     'experience' => '9+ tahun',
     // Hanya tambahkan URL profil yang benar-benar aktif dan terverifikasi.
@@ -240,7 +239,6 @@ return [
             'category' => 'Desain',
             'date' => '18 Nov 2026',
             'read' => '6 menit',
-            'number' => '01',
             'tone' => 'sage',
             'related_services' => ['services.web', 'services.mobile'],
             'intro' => 'Ada anggapan bahwa produk digital harus selalu ramai: animasi di mana-mana, notifikasi yang mengejar, dan warna yang berebut untuk dilihat. Padahal, perhatian bukanlah hal yang sama dengan kepercayaan. Produk yang tenang memilih untuk tidak mengambil lebih banyak ruang daripada yang diperlukan.',
@@ -259,7 +257,6 @@ return [
             'category' => 'Proses',
             'date' => '04 Nov 2026',
             'read' => '5 menit',
-            'number' => '02',
             'tone' => 'clay',
             'related_services' => ['services.web', 'services.system'],
             'intro' => 'Dalam proyek digital, keputusan sering hidup di kepala satu orang, berpindah lewat rapat, lalu menghilang saat orang itu sibuk. Menulis bukan pekerjaan birokrasi. Menulis adalah cara membuat pemikiran dapat dilihat, diperdebatkan, dan diperbaiki.',
@@ -278,7 +275,6 @@ return [
             'category' => 'Engineering',
             'date' => '21 Okt 2026',
             'read' => '7 menit',
-            'number' => '03',
             'tone' => 'ink',
             'related_services' => ['services.system', 'services.ai'],
             'intro' => 'Teknologi jarang gagal karena kurang canggih. Ia lebih sering gagal karena dibangun untuk pertanyaan yang salah. Tim bisa menghabiskan berbulan-bulan membuat fitur yang rapi, sementara masalah utama tetap tidak tersentuh.',
@@ -297,7 +293,6 @@ return [
             'category' => 'Craft',
             'date' => '08 Okt 2026',
             'read' => '4 menit',
-            'number' => '04',
             'tone' => 'blue',
             'related_services' => ['services.web', 'services.mobile'],
             'intro' => 'Banyak produk kehilangan karakternya di perjalanan dari file desain ke browser. Jarak, ritme, dan detail kecil menghilang satu per satu sampai hasil akhirnya terasa seperti salinan yang lelah. Padahal, jarak dan detail itulah yang membuat desain terasa hidup.',
@@ -317,7 +312,6 @@ return [
             'category' => 'Engineering',
             'date' => '08 Dec 2026',
             'read' => '6 menit',
-            'number' => '05',
             'tone' => 'clay',
             'related_services' => ['services.system', 'services.web'],
             'intro' => 'Perbedaan antara aplikasi custom dan software siap pakai bukan sekadar perbedaan teknologi. Ia adalah keputusan strategis tentang seberapa cepat, seberapa besar, dan seberapa dalam sebuah solusi dapat mencakup kebutuhan bisnis itu sendiri.',
@@ -369,6 +363,219 @@ return [
                 ],
             ],
             'quote' => 'Pilihan antara software siap pakai dan aplikasi custom bukan tentang mana yang lebih hebat. Ia tentang seberapa nyata kebutuhan yang ingin dibantu.',
+        ],
+        'sistem-inventory-multi-gudang' => [
+            'slug' => 'sistem-inventory-multi-gudang',
+            'title' => 'Kapan Bisnis Membutuhkan Sistem Inventory Multi-Gudang?',
+            'seo_title' => 'Sistem Inventory Multi-Gudang: Kapan Bisnis Membutuhkannya?',
+            'excerpt' => 'Kenali kapan bisnis membutuhkan sistem inventory multi-gudang untuk mengelola stok, memantau perpindahan barang, dan meningkatkan efisiensi operasional.',
+            'category' => 'Engineering',
+            'date' => '09 Dec 2026',
+            'read' => '9 menit',
+            'tone' => 'ink',
+            'related_services' => ['services.system', 'services.web'],
+            'intro' => 'Manajemen stok barang menjadi semakin kompleks ketika bisnis memiliki lebih dari satu gudang atau lokasi penyimpanan. Pada awalnya, spreadsheet mungkin sudah cukup untuk mencatat barang masuk dan keluar. Namun, ketika jumlah produk, transaksi, dan lokasi penyimpanan bertambah, pengelolaan stok secara manual bisa menjadi semakin sulit.',
+            'sections' => [
+                [
+                    'heading' => 'Apa Itu Sistem Inventory Multi-Gudang?',
+                    'paragraphs' => [
+                        'Perusahaan perlu memastikan bahwa informasi stok setiap gudang selalu akurat, perpindahan barang tercatat, dan tim operasional memiliki informasi yang sama. Di sinilah sistem inventory multi-gudang dapat membantu.',
+                        'Sistem inventory multi-gudang adalah aplikasi inventory gudang yang digunakan untuk mengelola persediaan barang dari beberapa lokasi penyimpanan dalam satu sistem terpusat.',
+                        'Melalui sistem ini, perusahaan dapat memantau jumlah stok berdasarkan gudang, mencatat barang masuk dan keluar, serta melihat perpindahan barang antar lokasi.',
+                        'Sebagai contoh, perusahaan distributor memiliki tiga gudang:',
+                    ],
+                    'list' => [
+                        'items' => [
+                            'Gudang Jakarta sebagai pusat distribusi.',
+                            'Gudang Tangerang untuk melayani pelanggan wilayah Banten.',
+                            'Gudang Bekasi untuk memenuhi permintaan wilayah sekitarnya.',
+                        ],
+                    ],
+                    'after' => [
+                        'Tanpa sistem terpusat, masing-masing gudang mungkin memiliki pencatatan sendiri. Kondisi ini dapat membuat perusahaan kesulitan memperoleh gambaran stok secara keseluruhan.',
+                        'Dengan sistem inventory multi-gudang, data persediaan dapat dikelola dalam satu aplikasi dengan pembagian akses berdasarkan kebutuhan setiap lokasi.',
+                    ],
+                ],
+                [
+                    'heading' => 'Tanda Bisnis Mulai Membutuhkan Sistem Inventory Multi-Gudang',
+                    'paragraphs' => [
+                        'Tidak semua bisnis harus langsung menggunakan sistem inventory khusus. Namun, ada beberapa kondisi yang menunjukkan bahwa sistem pengelolaan stok yang digunakan mulai perlu dikembangkan.',
+                    ],
+                    'subsections' => [
+                        [
+                            'heading' => '1. Memiliki lebih dari satu lokasi gudang',
+                            'paragraphs' => [
+                                'Ketika bisnis memiliki beberapa gudang, perusahaan perlu mengetahui jumlah stok di setiap lokasi tanpa harus meminta laporan secara manual.',
+                                'Sistem inventory multi-gudang membantu menggabungkan informasi tersebut sehingga manajemen dapat melihat kondisi persediaan secara lebih menyeluruh.',
+                            ],
+                        ],
+                        [
+                            'heading' => '2. Sering terjadi perbedaan data stok',
+                            'paragraphs' => [
+                                'Perbedaan antara stok fisik dan catatan sistem dapat terjadi karena keterlambatan pencatatan, kesalahan input, atau transaksi yang belum diperbarui.',
+                                'Jika proses pencatatan dilakukan secara terpisah, menemukan sumber perbedaan tersebut bisa menjadi lebih sulit.',
+                                'Sistem stok barang terpusat dengan pencatatan transaksi yang konsisten dapat membantu mengurangi risiko kesalahan tersebut.',
+                            ],
+                        ],
+                        [
+                            'heading' => '3. Perpindahan barang antar gudang sulit dipantau',
+                            'paragraphs' => [
+                                'Dalam operasional distribusi, barang sering dipindahkan dari satu gudang ke gudang lain.',
+                                'Jika perpindahan tersebut hanya dicatat melalui spreadsheet atau komunikasi manual, perusahaan dapat mengalami kesulitan melacak status barang.',
+                                'Sistem inventory dapat menyediakan proses transfer stok yang mencatat lokasi asal, lokasi tujuan, jumlah barang, dan status perpindahan.',
+                            ],
+                        ],
+                        [
+                            'heading' => '4. Laporan stok membutuhkan banyak pekerjaan manual',
+                            'paragraphs' => [
+                                'Jika staf harus menggabungkan beberapa file untuk mendapatkan laporan stok seluruh gudang, proses pelaporan bisa memakan waktu.',
+                                'Sistem inventory terpusat memungkinkan perusahaan mendapatkan laporan berdasarkan gudang, produk, kategori, atau periode tertentu sesuai fitur yang tersedia.',
+                            ],
+                        ],
+                        [
+                            'heading' => '5. Sulit menentukan lokasi stok yang tersedia',
+                            'paragraphs' => [
+                                'Ketika pelanggan memesan barang, tim penjualan perlu mengetahui gudang mana yang memiliki stok tersedia.',
+                                'Informasi stok berdasarkan lokasi membantu tim mengambil keputusan mengenai pemenuhan pesanan dan distribusi barang.',
+                            ],
+                        ],
+                    ],
+                ],
+                [
+                    'heading' => 'Fitur Penting dalam Sistem Inventory Multi-Gudang',
+                    'paragraphs' => [
+                        'Software inventory tidak harus memiliki semua fitur sekaligus. Fitur yang dikembangkan sebaiknya mengikuti proses operasional perusahaan.',
+                        'Berikut beberapa fitur yang umum dibutuhkan.',
+                    ],
+                    'subsections' => [
+                        [
+                            'heading' => '1. Manajemen data gudang',
+                            'paragraphs' => [
+                                'Perusahaan dapat mengelola informasi setiap gudang, termasuk nama lokasi, alamat, kode gudang, dan status operasional.',
+                            ],
+                        ],
+                        [
+                            'heading' => '2. Pencatatan stok per gudang',
+                            'paragraphs' => [
+                                'Setiap produk memiliki informasi jumlah stok berdasarkan lokasi penyimpanan.',
+                                'Dengan demikian, perusahaan dapat membedakan stok yang tersedia di gudang Jakarta dan gudang Tangerang.',
+                            ],
+                        ],
+                        [
+                            'heading' => '3. Barang masuk dan barang keluar',
+                            'paragraphs' => [
+                                'Sistem mencatat transaksi penerimaan dan pengeluaran barang.',
+                                'Setiap transaksi sebaiknya memiliki informasi produk, kuantitas, waktu, lokasi, dan pengguna yang melakukan pencatatan.',
+                            ],
+                        ],
+                        [
+                            'heading' => '4. Transfer stok antar gudang',
+                            'paragraphs' => [
+                                'Fitur ini digunakan ketika perusahaan memindahkan barang dari satu lokasi ke lokasi lain.',
+                                'Alur transfer dapat mencakup:',
+                            ],
+                            'list' => [
+                                'items' => [
+                                    'Permintaan transfer.',
+                                    'Persetujuan transfer jika diperlukan.',
+                                    'Pengiriman barang.',
+                                    'Konfirmasi penerimaan.',
+                                    'Pembaruan stok pada masing-masing gudang.',
+                                ],
+                            ],
+                        ],
+                        [
+                            'heading' => '5. Riwayat pergerakan stok',
+                            'paragraphs' => [
+                                'Riwayat transaksi membantu perusahaan menelusuri perubahan jumlah stok.',
+                                'Informasi ini juga dapat digunakan ketika perusahaan perlu memeriksa penyebab perbedaan persediaan.',
+                            ],
+                        ],
+                        [
+                            'heading' => '6. Laporan inventory',
+                            'paragraphs' => [
+                                'Laporan dapat menampilkan stok berdasarkan gudang, produk, transaksi, dan periode tertentu.',
+                                'Jika dibutuhkan, sistem juga dapat menyediakan laporan stok minimum dan produk yang perlu dilakukan pengadaan ulang.',
+                            ],
+                        ],
+                        [
+                            'heading' => '7. Hak akses pengguna',
+                            'paragraphs' => [
+                                'Tidak semua pengguna membutuhkan akses ke seluruh gudang.',
+                                'Sebagai contoh, staf gudang hanya dapat mengelola transaksi di lokasi tempat mereka bekerja, sedangkan manajer dapat melihat laporan dari seluruh lokasi.',
+                                'Pembagian hak akses perlu disesuaikan dengan struktur organisasi dan kebijakan perusahaan.',
+                            ],
+                        ],
+                    ],
+                ],
+                [
+                    'heading' => 'Apakah Excel Masih Cukup untuk Mengelola Banyak Gudang?',
+                    'paragraphs' => [
+                        'Excel atau spreadsheet masih dapat digunakan untuk pengelolaan stok sederhana.',
+                        'Namun, ketika transaksi semakin banyak dan beberapa orang mengelola data secara bersamaan, perusahaan perlu mempertimbangkan keterbatasannya.',
+                    ],
+                    'table' => [
+                        'caption' => 'Perbandingan spreadsheet dan sistem inventory multi-gudang',
+                        'columns' => ['Kebutuhan', 'Spreadsheet', 'Sistem Inventory'],
+                        'rows' => [
+                            ['Pencatatan stok', 'Bisa', 'Bisa'],
+                            ['Banyak lokasi gudang', 'Perlu pengelolaan tambahan', 'Dapat terpusat'],
+                            ['Transfer stok', 'Umumnya manual', 'Dapat memiliki alur khusus'],
+                            ['Hak akses pengguna', 'Terbatas pada pengaturan file', 'Dapat diatur berdasarkan peran'],
+                            ['Riwayat transaksi', 'Bergantung cara pencatatan', 'Dapat dicatat otomatis'],
+                            ['Laporan terpusat', 'Perlu penggabungan data', 'Dapat tersedia dalam sistem'],
+                        ],
+                    ],
+                    'after' => [
+                        'Bukan berarti spreadsheet selalu buruk. Jika proses bisnis masih sederhana dan volume transaksi dapat dikelola dengan baik, spreadsheet mungkin masih menjadi pilihan yang efisien.',
+                        'Sistem khusus mulai relevan ketika keterbatasan proses pencatatan menghambat operasional.',
+                    ],
+                ],
+                [
+                    'heading' => 'Bagaimana Memulai Pengembangan Sistem Inventory?',
+                    'paragraphs' => [
+                        'Sebelum membangun aplikasi inventory gudang, perusahaan sebaiknya memahami proses bisnis yang berjalan saat ini.',
+                        'Beberapa hal yang perlu dianalisis antara lain:',
+                    ],
+                    'list' => [
+                        'type' => 'ol',
+                        'items' => [
+                            'Berapa jumlah gudang dan bagaimana hubungan antar lokasi?',
+                            'Bagaimana proses barang masuk dan keluar?',
+                            'Bagaimana prosedur transfer barang?',
+                            'Siapa yang bertanggung jawab atas pencatatan stok?',
+                            'Bagaimana proses persetujuan transaksi?',
+                            'Laporan apa yang dibutuhkan manajemen?',
+                            'Apakah sistem perlu terintegrasi dengan penjualan, pembelian, atau akuntansi?',
+                        ],
+                    ],
+                    'after' => [
+                        'Setelah kebutuhan dipahami, pengembangan dapat dilakukan secara bertahap.',
+                        'Tahap awal bisa berfokus pada pengelolaan gudang, pencatatan stok, dan transaksi barang. Fitur transfer, approval, integrasi, dan laporan lanjutan dapat dikembangkan sesuai prioritas.',
+                        'Pendekatan bertahap membantu perusahaan menghindari pengembangan fitur yang sebenarnya belum dibutuhkan.',
+                    ],
+                    'links' => [
+                        ['route' => 'services.system', 'label' => 'Layanan pengembangan sistem kustom'],
+                        ['route' => 'services.web', 'label' => 'Layanan pengembangan aplikasi web'],
+                    ],
+                ],
+                [
+                    'heading' => 'Kesimpulan',
+                    'paragraphs' => [
+                        'Sistem inventory multi-gudang dapat membantu perusahaan mengelola persediaan dari beberapa lokasi secara lebih terstruktur.',
+                        'Solusi ini layak dipertimbangkan ketika perusahaan mulai mengalami kesulitan memantau stok, mengelola transfer barang, atau menyatukan laporan dari beberapa gudang.',
+                        'Namun, keputusan membangun aplikasi custom sebaiknya didasarkan pada kebutuhan operasional yang nyata.',
+                        'Sistem yang baik bukan sekadar memiliki banyak fitur, melainkan mampu mendukung proses bisnis dan membantu tim bekerja lebih efektif.',
+                    ],
+                ],
+            ],
+            'cta' => [
+                'eyebrow' => 'Langkah berikutnya',
+                'title' => 'Membutuhkan sistem inventory yang sesuai dengan operasional bisnis?',
+                'text' => 'Setiap perusahaan memiliki alur pengelolaan gudang yang berbeda. Linidepan membantu merancang dan mengembangkan aplikasi web serta sistem internal berdasarkan kebutuhan operasional bisnis, termasuk pengelolaan data, integrasi sistem, dan proses kerja khusus.',
+                'label' => 'Diskusikan Kebutuhan Sistem Anda',
+            ],
+            'quote' => 'Sistem inventory yang baik bukan yang memiliki fitur paling banyak, tetapi yang membuat tim tahu di mana barang berada dan apa yang harus dilakukan berikutnya.',
         ],
     ],
 ];

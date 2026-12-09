@@ -68,9 +68,8 @@
                         <p>Konsultasi gratis untuk membahas kebutuhan dan prioritas.</p>
                     </div>
                     <div class="contact-info__block" data-reveal>
-                        <span>Jam kerja</span>
-                        <p>{{ config('site.hours') }}</p>
-                        <p class="contact-info__small">Saya membalas dalam 1–2 hari kerja.</p>
+                        <span>Respon</span>
+                        <p>Saya membalas dalam 1–2 hari kerja.</p>
                     </div>
 
                     <div class="contact-map" data-reveal aria-hidden="true">

@@ -3,10 +3,7 @@
 <article {{ $attributes->class(['journal-card', 'journal-card--featured' => $featured]) }} data-reveal>
     <a class="journal-card__link" href="{{ route('journal.'.$article['slug']) }}" data-cursor="Baca">
         <div class="journal-card__art journal-art--{{ $article['tone'] }}">
-            <span class="journal-card__number">{{ $article['number'] }}</span>
-            <span class="journal-card__glyph" aria-hidden="true">
-                <i></i><i></i><i></i>
-            </span>
+            <x-journal-artwork :slug="$article['slug']" class="journal-card__artwork" />
             <span class="journal-card__category">{{ $article['category'] }}</span>
         </div>
         <div class="journal-card__body">

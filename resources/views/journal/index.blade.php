@@ -28,8 +28,12 @@
 
     <section class="section journal-listing">
         <div class="container">
-            <div class="journal-feature-wrap" data-journal-item data-category="Desain">
-                <x-journal-card :article="$articles['desain-yang-tenang']" featured />
+            @php
+                $featuredSlug = array_key_first($articles);
+                $featuredArticle = $articles[$featuredSlug];
+            @endphp
+            <div class="journal-feature-wrap" data-journal-item data-category="{{ $featuredArticle['category'] }}">
+                <x-journal-card :article="$featuredArticle" featured />
             </div>
 
             <div class="journal-listing__head">
@@ -39,7 +43,7 @@
 
             <div class="journal-grid journal-grid--archive">
                 @foreach($articles as $slug => $article)
-                    @continue($slug === 'desain-yang-tenang')
+                    @continue($slug === $featuredSlug)
                     <div data-journal-item data-category="{{ $article['category'] }}">
                         <x-journal-card :article="$article" />
                     </div>

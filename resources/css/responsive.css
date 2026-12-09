@@ -12,7 +12,7 @@
 .btn, .nav__cta, .journal-topics button, .filter-bar__buttons button { -webkit-tap-highlight-color: transparent; }
 .btn { min-height: 3.2rem; }
 .hero-feature, .work-card__media, .journal-card__art, .cta-panel { box-shadow: 0 18px 55px rgba(23, 51, 45, .055); }
-.work-card__media, .hero-feature__media, .journal-card__art { background: var(--bg-alt); }
+.work-card__media, .hero-feature__media { background: var(--bg-alt); }
 input, select, textarea { max-width: 100%; }
 
 @media (max-width: 1100px) {
@@ -99,6 +99,8 @@ input, select, textarea { max-width: 100%; }
     .process-step__dot { display: none; }
     .process-step h3, .process-step p { grid-column: 2; }
     .journal-grid, .journal-grid--archive { grid-template-columns: 1fr; gap: 2rem; }
+    .journal-card--featured .journal-card__link { grid-template-columns: 1fr; }
+    .journal-card--featured .journal-card__art { min-height: 15rem; }
     .journal-card--featured .journal-card__body h3 { font-size: 1.8rem; }
     .journal-topics { gap: .5rem; }
     .journal-topics button { padding: .55rem .85rem; }
@@ -113,9 +115,9 @@ input, select, textarea { max-width: 100%; }
     .cta-panel { padding: 1.5rem; }
     .cta-panel__actions { align-items: flex-start; flex-direction: column; }
     .page-heading, .page-hero__inner { padding-top: 7rem; }
-    .contact-grid, .contact-layout, .about-grid, .detail-grid { grid-template-columns: 1fr; }
-    .contact-form, .form-card { padding: 1.25rem; }
-    .form-row, .contact-form__row { grid-template-columns: 1fr; }
+    .contact-grid, .contact-layout, .about-grid, .detail-grid { grid-template-columns: minmax(0, 1fr); }
+    .form-card { padding: 1.25rem; }
+    .form-row, .contact-form__row { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {

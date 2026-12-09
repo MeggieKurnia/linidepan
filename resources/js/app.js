@@ -950,6 +950,51 @@ function initRecaptcha() {
     });
 }
 
+function initRecaptchaSizing() {
+    const widgets = all('.g-recaptcha');
+
+    if (! widgets.length) {
+        return;
+    }
+
+    const fit = () => {
+        widgets.forEach((widget) => {
+            const available = widget.parentElement?.clientWidth ?? 0;
+
+            if (! available) {
+                return;
+            }
+
+            const scale = Math.min(1, available / 304);
+
+            widget.style.maxWidth = 'none';
+            widget.style.width = '304px';
+            widget.style.transformOrigin = 'left top';
+            widget.style.transform = scale < 1 ? `scale(${scale})` : '';
+            widget.style.marginBottom = scale < 1 ? `${78 * (scale - 1)}px` : '';
+        });
+    };
+
+    let frame = 0;
+    const schedule = () => {
+        window.cancelAnimationFrame(frame);
+        frame = window.requestAnimationFrame(fit);
+    };
+
+    fit();
+    window.addEventListener('resize', schedule, { passive: true });
+
+    if ('ResizeObserver' in window) {
+        const observer = new ResizeObserver(schedule);
+
+        widgets.forEach((widget) => {
+            if (widget.parentElement) {
+                observer.observe(widget.parentElement);
+            }
+        });
+    }
+}
+
 function init() {
     initCurtain();
     initReveals();
@@ -969,6 +1014,7 @@ function init() {
     initMagnetics();
     initFloats();
     initRecaptcha();
+    initRecaptchaSizing();
 }
 
 if (document.readyState === 'loading') {
