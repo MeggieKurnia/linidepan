@@ -3002,66 +3002,6 @@ body.menu-open .mobile-menu__nav a:nth-child(6) {
     line-height: 1.75;
 }
 
-.contact-map {
-    position: relative;
-    aspect-ratio: 4 / 3;
-    margin-top: 0.4rem;
-    border: 1px solid var(--line);
-    border-radius: 1.3rem;
-    overflow: hidden;
-    background: var(--bg-raised);
-}
-
-.contact-map__grid {
-    position: absolute;
-    inset: 0;
-    background-image:
-        linear-gradient(var(--line) 1px, transparent 1px),
-        linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: 2.5rem 2.5rem;
-    opacity: 0.6;
-}
-
-.contact-map__ring {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 9rem;
-    height: 9rem;
-    margin: -4.5rem 0 0 -4.5rem;
-    border: 1px solid var(--line-strong);
-    border-radius: 50%;
-    animation: floatSoft 6s ease-in-out infinite;
-}
-
-.contact-map__dot {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 0.6rem;
-    height: 0.6rem;
-    margin: -0.3rem;
-    border-radius: 50%;
-    background: var(--clay);
-    box-shadow: 0 0 0 6px rgba(225, 123, 86, 0.16);
-}
-
-.contact-map__label {
-    position: absolute;
-    left: 1.2rem;
-    bottom: 1.1rem;
-    font-family: var(--mono);
-    font-size: 0.62rem;
-    line-height: 1.6;
-    letter-spacing: 0.05em;
-    color: var(--ink-soft);
-}
-
-.contact-map__label small {
-    font-size: 0.55rem;
-    color: var(--muted);
-}
-
 .contact-form-wrap {
     display: flex;
     flex-direction: column;
@@ -5076,10 +5016,6 @@ body.menu-open .mobile-menu__nav a:nth-child(6) {
     .contact-form__foot {
         flex-direction: column;
         align-items: flex-start;
-    }
-
-    .contact-map {
-        aspect-ratio: 3 / 2;
     }
 
     .journal-listing__head {

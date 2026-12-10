@@ -71,13 +71,6 @@
                         <span>Respon</span>
                         <p>Saya membalas dalam 1–2 hari kerja.</p>
                     </div>
-
-                    <div class="contact-map" data-reveal aria-hidden="true">
-                        <div class="contact-map__grid"></div>
-                        <span class="contact-map__ring"></span>
-                        <span class="contact-map__label">Jakarta<br><small>06°12′S / 106°49′E</small></span>
-                        <span class="contact-map__dot"></span>
-                    </div>
                 </div>
 
                 <div class="contact-form-wrap" data-reveal>

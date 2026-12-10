@@ -23,7 +23,7 @@ deployment:
     - $PHP_BIN $REPOPATH/artisan package:discover --ansi
 
     # Copy public files except index.php and .htaccess
-    - /usr/bin/find $REPOPATH/public -mindepth 1 -maxdepth 1 ! -name index.php ! -name '.htaccess' -exec /bin/cp -a {} $DEPLOYPATH/ \;
+    - /usr/bin/find $REPOPATH/public -mindepth 1 -maxdepth 1 ! -name index.php -exec /bin/cp -a {} $DEPLOYPATH/ \;
 
     # Laravel cache
     - $PHP_BIN $REPOPATH/artisan config:cache
