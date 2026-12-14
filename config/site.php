@@ -9,8 +9,8 @@ return [
     'description' => 'Linidepan adalah studio independen, Senior Fullstack & Mobile Engineer dengan pengalaman lebih dari 9 tahun membangun sistem enterprise, pemerintahan, sekuritas dan keuangan, kesehatan, serta aplikasi operasional UMKM.',
     'website' => 'https://linidepan.web.id',
     'email' => 'info@linidepan.web.id',
-    'phone' => '+62 274 558 0912',
-    'whatsapp' => '622745580912',
+    'phone' => '085159551928',
+    'whatsapp' => '6285159551928',
     'address' => [
         'display' => 'Jakarta, Indonesia',
         'line' => 'Jakarta, Indonesia',
