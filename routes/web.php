@@ -52,6 +52,14 @@ foreach ($articles as $slug => $article) {
 }
 
 Route::post('/kontak', function (Request $request) {
+    $textFields = ['source', 'name', 'email', 'company', 'service', 'message'];
+
+    $request->merge(
+        collect($request->only($textFields))
+            ->map(fn ($value) => is_string($value) ? trim(strip_tags($value)) : $value)
+            ->all()
+    );
+
     $validator = Validator::make($request->all(), [
         'source' => ['nullable', 'string', 'in:contact,home'],
         'name' => ['required', 'string', 'max:80'],

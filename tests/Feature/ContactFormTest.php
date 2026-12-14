@@ -41,6 +41,32 @@ class ContactFormTest extends TestCase
         });
     }
 
+    public function test_contact_form_strips_html_tags_and_scripts_from_input(): void
+    {
+        Mail::fake();
+        Http::fake([
+            'https://www.google.com/recaptcha/api/siteverify' => Http::response(['success' => true]),
+        ]);
+
+        $this->post(route('contact.send'), [
+            'name' => '<b>Budi</b> <script>alert("xss")</script>Santoso',
+            'email' => 'budi@example.com',
+            'company' => '<i>PT</i> Contoh',
+            'service' => 'Custom <em>web</em> application',
+            'message' => '<p>Kami ingin membangun</p> <script>alert("xss")</script>aplikasi internal untuk memantau stok.',
+            'g-recaptcha-response' => 'test-token',
+        ]);
+
+        Mail::assertSent(ContactMessage::class, function (ContactMessage $mail): bool {
+            return $mail->contact['name'] === 'Budi alert("xss")Santoso'
+                && $mail->contact['company'] === 'PT Contoh'
+                && $mail->contact['service'] === 'Custom web application'
+                && str_contains($mail->contact['message'], 'Kami ingin membangun')
+                && ! str_contains($mail->contact['message'], '<p>')
+                && ! str_contains($mail->contact['message'], '<script>');
+        });
+    }
+
     public function test_contact_confirmation_email_renders_professional_content(): void
     {
         $rendered = (new ContactConfirmation([

@@ -3,7 +3,7 @@
 return [
     'name' => 'Linidepan',
     'legal_name' => 'Linidepan',
-    'owner' => 'Meggi Kurnia Putra',
+    'owner' => 'Linidepan',
     'role' => 'Senior Fullstack & Mobile Engineer',
     'tagline' => 'Software developer independen untuk sistem yang serius.',
     'description' => 'Linidepan adalah studio independen, Senior Fullstack & Mobile Engineer dengan pengalaman lebih dari 9 tahun membangun sistem enterprise, pemerintahan, sekuritas dan keuangan, kesehatan, serta aplikasi operasional UMKM.',

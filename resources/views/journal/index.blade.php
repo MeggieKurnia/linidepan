@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Journal — Catatan Operasional & Engineering | Linidepan')
-@section('description', 'Catatan dari Meggi Kurnia Putra tentang proses operasional, integrasi sistem, engineering, dan pelajaran dari pekerjaan lapangan.')
+@section('description', 'Catatan dari Linidepan tentang proses operasional, integrasi sistem, engineering, dan pelajaran dari pekerjaan lapangan.')
 @section('body_class', 'page-journal')
 
 @section('content')
@@ -59,7 +59,7 @@
             <div class="journal-note__grid">
                 <x-section-label index="—" label="Editorial note" light />
                 <p data-reveal>Saya menulis perlahan. Tidak setiap minggu, tetapi setiap kali ada sesuatu yang layak dibagikan—sebuah pelajaran dari proyek, kesalahan yang membuat saya lebih baik, atau cara baru melihat masalah lama.</p>
-                <span data-reveal>— Meggi Kurnia Putra</span>
+                <span data-reveal>— Linidepan</span>
             </div>
         </div>
     </section>

@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Tentang Meggi Kurnia Putra — Linidepan')
-@section('description', 'Meggi Kurnia Putra, Senior Fullstack & Mobile Engineer di balik Linidepan. Lebih dari 9 tahun membangun sistem enterprise, pemerintahan, keuangan, dan UMKM.')
+@section('title', 'Tentang Linidepan')
+@section('description', 'Linidepan, studio software independen. Lebih dari 9 tahun membangun sistem enterprise, pemerintahan, keuangan, dan UMKM.')
 @section('body_class', 'page-about')
 
 @section('content')
@@ -15,7 +15,7 @@
             <div class="about-hero-grid">
                 <div class="page-hero__title-wrap">
                     <h1 class="page-hero__title" data-reveal>Saya membangun sistem dengan <em>tanggung jawab penuh.</em></h1>
-                    <p class="page-hero__lede" data-reveal>Linidepan adalah praktik independen saya, Meggi Kurnia Putra. Anda bekerja langsung dengan developer yang merancang arsitektur, menulis kode, dan mengawal sistem sampai dipakai—tanpa perantara.</p>
+                    <p class="page-hero__lede" data-reveal>Linidepan adalah praktik independen. Anda bekerja langsung dengan developer yang merancang arsitektur, menulis kode, dan mengawal sistem sampai dipakai—tanpa perantara.</p>
                 </div>
 
                 <div class="about-collage" data-reveal data-tilt>

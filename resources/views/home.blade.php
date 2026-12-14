@@ -63,7 +63,7 @@
                 </h1>
 
                 <div class="hero__lower" data-hero-item>
-                    <p class="hero__lede">Linidepan adalah studio pengembangan software independen Meggi Kurnia Putra—Senior Fullstack &amp; Mobile Engineer dengan pengalaman lebih dari 9 tahun. Tidak ada account manager atau perantara: Anda berdiskusi, merancang, dan menguji sistem langsung bersama orang yang menulis kodenya.</p>
+                    <p class="hero__lede">Linidepan adalah studio pengembangan software independen—Senior Fullstack &amp; Mobile Engineer dengan pengalaman lebih dari 9 tahun. Tidak ada account manager atau perantara: Anda berdiskusi, merancang, dan menguji sistem langsung bersama orang yang menulis kodenya.</p>
                     <div class="hero__actions">
                         <a class="btn btn--dark" href="#bedah-masalah" data-magnetic>
                             <span>Diskusikan Proyek Anda</span>

@@ -181,7 +181,7 @@
                         <img src="{{ asset('images/logo.svg') }}" alt="" width="42" height="42">
                         <div>
                             <span>Ditulis oleh</span>
-                            <strong>Meggi Kurnia Putra</strong>
+                            <strong>Linidepan</strong>
                         </div>
                     </div>
                     <p>Catatan ini lahir dari pekerjaan saya sehari-hari. Jika ada bagian yang ingin didiskusikan, kirimkan pesan lewat email.</p>

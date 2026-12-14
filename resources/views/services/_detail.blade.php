@@ -71,7 +71,7 @@
                     <img src="{{ asset($image) }}" alt="{{ $imageAlt }}" width="1200" height="900" decoding="async" fetchpriority="high">
                 </div>
                 <span class="service-detail-hero__badge">{{ $eyebrow }}</span>
-                <span class="service-detail-hero__note">Dirancang & dibangun<br>langsung oleh Meggi</span>
+                <span class="service-detail-hero__note">Dirancang & dibangun<br>langsung oleh Linidepan</span>
             </div>
         </div>
 

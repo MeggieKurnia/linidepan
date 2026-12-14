@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Kontak — Diskusikan proyek Anda | Linidepan')
-@section('description', 'Diskusikan proyek software Anda langsung dengan Meggi Kurnia Putra: web app, mobile app, modernisasi sistem, atau integrasi AI. Respons 1–2 hari kerja.')
+@section('description', 'Diskusikan proyek software Anda langsung dengan Linidepan: web app, mobile app, modernisasi sistem, atau integrasi AI. Respons 1–2 hari kerja.')
 @section('body_class', 'page-contact')
 
 @php
@@ -70,13 +70,6 @@
                     <div class="contact-info__block" data-reveal>
                         <span>Respon</span>
                         <p>Saya membalas dalam 1–2 hari kerja.</p>
-                    </div>
-
-                    <div class="contact-map" data-reveal aria-hidden="true">
-                        <div class="contact-map__grid"></div>
-                        <span class="contact-map__ring"></span>
-                        <span class="contact-map__label">Jakarta<br><small>06°12′S / 106°49′E</small></span>
-                        <span class="contact-map__dot"></span>
                     </div>
                 </div>
 
